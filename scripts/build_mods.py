@@ -34,7 +34,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from patch_utils import load_config, load_exclusions_file, resolve_path
+from patch_utils import load_config, load_exclusions_file, resolve_path, count_format_vars
 
 _SCRIPT_ROOT = Path(__file__).parent.parent  # scripts/ → kr_work/
 
@@ -219,7 +219,16 @@ def translate_json_value(obj, translations: dict,
     if isinstance(obj, str):
         if blocked_json_keys and _parent_key in blocked_json_keys:
             return obj  # 코드 식별자 키 — 번역 건너뜀
-        return translations.get(obj, obj)
+        tgt = translations.get(obj)
+        if tgt is not None:
+            sv, tv = count_format_vars(obj), count_format_vars(tgt)
+            if sv != tv:
+                raise ValueError(
+                    f'JSON 번역 포맷 변수 불일치 ({sv}→{tv}): '
+                    f'"{obj[:80]}" → "{tgt[:80]}"'
+                )
+            return tgt
+        return obj
     if isinstance(obj, dict):
         return {k: translate_json_value(v, translations,
                                         blocked_json_keys=blocked_json_keys, _parent_key=k)
@@ -283,13 +292,28 @@ def translate_csv_file(filepath: Path, translations: dict) -> bool:
             if i < len(new_row):
                 cell = new_row[i]
                 if cell in translations:
-                    new_row[i] = translations[cell]
+                    tgt = translations[cell]
+                    sv, tv = count_format_vars(cell), count_format_vars(tgt)
+                    if sv != tv:
+                        raise ValueError(
+                            f'CSV 번역 포맷 변수 불일치 ({sv}→{tv}) [{filepath.name}]: '
+                            f'"{cell[:80]}" → "{tgt[:80]}"'
+                        )
+                    new_row[i] = tgt
                     changed = True
                 elif (len(cell) >= 2
                       and cell[0] == '"' and cell[-1] == '"'
                       and cell[1:-1] in translations):
                     # text 컬럼처럼 게임 스크립트 문법상 따옴표가 값에 포함된 경우
-                    new_row[i] = '"' + translations[cell[1:-1]] + '"'
+                    src = cell[1:-1]
+                    tgt = translations[src]
+                    sv, tv = count_format_vars(src), count_format_vars(tgt)
+                    if sv != tv:
+                        raise ValueError(
+                            f'CSV 번역 포맷 변수 불일치 ({sv}→{tv}) [{filepath.name}]: '
+                            f'"{src[:80]}" → "{tgt[:80]}"'
+                        )
+                    new_row[i] = '"' + tgt + '"'
                     changed = True
         new_rows.append(new_row)
 
