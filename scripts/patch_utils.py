@@ -24,11 +24,25 @@ patch_utils.py - Java .class 상수 풀 패칭 공유 라이브러리
 """
 
 import json
+import re
 import struct
 import sys
 import zipfile
 from pathlib import Path
 from typing import Optional
+
+# Java String.format() 지정자 패턴. 공백 플래그(' ')는 제외 — 자연어 오탐 방지
+_FMT_SPEC_RE = re.compile(
+    r'%(?:\d+\$)?[-#+0,(]*\d*(?:\.\d+)?[bBhHsScCdoxXeEfgGaAtT]'
+)
+# Java MessageFormat {0}, {1,number} 등
+_MSG_FMT_RE = re.compile(r'\{(\d+)(?:,[^}]*)?\}')
+
+
+def count_format_vars(s: str) -> int:
+    """Java 포맷 변수 개수 반환. %% 리터럴·%n/%N 개행은 제외."""
+    masked = s.replace('%%', '\x00\x00')
+    return len(_FMT_SPEC_RE.findall(masked)) + len(_MSG_FMT_RE.findall(masked))
 
 
 def _fresh_zip_info(info: zipfile.ZipInfo) -> zipfile.ZipInfo:
@@ -247,6 +261,13 @@ def rebuild_class(data: bytes, translations: dict) -> Optional[bytes]:
 
             if text in translations:
                 translated = translations[text]
+                src_vars = count_format_vars(text)
+                tgt_vars = count_format_vars(translated)
+                if src_vars != tgt_vars:
+                    raise ValueError(
+                        f'포맷 변수 불일치 ({src_vars}→{tgt_vars}): '
+                        f'"{text[:80]}" → "{translated[:80]}"'
+                    )
                 try:
                     encoded = encode_java_utf8(translated)
                 except Exception:
