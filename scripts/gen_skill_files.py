@@ -1,157 +1,83 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
+"""
+CUSTOM scope 스킬의 scopeStr를 한글로 번역한 오버레이를 생성한다.
+
+오버레이는 변경할 필드(scope/scopeStr)만 담는다. effectGroups는 절대 포함하지 않는다.
+게임 머지 로더는 JSON 배열을 덮어쓰지 않고 append하므로, 오버레이가 effectGroups를
+가지면 바닐라 effectGroups와 합쳐져 효과가 중복 적용된다(예: best_of_the_best의
+최대 내장 선체 +1이 두 번 적용되어 4 대신 5가 됨). 따라서 effectGroups는 바닐라에서
+머지로 상속받게 두고 주석만 남긴다.
+"""
 
 from pathlib import Path
-import re, os, json
+import re
+import json
 
 SCRIPT_DIR = Path(__file__).parent.parent
+
 
 def _resolve(p):
     if isinstance(p, str) and (p.startswith('./') or p.startswith('../') or p == '.'):
         return str((SCRIPT_DIR / p).resolve())
     return p
 
+
 with open(SCRIPT_DIR / 'config.json', encoding='utf-8') as _f:
     _cfg = json.load(_f)
 _p = _cfg['paths']
 
-GAME_CORE    = _resolve(_p['game_core'])
-GAME_MODS    = _resolve(_p['game_mods'])
-PATCHES      = _resolve(_p['patches'])
-TRANSLATIONS = _resolve(_p['translations'])
-OUTPUT_MODS  = _resolve(_p['output_mods'])
-INTERMEDIATE = str(SCRIPT_DIR / 'intermediate')
+GAME_CORE = _resolve(_p['game_core'])
+PATCHES = _resolve(_p['patches'])
 
-GAME_SKILLS = os.path.join(GAME_CORE, 'data/characters/skills')
-MOD_SKILLS  = os.path.join(PATCHES, 'starsectorkorean/data/characters/skills')
-OUT_SKILLS  = os.path.join(PATCHES, 'starsectorkorean/data/characters/skills')
+GAME_SKILLS = Path(GAME_CORE) / 'data/characters/skills'
+OUT_SKILLS = Path(PATCHES) / 'starsectorkorean/data/characters/skills'
 
-# Korean scopeStr translations for CUSTOM scope skills
+# CUSTOM scope 스킬의 scopeStr 한글 번역
 CUSTOM_SCOPE_KO = {
     'best_of_the_best': '함대',
     'neural_link': '신경 인터페이스 헐모드가 장착된 함선',
 }
 
-def read_skill_file(path):
-    """Extract key fields from a skill file"""
-    with open(path, 'r', encoding='utf-8', errors='replace') as f:
-        content = f.read()
-
-    # Extract fields
-    result = {}
-
-    # id
-    m = re.search(r'"id"\s*:\s*"([^"]+)"', content)
-    if m: result['id'] = m.group(1)
-
-    # governingAptitude
-    m = re.search(r'"governingAptitude"\s*:\s*"([^"]+)"', content)
-    if m: result['governingAptitude'] = m.group(1)
-
-    # compressHullmods
-    m = re.search(r'"compressHullmods"\s*:\s*(true|false)', content)
-    if m: result['compressHullmods'] = m.group(1)
-
-    # elite
-    m = re.search(r'"elite"\s*:\s*(true|false)', content)
-    if m: result['elite'] = m.group(1)
-
-    # scope (handle both quoted and unquoted)
-    m = re.search(r'(?:^|[^#])\s*"scope"\s*:\s*([A-Z_"]+[A-Z_])', content, re.MULTILINE)
-    if m:
-        scope_val = m.group(1).strip('"')
-        result['scope'] = scope_val
-
-    # scope2
-    m = re.search(r'(?:^|[^#])\s*"scope2"\s*:\s*([A-Z_"]+[A-Z_])', content, re.MULTILINE)
-    if m:
-        scope2_val = m.group(1).strip('"')
-        result['scope2'] = scope2_val
-
-    # scopeStr (English)
-    m = re.search(r'(?:^|[^#])\s*"scopeStr"\s*:\s*"([^"]+)"', content, re.MULTILINE)
-    if m: result['scopeStr_en'] = m.group(1)
-
-    return result
+# 바닐라에서 보존할 스칼라 필드 (effectGroups 등 배열/효과는 제외)
+SCALAR_FIELDS = ('id', 'governingAptitude', 'compressHullmods', 'elite')
 
 
-def generate_skill_file(skill_id, fields, korean_scope=None):
-    """Generate the mod's skill file content"""
+def extract_field(content: str, field: str):
+    """주석 밖에서 "field":value 추출. 없으면 None."""
+    m = re.search(rf'(?<!#)\s*"{field}"\s*:\s*("?[^",\n}}]+"?)', content)
+    return m.group(1).strip() if m else None
+
+
+def build_overlay(content: str, korean: str) -> str:
     lines = ['{']
-
-    if 'id' in fields:
-        lines.append(f'\t"id":"{fields["id"]}",')
-
-    if 'governingAptitude' in fields:
-        lines.append(f'\t"governingAptitude":"{fields["governingAptitude"]}",')
-
-    if 'compressHullmods' in fields:
-        lines.append(f'\t"compressHullmods":{fields["compressHullmods"]},')
-
-    if 'elite' in fields:
-        lines.append(f'\t"elite":{fields["elite"]},')
-
-    # Scope
-    if 'scope' in fields:
-        scope_val = fields['scope']
-        if korean_scope and fields.get('scope') == 'CUSTOM':
-            lines.append(f'\t"scope":CUSTOM,')
-            lines.append(f'\t"scopeStr":"{korean_scope}",')
-        else:
-            # Keep original scope
-            if scope_val in ('PILOTED_SHIP', 'ALL_SHIPS', 'ALL_COMBAT_SHIPS',
-                             'FLEET', 'ALL_OUTPOSTS', 'GOVERNED_OUTPOST',
-                             'SHIP_FIGHTERS', 'ALL_FIGHTERS'):
-                lines.append(f'\t"scope":"{scope_val}",')
-            else:
-                lines.append(f'\t"scope":{scope_val},')
-
-    if 'scope2' in fields and not korean_scope:
-        scope2 = fields['scope2']
-        if scope2 in ('PILOTED_SHIP', 'ALL_SHIPS', 'ALL_COMBAT_SHIPS',
-                      'FLEET', 'ALL_OUTPOSTS', 'GOVERNED_OUTPOST',
-                      'SHIP_FIGHTERS', 'SHIP_FIGHTERS', 'CUSTOM'):
-            lines.append(f'\t"scope2":"{scope2}",')
-        else:
-            lines.append(f'\t"scope2":{scope2},')
-
-    # Comment indicating effectGroups are inherited from game
+    for f in SCALAR_FIELDS:
+        v = extract_field(content, f)
+        if v is not None:
+            lines.append(f'\t"{f}":{v},')
+    # CUSTOM scope + 한글 scopeStr만 추가; effectGroups는 바닐라 머지로 상속
+    lines.append('\t"scope":CUSTOM,')
+    lines.append(f'\t"scopeStr":"{korean}",')
     lines.append('\t# effectGroups는 기본 게임 파일에서 상속됨')
     lines.append('}')
-
     return '\n'.join(lines) + '\n'
 
 
-# Process each missing skill
-os.makedirs(OUT_SKILLS, exist_ok=True)
+OUT_SKILLS.mkdir(parents=True, exist_ok=True)
 created = 0
 
-for fname in os.listdir(GAME_SKILLS):
-    if not fname.endswith('.skill'):
-        continue
+for skill_id, korean in CUSTOM_SCOPE_KO.items():
+    game_path = GAME_SKILLS / f'{skill_id}.skill'
+    if not game_path.exists():
+        raise FileNotFoundError(f'바닐라 스킬 없음: {game_path}')
 
-    skill_id = fname[:-6]
-    mod_path = os.path.join(MOD_SKILLS, fname)
+    content = game_path.read_text(encoding='utf-8')
+    overlay = build_overlay(content, korean)
 
-    # Skip if already in patches
-    if os.path.exists(mod_path):
-        continue
-
-    game_path = os.path.join(GAME_SKILLS, fname)
-    fields = read_skill_file(game_path)
-
-    # Get Korean scope if applicable
-    korean_scope = CUSTOM_SCOPE_KO.get(skill_id)
-
-    content = generate_skill_file(skill_id, fields, korean_scope)
-
-    out_path = os.path.join(OUT_SKILLS, fname)
-    with open(out_path, 'w', encoding='utf-8') as f:
-        f.write(content)
-
+    out_path = OUT_SKILLS / f'{skill_id}.skill'
+    out_path.write_text(overlay, encoding='utf-8')
     created += 1
-    if korean_scope:
-        print(f"  Created (CUSTOM): {fname} → scopeStr: {korean_scope}")
+    print(f'  생성 (CUSTOM): {skill_id}.skill -> scopeStr: {korean}')
 
-print(f"\nTotal skill files created: {created}")
-print(f"Output: {OUT_SKILLS}")
+print(f'\n생성된 스킬 파일: {created}개')
+print(f'출력: {OUT_SKILLS}')
