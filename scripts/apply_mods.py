@@ -25,9 +25,10 @@ def main():
 
     for mod_cfg in enabled:
         mod_id = mod_cfg['id']
+        mod_dir = mod_cfg.get('dir', mod_id)
         src = output_mods / mod_id
-        dst = game_mods / mod_id
-        bak = game_mods / (mod_id + '.bak')
+        dst = game_mods / mod_dir
+        bak = game_mods / (mod_dir + '.bak')
 
         print(f"\n[{mod_id}]")
 

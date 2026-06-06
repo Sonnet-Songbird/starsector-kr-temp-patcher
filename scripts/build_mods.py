@@ -368,14 +368,15 @@ def _load_mod_blocked_json_keys(patch_dir: Path) -> set:
 def build_mod(mod_cfg: dict, paths: dict, python_cmd: str,
               blocked_strings: set = None, restore: bool = True):
     mod_id = mod_cfg['id']
+    mod_dir = mod_cfg.get('dir', mod_id)
     game_mods = Path(resolve_path(paths['game_mods']))
     patches = Path(resolve_path(paths['patches']))
     output_mods = Path(resolve_path(paths['output_mods']))
 
     patch_dir = patches / mod_id
     dst = output_mods / mod_id
-    bak = game_mods / (mod_id + '.bak')
-    src = game_mods / mod_id
+    bak = game_mods / (mod_dir + '.bak')
+    src = game_mods / mod_dir
 
     print(f"\n[{mod_id}]")
 
