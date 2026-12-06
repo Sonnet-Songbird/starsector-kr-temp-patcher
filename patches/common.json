@@ -9665,5 +9665,9 @@
   "Neutral": "중립",
   "Friendly": "우호적",
   "light-years": "광년",
-  "Hyperspace": "하이퍼스페이스"
+  "Hyperspace": "하이퍼스페이스",
+  "Despite retreating from the last engagement, your forces have disrupted the enemy, and have a window of opportunity to recover lost ships and disengage without being pursued.": "지난 전투에서 철수했음에도 불구하고, 당신의 세력은 적을 방해했으며 추격받지 않고 잃은 함선을 회수하고 철수할 기회가 생겼습니다.",
+  "recover lost ships and disengage without being pursued": "잃은 함선을 회수하고 추격받지 않고 철수",
+  "Buy this %s for %s credits.": "이 %s 을 %s 크레딧에 구매.",
+  "Sell this %s for %s credits.": "이 %s 을 %s 크레딧에 판매."
 }
