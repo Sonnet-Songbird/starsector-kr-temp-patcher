@@ -136,6 +136,8 @@ Missile Autoforge,missile_reload,,,,codex_require_related,,,,TRUE,,0,0,0,0,com.f
 Flux Shunt,fluxshunt,,,,,,,,TRUE,,0,0,0,0,data.hullmods.FluxShunt,Allows the ship to dissipate hard flux at %s of the normal rate while shields are on.,Allows dissipation of hard flux while shields are up.,,graphics/hullmods/flux_shunt.png
 민간 등급 선체,civgrade,,,,,,,,TRUE,,0,0,0,0,data.hullmods.CivGrade,센서 프로파일을 %s 증가시킵니다. 센서 강도를 %s 감소시킵니다.,"센서 프로파일 증가, 센서 강도 감소.",,graphics/hullmods/civilian_grade.png
 높은 유지비,high_maintenance,,,,,,,,TRUE,,0,0,0,0,data.hullmods.HighMaintenance,월간 유지 물자 비용을 %s 증가시킵니다.,유지 비용 증가.,,graphics/hullmods/high_maintenance.png
+낮은 유지비,low_maintenance,,,,hide_in_codex,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.LowMaintenance,월간 유지 물자 소모를 %s 감소시킵니다.,유지 비용 감소.,,graphics/hullmods/low_maintenance.png
+수동 시스템,manual_systems,,,,hide_in_codex,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.ManualSystems,"다수의 승무원 직책이 저숙련으로 분류되어, 이 함선의 전체 승무원 급여가 %s 감소합니다.",승무원 급여 감소.,,graphics/hullmods/manual_systems.png
 에너지 볼트 집속기,coherer,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.EnergyBoltCoherer,<스크립트에서 생성되는 툴팁>,비빔 에너지 무기의 기본 사거리 증가.,,graphics/hullmods/coherer.png
 설계 타협,design_compromises,,,,,,,,TRUE,,0,0,0,0,com.fs.starfarer.api.impl.hullmods.DesignCompromises,"경쟁하는 설계 우선순위와 설계 주기 후반에 무리하게 통합된 최첨단 프로젝트들로 인해 함선 성능이 저하되어 있습니다.
 
