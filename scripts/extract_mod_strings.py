@@ -236,7 +236,7 @@ def main():
     intermediate = SCRIPT_DIR / 'intermediate'
     intermediate.mkdir(exist_ok=True)
 
-    mod_dir = game_mods / mod_id
+    mod_dir = game_mods / mod_cfg.get('dir', mod_id)
     if not mod_dir.is_dir():
         print(f"ERROR: 모드 폴더 없음: {mod_dir}", file=sys.stderr)
         sys.exit(1)
