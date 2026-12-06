@@ -33,7 +33,7 @@ def detect_game_version(jar_path: str) -> str:
     상수 풀의 CONSTANT_Utf8 항목 중 버전 문자열을 반환한다.
     """
     target = 'com/fs/starfarer/Version.class'
-    version_re = re.compile(rb'0\.\d+[a-zA-Z]+(?:-RC\d+)?')
+    version_re = re.compile(rb'0\.\d+(?:\.\d+)?[a-zA-Z]+(?:-RC\d+)?')
 
     with zipfile.ZipFile(jar_path, 'r') as zf:
         if target not in zf.namelist():
