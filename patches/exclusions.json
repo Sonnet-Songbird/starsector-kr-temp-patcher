@@ -28,7 +28,9 @@
     "com/fs/starfarer/combat/CombatEngine.class",
     "com/fs/starfarer/settings/StarfarerSettings$1.class",
 
-    "com/fs/starfarer/combat/CombatMain.class"
+    "com/fs/starfarer/combat/CombatMain.class",
+
+    "com/fs/starfarer/api/impl/campaign/econ/impl/TechMining.class"
   ],
 
   "blocked_jar_strings": [
