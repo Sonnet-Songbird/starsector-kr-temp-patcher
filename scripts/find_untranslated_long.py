@@ -263,11 +263,11 @@ def main():
         },
         "api_candidates": [
             {"text": t, "len": len(t), "classes": cs}
-            for t, cs in api_cands[:200]
+            for t, cs in api_cands
         ],
         "obf_candidates": [
             {"text": t, "len": len(t), "classes": cs}
-            for t, cs in obf_cands[:200]
+            for t, cs in obf_cands
         ],
         "common_both": sorted(common_both, key=lambda x: -len(x))[:100],
     }
