@@ -34,12 +34,24 @@
       ]
     },
     {
-      "id":      "liminal",
-      "enabled": true,
-      "mod_jar": "jars/Liminal.jar",
-      "post_build": [
-        "scripts/patch_mod_jar.py"
-      ]
+      "id":      "WideHorizonsContent",
+      "dir":     "Wide Horizons - Content v1.5.1e",
+      "enabled": true
+    },
+    {
+      "id":      "WideHorizons",
+      "dir":     "Wide Horizons - Core v1.5.1e",
+      "enabled": true
+    },
+    {
+      "id":      "progressiveSMods",
+      "dir":     "Progressive S-Mods",
+      "enabled": true
+    },
+    {
+      "id":      "toaster_deciv",
+      "dir":     "starsector-decivilized-recivilised",
+      "enabled": true
     }
   ],
   "pipelines": {
