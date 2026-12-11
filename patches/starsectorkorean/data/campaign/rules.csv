@@ -262,7 +262,7 @@ FireAll PopulateGateOptions",게이트에서 에너지의 급증이 폭발합니
 # stellar mirror and shade interactions,,,,,,
 stellarMirrorOpenDialog,OpenInteractionDialog,$tag:stellar_mirror,"ShowDefaultVisual
 PrintDescription 1
-FireAll StellarMirrorOptions",,stellarMirrorLeave:떠난다,
+FireAll StellarMirrorOptions",,,
 stellarMirrorLeaveOpt,StellarMirrorOptions,,"SetShortcut stellarMirrorLeave ""ESCAPE""",,stellarMirrorLeave:떠난다,
 stellarMirrorLeave,DialogOptionSelected,$option == stellarMirrorLeave,DismissDialog,,,
 stellarShadeDialog,OpenInteractionDialog,$tag:stellar_shade,"ShowDefaultVisual
@@ -2278,28 +2278,28 @@ OR
 통신이 깜박입니다.",cutCommLink:통신 링크 종료,
 greetingDiktatHostileStronger,OpenCommLink,"$faction.id == sindrian_diktat
 $entity.isHostile
-$entity.relativeStrength >= 0",$entity.ignorePlayerCommRequests = true 1,"“신드리아 독재 정권의 권한으로 명령한다. 추진 장치를 끄고 무기를 비활성화한 뒤 항복하라. 이행하지 않으면 적대 행위로 간주하겠다. 통신 종료.”
+$entity.relativeStrength >= 0",$entity.ignorePlayerCommRequests = true 1,"""신드리아 독재 정권의 권한으로 명령한다. 추진 장치를 끄고 무기를 비활성화한 뒤 항복하라. 이행하지 않으면 적대 행위로 간주하겠다. 통신 종료.""
 
 화면이 사라지기 전, 독재 정권 $personRank 의 의기양양한 얼굴이 독재 정권의 문장으로 바뀐다.
 OR
-“우리의 영광스러운 미래에 타락한 쓰레기가 설 자리는 없다.” $PersonRank $personName 이 고개를 돌리며 말한다. “중위, 이번에는 포로를 잡지 않도록 해.”
+""우리의 영광스러운 미래에 타락한 쓰레기가 설 자리는 없다."" $PersonRank $personName 이 고개를 돌리며 말한다. ""중위, 이번에는 포로를 잡지 않도록 해.""
 
 통신선이 검게 꺼진다.
 OR
 통신 화면이 깜빡이며 나타난다.
 
-“너희 같은 족속을 페르세우스 섹터에서 몰아내 주겠다.” $post 가 비웃는다. “너희는 역사에서 잊힐 것이다.”
+""너희 같은 족속을 페르세우스 섹터에서 몰아내 주겠다."" $post 가 비웃는다. ""너희는 역사에서 잊힐 것이다.""
 OR
-독재 정권 $personRank 이 비웃으며 말한다. “너는 테러리스트인가, 해적인가, 아니면 타락한 쓰레기인가? 어느 쪽이든 상관없다. 운이 좋으면 진공 속에서 질식할 것이고, 아니면 크루오르행이다.” ",cutCommLink:통신 연결 끊기,
+독재 정권 $personRank 이 비웃으며 말한다. ""너는 테러리스트인가, 해적인가, 아니면 타락한 쓰레기인가? 어느 쪽이든 상관없다. 운이 좋으면 진공 속에서 질식할 것이고, 아니면 크루오르행이다."" ",cutCommLink:통신 연결 끊기,
 greetingDiktatNeutral,OpenCommLink,"$faction.id == sindrian_diktat
 $faction.neutralToPlayer","$menuState = fleetConvMain 0
-FireAll PopulateOptions","“스캔이 완료되었습니다. 거리를 유지하십시오. 군사 문제에 간섭하는 행위는 반란으로 간주합니다.”
+FireAll PopulateOptions","""스캔이 완료되었습니다. 거리를 유지하십시오. 군사 문제에 간섭하는 행위는 반란으로 간주합니다.""
 
-독재 정권 $personRank, 형식적인 경례를 붙인다. “독재 정권에 승리를!” $heOrShe 말하고는 통신을 끊으라는 손짓을 한다.
+독재 정권 $personRank, 형식적인 경례를 붙인다. ""독재 정권에 승리를!"" $heOrShe 말하고는 통신을 끊으라는 손짓을 한다.
 OR
-독재 정권 $personRank, 초조한 기색이다. “문제라도 있습니까? 없다고요? 그럼 가십시오, 시민.”
+독재 정권 $personRank, 초조한 기색이다. ""문제라도 있습니까? 없다고요? 그럼 가십시오, 시민.""
 OR
-“사터른-델타 프로토콜로 통신이 연결되었습니다. ARC 지지자나 ANTI와 관련된 정보가 있다면 지역 정보 담당관에게 제출하십시오. 포상이 있을 수 있습니다.”",,
+""사터른-델타 프로토콜로 통신이 연결되었습니다. ARC 지지자나 ANTI와 관련된 정보가 있다면 지역 정보 담당관에게 제출하십시오. 포상이 있을 수 있습니다.""",,
 # luddic church fleet greeting lines,,,,,,
 greetingLCFriendly,OpenCommLink,"$faction.id == luddic_church
 $faction.friendlyToPlayer","$menuState = fleetConvMain 0
@@ -3369,18 +3369,18 @@ $voice == villain
 ShowPersonVisual
 FireAll PopulateOptions","짧은 대기 후, 연결 요청이 수락된다.
 
-“이런, 정말 근사한 $shipOrFleet를 몰고 오셨군요, 함장님. 이 초라한 궤도에는 무슨 일로 오셨나요?”
+""이런, 정말 근사한 $shipOrFleet를 몰고 오셨군요, 함장님. 이 초라한 궤도에는 무슨 일로 오셨나요?""
 
-$hisOrHer 입가에 미소가 스친다. “그것도 송신기를 끈 채로요. 못된 짓이에요, 못된 짓.”",,
+$hisOrHer 입가에 미소가 스친다. ""그것도 송신기를 끈 채로요. 못된 짓이에요, 못된 짓.""",,
 convDefaultGreeting2,PickGreeting,$contact_printedFirstReturnGreeting,"ShowPersonVisual
 FireAll PopulateOptions","""내가 당신을 위해 더 할 수 있는 일은 없나요?""",,"# this will fire when talking to same person again without leaving the station, but that seems fine"
 convDefaultGreeting2Toff,PickGreeting,"$contact_printedFirstReturnGreeting
 !$player.transponderOn","ShowPersonVisual
-FireAll PopulateOptions","“아, 당신이군요.” $heOrShe 말한다. “식별 태그가 아직도 작동하지 않는군요.”
+FireAll PopulateOptions","""아, 당신이군요."" $heOrShe 말한다. ""식별 태그가 아직도 작동하지 않는군요.""
 OR
-“어, 뭔가 잊으신 게 있나요?” $heOrShe 묻는다. “자동 식별 신호가 여전히 수신되지 않아요. 통화가 끝나면 통신 시스템을 재부팅해야겠어요.”
+""어, 뭔가 잊으신 게 있나요?"" $heOrShe 묻는다. ""자동 식별 신호가 여전히 수신되지 않아요. 통화가 끝나면 통신 시스템을 재부팅해야겠어요.""
 OR
-$HeOrShe 고개를 들며 말한다. “아, 다시 오셨군요. 그나저나 통신 정보 태그에서 여전히 오류가 납니다. 한번 점검해 보시는 게 좋겠어요.”",,
+$HeOrShe 고개를 들며 말한다. ""아, 다시 오셨군요. 그나저나 통신 정보 태그에서 여전히 오류가 납니다. 한번 점검해 보시는 게 좋겠어요.""",,
 convDefaultGreeting2aristo,PickGreeting,"$contact_printedFirstReturnGreeting
 $voice == aristo","ShowPersonVisual
 FireAll PopulateOptions","""네? 아직 필요하신 것이 더 있으신 것 같군요.""",,
@@ -5025,9 +5025,9 @@ lppVolturnVisitDenied,DialogOptionSelected,"$option == lpp_volturnVisitStart
 $global.askoniaStandoff","$deniedShrineVisit = true 7
 FireAll PopulateOptions","공식 문장이 번쩍이며, 궤도 접근 당국이 셔틀의 항로 허가를 거부한다.
 
-“죄송합니다, 음, 워커 씨. 볼턴 성소는 현재 1급 적색 분쟁 지역입니다.” 관리는 진심으로 미안해하는 기색이다.
+""죄송합니다, 음, 워커 씨. 볼턴 성소는 현재 1급 적색 분쟁 지역입니다."" 관리는 진심으로 미안해하는 기색이다.
 
-“음, 반란 활동이 있었고 민간 셔틀을 노린 대공포 사고도 몇 차례 있었습니다. 질서가 회복될 때까지는 누구도 접근시킬 수 없습니다.”",lpp_volturnVisitStart2:계속,
+""음, 반란 활동이 있었고 민간 셔틀을 노린 대공포 사고도 몇 차례 있었습니다. 질서가 회복될 때까지는 누구도 접근시킬 수 없습니다.""",lpp_volturnVisitStart2:계속,
 lppVolturnVisitRazedSD,DialogOptionSelected,"$option == lpp_volturnVisitStart2
 $faction.id == sindrian_diktat
 $global.askoniaStandoffCompleted
@@ -5241,7 +5241,7 @@ FireBest DialogOptionSelected","사이먼이 당신을 힐끗 보더니, 사라�
 ""음, 결국 이렇게 됐군요.""",,
 lppVolturnRazedLuddicCurateLookB,DialogOptionSelected,$option == lpp_volturnRazedLuddicCurateLookB,,"사이먼이 힐끗 쳐다보고는 다시 생각에 잠긴다.
 
-“스탠드패스트라는 이름이었어요. 그녀가 그 자리에 있었는지는 사람들마다 의견이 엇갈리죠. 그러니까, 그 일이 벌어졌을 때 말이에요. 많은 사람이 떠났고, 그 ‘해결’ 이후에 많은 사람이 돌아왔어요. 우리는 지금도 다시 세우고 있어요.”
+""스탠드패스트라는 이름이었어요. 그녀가 그 자리에 있었는지는 사람들마다 의견이 엇갈리죠. 그러니까, 그 일이 벌어졌을 때 말이에요. 많은 사람이 떠났고, 그 ‘해결’ 이후에 많은 사람이 돌아왔어요. 우리는 지금도 다시 세우고 있어요.""
 
 그는 어깨를 으쓱하며 맞잡은 두 손을 여전히 모으고 있다.",lpp_shrineRazedFirstTime5:계속,
 lppVolturnRazedLuddicCurateLookBalt,DialogOptionSelected,$option == lpp_volturnRazedLuddicCurateLookBalt,,"사이먼이 귀하를 힐끗 보더니 다시 생각에 잠긴 채 고개를 돌린다.
@@ -5572,7 +5572,7 @@ FireAll LPPVolturnCurateResponses1","""축복을 준비하면 될 것 같아요.
 lppVolturnCurateDrinkTea,DialogOptionSelected,$option == lpp_volturnCurateDrinkTea,"$drankTea = true 0
 FireAll LPPVolturnCurateResponses1","차는 감칠맛이 진하다. 풀 향보다는 짭조름한 맛이 강하다.
 
-“소박한 현지 품종이에요,” 여자가 말한다. “점령 때문에 타르테시안 브라운은 구하기 힘들어졌죠.”",,
+""소박한 현지 품종이에요,"" 여자가 말한다. ""점령 때문에 타르테시안 브라운은 구하기 힘들어졌죠.""",,
 lppVolturnCurateAskSeeShrine,DialogOptionSelected,$option == lpp_volturnCurateAskSeeShrine,$player.luddicAttitudeAgnostic++,"""그럼, 제가 당신에게 그걸 보여주러 왔습니다.""라고 그녀는 말합니다. 
  
 ""사이먼?"" 그녀는 뒤에 있는 누군가에게 ""총을 치워도 됩니다.""라고 말합니다. 
@@ -5951,7 +5951,7 @@ lppJangalaShrineProtestDev,DialogOptionSelected,$option == lpp_jangalaProtestDev
 현지 MuniSec의 소규모 파견대가 고함치는 군중을 간신히 막아냅니다.",pp_JangalaShrineProtestStart:계속,
 DEVjangalaMakeItRainOpt,PopulateOptions,"$market.id == jangala
 $menuState == main
-$global.isDevMode",SetOptionColor dev_jangalaMakeItRainSel gray,,181:dev_jangalaMakeItRainSel:개발용: 크레딧 500000 지급!,
+$global.isDevMode",SetOptionColor dev_jangalaMakeItRainSel gray,,181:dev_jangalaMakeItRainSel:개발용 크레딧 500000 지급!,
 DEVjangalaMakeItRainSel,DialogOptionSelected,$option == dev_jangalaMakeItRainSel,AddCredits 500000,"좋아, 알겠어",,
 lppJangalaShrineProtest,DialogOptionSelected,"$option == marketVisitBar
 !$global.lpp_didJangalaProtest
@@ -6184,10 +6184,10 @@ lpp_jangalaShrineLeaveNoHook:떠난다",
 lppJangalaattendantUnprotected,DialogOptionSelected,$option == lpp_jangalaattendantUnprotected,,"""응 그것은 사실이야."" 수행원은 당신의 동기에 대해 의문을 제기하며 약간 식었습니다. ""우리는 관광객들을 낙담시키려고 노력합니다. 예배를 방해하는 일이니까요.""","lpp_jangalaattendantVisitOutside:""나는 구경꾼은 아니지만, 이 경험을 하고 싶다.""
 lpp_jangalaattendantVisitOutsideB:""나는 구경꾼이 아니다. 나의 믿음을 시험해 보고 싶다.""
 lpp_jangalaattendantVisit:""걱정하지 마세요, 저는 밖에 나갈 생각이 없어요.""",
-lppJangalaattendantVisit,DialogOptionSelected,$option == lpp_jangalaattendantVisit,,"“그럼요, 물론이죠. 순례자든 아니든 모두가 내부 성소에 들어가기 전에 간단한 정화 의식을 치르는 세정 시설로 안내해 드리겠습니다.”
+lppJangalaattendantVisit,DialogOptionSelected,$option == lpp_jangalaattendantVisit,,"""그럼요, 물론이죠. 순례자든 아니든 모두가 내부 성소에 들어가기 전에 간단한 정화 의식을 치르는 세정 시설로 안내해 드리겠습니다.""
 
 안내원이 당신을 신도 무리 쪽으로 밀어 넣기 시작한다.","lpp_jangalaVisitShrine:계속
-lpp_jangalaattendantVisitOutside:“잠깐만요. 사실 진짜 성소를 보러 밖으로 나가고 싶어요.”
+lpp_jangalaattendantVisitOutside:""잠깐만요. 사실 진짜 성소를 보러 밖으로 나가고 싶어요.""
 lpp_jangalaShrineLeaveNoHook:대신 떠나기",
 lppJangalaattendantVisitOutside,DialogOptionSelected,$option == lpp_jangalaattendantVisitOutside,"$option = lpp_jangalaattendantOutsideChoice 0
 FireBest DialogOptionSelected","승무원은 당신을 회의적인 눈으로 바라보고 있습니다. 
@@ -11152,7 +11152,7 @@ ShowLargePlanet","보르나뉴가 고개를 끄덕여 동의합니다.
 # ........ and you nope out"
 BFFIapRaidOutro7,DialogOptionSelected,$option == bffi_mpRaidOutro7,,"의무실로 가는 길에 통신 장교가 당신을 가로막는다. 결연하면서도 미안한 기색이다.
 
-“$PlayerSirOrMadam. 지역 보안 당국이 올리나두 데마콘에 대한, 아, 공격 사건을 조사하는 동안 모든 함대는 궤도에 머물라는 일괄 명령을 내렸습니다.”","bffi_mpRaidOutro8:“우리는 교통 관제에 등록되지 않은 거죠, 맞죠?”",
+""$PlayerSirOrMadam. 지역 보안 당국이 올리나두 데마콘에 대한, 아, 공격 사건을 조사하는 동안 모든 함대는 궤도에 머물라는 일괄 명령을 내렸습니다.""","bffi_mpRaidOutro8:""우리는 교통 관제에 등록되지 않은 거죠, 맞죠?""",
 BFFIapRaidOutro8,DialogOptionSelected,$option == bffi_mpRaidOutro8,,"""맞습니다, $playerSirOrMadam,"" 그들이 대답합니다. ""하지만 현재 높아진 경계 상태는 $shipOrFleet의 탈궤도 연소를 감지할 것으로 예상됩니다.""","bffi_mpRaidOutro9:""그러면 갈 때 빨리 가는 게 낫겠군요.""",
 BFFIapRaidOutro9,DialogOptionSelected,$option == bffi_mpRaidOutro9,"$player.bffi_postMenesParty = true
 $player.bffi_raidedForRelic = true
@@ -13959,9 +13959,9 @@ CMSNTextWelcomePart1_tritachyon,CMSNTextWelcomePart1,$faction.id == tritachyon,,
 
 ""그리고, 아, 트라이링크에도 추가해 드려도 괜찮을까요? 떠오르는 스타들과 교류하는 것을 늘 좋아하거든요...""",,
 CMSNTextWelcomePart2_tritachyon,CMSNTextWelcomePart2,$faction.id == tritachyon,,"""당신이 소중한 팀원이 되었으니 이제 제가 당신을 위해 해줄 수 있는 일이 더 있을까요?""",,
-CMSNTextChangeMind_tritachyon,CMSNTextChangeMind,$faction.id == tritachyon,,"“아, 누가 가장 좋은 조건을 제시하는지 여기저기 알아보고 계시는군요. 맞습니까? 현명하시네요. 물론 우리가 논의한 내용에는 트라이-타키온의 표준 비밀유지계약이 적용됩니다.”
+CMSNTextChangeMind_tritachyon,CMSNTextChangeMind,$faction.id == tritachyon,,"""아, 누가 가장 좋은 조건을 제시하는지 여기저기 알아보고 계시는군요. 맞습니까? 현명하시네요. 물론 우리가 논의한 내용에는 트라이-타키온의 표준 비밀유지계약이 적용됩니다.""
 
-“오늘 더 도와드릴 일이 있을까요?”",,
+""오늘 더 도와드릴 일이 있을까요?""",,
 CMSNResignAskToConfirm_tritachyon,CMSNResignAskToConfirm,$faction.id == tritachyon,,"""확실합니까? 당신은 당신의 경력을 발전시킬 수 있는 환상적인 기회를 놓치게 될 것입니다. 결국 Tri-Tachyon은 스스로에게 보상하는 사람들에게 보상을 줍니다. 그리고 회사 내에서 이것을... .약점.""",,
 CMSNResignConfirmed_tritachyon,CMSNResignConfirmed,$faction.id == tritachyon,,"""네 마음은 변함 없을 것 같은데. 누군가가 더 좋은 제안을 했었지, 그렇지? 아니, 아무 말도 하지 마. 충분히 이해해.
  
@@ -13980,9 +13980,9 @@ CMSNTextSuitedPart1_persean,CMSNTextSuitedPart1,$faction.id == persean,,"""흠. 
 CMSNTextSuitedPart2_persean,CMSNTextSuitedPart2,$faction.id == persean,,"""그럼 어때요? 8대 조항에 대한 테스트는 사실 형식적인 것에 불과하고, 연맹 회원이 서명 후 최대 1주기까지 수수료 거부권을 제출할 수 있지만 이런 일은 거의 발생하지 않습니다. 수락하시겠습니까?""",,
 CMSNTextWelcomePart1_persean,CMSNTextWelcomePart1,$faction.id == persean,,"""훌륭합니다! 섹터의 자유 세계를 대표하여 페르세우스 리그에 오신 것을 환영합니다.""",,
 CMSNTextWelcomePart2_persean,CMSNTextWelcomePart2,$faction.id == persean,,"""내가 당신을 위해 더 할 수 있는 일은 없나요?""",,
-CMSNTextChangeMind_persean,CMSNTextChangeMind,$faction.id == persean,,"“알겠습니다. 위험한 임무이고, 연맹의 이상을 지키려면 특별한 자질이 필요하죠. 이 제안을 거절하는 것은 부끄러운 일이 아닙니다. 결국 우리가 싸우는 이유도 바로 당신이 이 결정을 스스로 내릴 자유를 지키기 위해서니까요.”
+CMSNTextChangeMind_persean,CMSNTextChangeMind,$faction.id == persean,,"""알겠습니다. 위험한 임무이고, 연맹의 이상을 지키려면 특별한 자질이 필요하죠. 이 제안을 거절하는 것은 부끄러운 일이 아닙니다. 결국 우리가 싸우는 이유도 바로 당신이 이 결정을 스스로 내릴 자유를 지키기 위해서니까요.""
 
-“그 밖에 제가 도와드릴 일이 있을까요?”",,
+""그 밖에 제가 도와드릴 일이 있을까요?""",,
 CMSNResignAskToConfirm_persean,CMSNResignAskToConfirm,$faction.id == persean,,"""확실합니까? 리그는 우리의 원칙을 지키기 위해 당신과 같은 사람들이 필요합니다. 비록 당신의 권리 내에서, 당신이 지금 떠나면 리그의 덜 관대한 구성원들은 그러한 충성심에 대한 배신으로 인식되는 것을 의심하거나 심지어 보복할 수도 있습니다. """,,
 CMSNResignConfirmed_persean,CMSNResignConfirmed,$faction.id == persean,,"""마음을 바꿀 생각이 없으신 듯하군요. 연맹을 대표하여, 지금까지의 복무에 감사드리며 직접 사직서를 제출하신 예의에도 감사를 표합니다.""
 
@@ -14200,9 +14200,9 @@ $entity.distressResponse score:1000","$distressTalkedToPlayerBefore = true
 $cutCommLinkPolite = true 0
 $entity.distressNoHail = true
 DistressResponse init
-FireBest DCallShowAidOptions","“우리가 나타나서 한시름 놓였겠죠?”
+FireBest DCallShowAidOptions","""우리가 나타나서 한시름 놓였겠죠?""
 
-“자, 무엇이 필요하셨습니까?”",,
+""자, 무엇이 필요하셨습니까?""",,
 dcall_openCommsRepeat,OpenCommLink,"RepIsAtWorst $faction.id SUSPICIOUS
 $entity.distressResponse score:1000","$entity.distressNoHail = true
 $cutCommLinkPolite = true 0
@@ -14950,15 +14950,15 @@ OR
 oc_savingOnCombaPay:""솔직히 말해서, 전투 수당을 조금 아끼려고 했을 뿐입니다.""",
 oc_officerAnswerSelComplainAgain,DialogOptionSelected,"$complainedRecently
 $option == officerAnswer","ShowPersonVisual
-SetStoryOption oc_convinceToStay 1 convinceOfficer ui_char_spent_story_point_leadership ""Convinced officer to stay in your fleet despite command arrangement irregularities""","“들으세요, $playerSirOrMadam. 이런 일이 전에도 있었습니다. 당신이 저를 놔두지 않으면 제 일을 할 수 없어요.” $heOrShe 말한다.
+SetStoryOption oc_convinceToStay 1 convinceOfficer ui_char_spent_story_point_leadership ""Convinced officer to stay in your fleet despite command arrangement irregularities""","""들으세요, $playerSirOrMadam. 이런 일이 전에도 있었습니다. 당신이 저를 놔두지 않으면 제 일을 할 수 없어요."" $heOrShe 말한다.
 
-“이건 단순히 크레딧의 문제가 아닙니다. 자존심의 문제예요... 그리고 존중의 문제죠. 제가 전투에서 지휘할 만큼 저를 존중하지 못하신다면, 아마 당신의 조직은 제 전문성에 맞는 곳이 아닐 겁니다.”
+""이건 단순히 크레딧의 문제가 아닙니다. 자존심의 문제예요... 그리고 존중의 문제죠. 제가 전투에서 지휘할 만큼 저를 존중하지 못하신다면, 아마 당신의 조직은 제 전문성에 맞는 곳이 아닐 겁니다.""
 OR
-“$PlayerSirOrMadam,” $hisOrHer 눈빛은 회의적인 정도를 넘어섭니다. “당신을 믿고 싶지만, 저는 말보다 행동을 중시합니다. 실례지만, 그런 말은 전에도 들은 적이 있어요.”
+""$PlayerSirOrMadam,"" $hisOrHer 눈빛은 회의적인 정도를 넘어섭니다. ""당신을 믿고 싶지만, 저는 말보다 행동을 중시합니다. 실례지만, 그런 말은 전에도 들은 적이 있어요.""
 OR
-“$playerSirOrMadam, 변명을 하는 건 제 일이 아닙니다. 제 부하들에게 뭐라고 말하라는 겁니까? 전투에서 저를 지휘하는 능력을 믿지 않는다고요?”
+""$playerSirOrMadam, 변명을 하는 건 제 일이 아닙니다. 제 부하들에게 뭐라고 말하라는 겁니까? 전투에서 저를 지휘하는 능력을 믿지 않는다고요?""
 
-$HeOrShe 무시하듯 $hisOrHer 고개를 젓는다. “저는 전문가입니다. 그렇게 대우받지 못한다면 제 일을 할 수 없어요.”","oc_convinceToStay:“들으세요, 어떻게든 이 일이 잘 되도록 방법을 찾읍시다...”
+$HeOrShe 무시하듯 $hisOrHer 고개를 젓는다. ""저는 전문가입니다. 그렇게 대우받지 못한다면 제 일을 할 수 없어요.""","oc_convinceToStay:""들으세요, 어떻게든 이 일이 잘 되도록 방법을 찾읍시다...""
 oc_letThemGo:사직을 품위 있게 받아들인다",
 oc_offerApologySel,DialogOptionSelected,$option == oc_offerApology,,"고개를 끄덕인다. ""감사합니다, $playerSirOrMadam. 실망시키지 않겠습니다.""
 OR
@@ -15395,11 +15395,11 @@ $player.metIscare = true","당신이 다가가자 $heOrShe가 이를 바라보�
  
 $HeOrShe는 잠시 후 합류하겠다고 약속하며 다른 장교들을 해산시키더니 시선을 사로잡습니다. ""딜레탕트. 너랑 비교해서 말야. 학원의 새로운 학장님에 대해 들어본 적이 있을 거라 믿느냐?""","goToGA_barEvent1a:""새로운 게 뭐야?""
 goToGA_barEvent1b:""아, Galatia Academy에 새로운 최고 경영자가 생겼나요?""",
-goToGA_barEvent1a,DialogOptionSelected,$option == goToGA_barEvent1a,,"“실례했습니다.” 그가 멋쩍게 웃는다. “우리 상아탑 학자들은 자기 세계에 너무 빠져 있다 보니. 모든 게 다음 논문, 다음 학회 중심이죠.”
+goToGA_barEvent1a,DialogOptionSelected,$option == goToGA_barEvent1a,,"""실례했습니다."" 그가 멋쩍게 웃는다. ""우리 상아탑 학자들은 자기 세계에 너무 빠져 있다 보니. 모든 게 다음 논문, 다음 학회 중심이죠.""
 
 선임 학자가 손을 내저어 그 모든 것을 털어 버린다.
 
-“새 학장 말입니다. 칼리코어 학장과 관련된 그 난처한 사건 이후로 아카데미는 새 지도부 아래 들어섰죠. 대담한 지도부 말입니다. 새 학장, 아나히타 베어드를 위하여!” 그가 잔을 들어 건배를 청한다.
+""새 학장 말입니다. 칼리코어 학장과 관련된 그 난처한 사건 이후로 아카데미는 새 지도부 아래 들어섰죠. 대담한 지도부 말입니다. 새 학장, 아나히타 베어드를 위하여!"" 그가 잔을 들어 건배를 청한다.
 
 그제야 당신도 무언가가 담긴 잔을 들고 있다는 것을 알아챈다.","goToGA_barEvent2a:잔을 든다
 goToGA_barEvent2b:잔을 바에 내려놓는다",
@@ -16200,11 +16200,11 @@ GAKAGargoyleGreeting_GET_HACK_HARDWARE,PickGreeting,"$id == gargoyle
 Call $global.gaKA_ref updateData
 $gaKA_stage == GET_HACK_HARDWARE score:1000",ShowPersonVisual,"통신 ID를 입력하자, 손이 빛나는 ‘확인’ 문장 위에서 멈춘다. 통신 장교가 고개를 끄덕인다. 이번에는 가고일이 어떤 놀라운 것을 보내 재미를 보려 할지 대비하고 있다.
 
-매혹적인 프랙탈 전장 화면이 사라지고, 익숙한 얼굴이 장난스럽게 씩 웃으며 나타난다. “오, $playerFirstName, 노바 맥시오스를 찾는 데 애먹고 있나? 내가 도와주지. ‘아기의 첫 항성도’를 보내 줄게.”
+매혹적인 프랙탈 전장 화면이 사라지고, 익숙한 얼굴이 장난스럽게 씩 웃으며 나타난다. ""오, $playerFirstName, 노바 맥시오스를 찾는 데 애먹고 있나? 내가 도와주지. ‘아기의 첫 항성도’를 보내 줄게.""
 
 트라이패드가 부드럽게 울린다.
 
-“어서 읽어 봐. ‘M은 마게크의 M’을 찾아봐. 너라면 알아낼 수 있어. 널 믿어.” 가고일은 몸을 돌려 손을 흔들고, 통신은 스스로 끊어진다.",cutCommLinkNoText:계속,
+""어서 읽어 봐. ‘M은 마게크의 M’을 찾아봐. 너라면 알아낼 수 있어. 널 믿어."" 가고일은 몸을 돌려 손을 흔들고, 통신은 스스로 끊어진다.",cutCommLinkNoText:계속,
 "# Talk to Gargoyle after got transmitter, not installed",,,,,,
 GAKAGargoyleGreeting_INSTALL_HACK,PickGreeting,"$id == gargoyle
 Call $global.gaKA_ref updateData
@@ -16237,9 +16237,9 @@ GAKABairdGreeting_RETREIVE_ARCHIVE,PopulateOptions,"$id == baird
 Call $global.gaKA_ref updateData
 $gaKA_stage == RETREIVE_ARCHIVE score:1000",,,10:gaKA_tellBaird3:Baird에게 해킹 장치 설치에 대해 알려준다,
 GAKABairdGreeting_RETREIVE_ARCHIVE_Sel,DialogOptionSelected,$option == gaKA_tellBaird3,"AdjustRepActivePerson INHOSPITABLE -5
-$gaKA_bairdAlreadyYelledAtYou = true 10","“가고일에게서 해독된 칼리코어 아카이브를 받지도 않은 채로, 이 해킹 장치를 설치하고 여기로 돌아왔단 말인가?”
+$gaKA_bairdAlreadyYelledAtYou = true 10","""가고일에게서 해독된 칼리코어 아카이브를 받지도 않은 채로, 이 해킹 장치를 설치하고 여기로 돌아왔단 말인가?""
 
-베어드가 안경을 벗고 일어선다. 평소의 차분함은 완전히 무너졌다. 그녀가 소리친다. “지금 당장 가! 다른 놈이 먼저 가져가기 전에 아카이브를 가져와! 뭘 기다리는 거야, 가라고!”",cutCommLink:계속,
+베어드가 안경을 벗고 일어선다. 평소의 차분함은 완전히 무너졌다. 그녀가 소리친다. ""지금 당장 가! 다른 놈이 먼저 가져가기 전에 아카이브를 가져와! 뭘 기다리는 거야, 가라고!""",cutCommLink:계속,
 "# talk to Scylla Coureuse, any time after she's at the academy",,,,,,
 gaKACoureuseBairdOpt,PopulateOptions,"$id == coureuse
 $global.gaKA_missionCompleted
@@ -17192,7 +17192,7 @@ GAFCSiyavongFikenhildOtherPeople,DialogOptionSelected,$option == gaFC_fikenhildS
  
 ""글쎄, $playerName님, 저는 우연히 이런 사람들 중 한 명입니다. 그녀는 중요합니다. 더 정확하게는 그녀에게 올바른 기회가 주어진다면 그녀는 중요해질 수 있습니다.""
  
-그는 몸을 기울이고 부드럽게 말했다. ""그녀가 하찮은 존재로 남아 있기를 원하는 사람들이 있습니다. 어쩌면 영원히. 내 생각에는... 우리는 그렇게 해서는 안 될 것 같아요. 당신의 '다른 사람'도 이 점에 대해 내 생각에 동의하는 것 같아요. , 조금이라도.""",,
+그는 몸을 기울이고 부드럽게 말했다. ""그녀가 하찮은 존재로 남아 있기를 원하는 사람들이 있습니다. 어쩌면 영원히. 내 생각에는... 우리는 그렇게 해서는 안 될 것 같아요. 당신의 '다른 사람'도 이 점에 대해 내 생각에 동의하는 것 같아요. , 조금이라도.""",gaFC_fikenhildSiyavongOtherPeople2:계속,
 GAFCSiyavongFikenhildOtherPeople2,DialogOptionSelected,$option == gaFC_fikenhildSiyavongOtherPeople2,"$global.gaFC_searchIsirah = true
 $global.gaFC_gotIsirahLeadFromSiyavong = true
 Call $global.gaFC_ref updateStage
@@ -17256,7 +17256,7 @@ $metBefore = $player.metSiyavong 0
 $player.metSiyavong = true
 FireAll PopulateOptions","통신 연결이 이루어지기 전, 연맹 해군 정보부 산하 어느 부서의 절제된 문장(紋章)이 잠시 화면에 머문다.
 
-“안녕하십니까, 저는 페르세우스 연맹 함대 정보국 소속 특수 요원 핀레이 시야봉입니다. 무엇을 도와드릴까요?”
+""안녕하십니까, 저는 페르세우스 연맹 함대 정보국 소속 특수 요원 핀레이 시야봉입니다. 무엇을 도와드릴까요?""
 
 남자는 빳빳하게 다린 제복을 입고, 모든 것을 안다는 듯한 반쯤 짓는 미소를 띠고 있다.",,
 SiyavongGreeting,PickGreeting,"$id == siyavong score:1000
@@ -17266,7 +17266,7 @@ $contact_printedFirstReturnGreeting = true 0
 $metBefore = $player.metSiyavong 0
 FireAll PopulateOptions","연결되기 전, 통신망은 잠시 절제된 문장의 페르세우스 연맹 함대 정보국 로고에 머문다.
 
-“인사드립니다, $TitlePL $playerLastName.” 시야봉이 말한다. “무엇을 도와드릴까요?”",,
+""인사드립니다, $TitlePL $playerLastName."" 시야봉이 말한다. ""무엇을 도와드릴까요?""",,
 SiyavongGreetingAgain,PickGreeting,"$id == siyavong score:1000
 $contact_printedFirstReturnGreeting","BeginConversation siyavong
 ShowPersonVisual
@@ -17286,7 +17286,7 @@ $player.metSiyavong = true
 FireAll PopulateOptions
 #FireAll GAFCSiyavongStonewallGreetOptions","통신 연결이 잠시 유지되다가, 페르세우스 연맹 함대 정보국의 절제된 문장(紋章)이 떠오르며 연결된다.
 
-“안녕하십니까, 저는 페르세우스 연맹 함대 정보국 소속의 핀레이 시야봉 중위입니다.” 시야봉이 말한다. “무엇을 도와드릴까요?”",,
+""안녕하십니까, 저는 페르세우스 연맹 함대 정보국 소속의 핀레이 시야봉 중위입니다."" 시야봉이 말한다. ""무엇을 도와드릴까요?""",,
 gaFCsiyavongGreetingInfodump,PickGreeting,"$id == siyavong score:1000
 !$global.gaFC_gotIsirahLeadFromZal
 $global.gaFC_triedToSeeCavin
@@ -18500,8 +18500,7 @@ cutCommLink:통신 링크 종료",
 postGAFCNewArchon2,DialogOptionSelected,$option == postGAFC_newArchonAsk2,"$option = postGAFC_newArchonAsk2opts 0
 FireBest DialogOptionSelected","$PersonName 이 당신을 내려다보며 ""당신의 기지 중 누군가는 이해하지 못할 거라고 확신합니다, 함장님. 저는 한난 계통에 속해 있습니다. 나는 의무를 집니다."" $heOrShe는 특별한 강조, 특별한 노블리스 오블리주로 이 단어를 말합니다. .
  
-""나는 세대가 요구하는 대로 시간을 할애한 다음 좀 더 적합한 직책을 맡기로 합의했습니다. 아마도 뭔가의 차관으로서. 아마도 제독직?"" $HeOrShe는 ""물론 그건 시작일 뿐입니다. 많은 사랑하는 사촌들과 달리 저는 더 큰 야망을 가지고 있고, 그 야망을 이루기 위해서는 희생해야 합니다. 그래서""라고 웃습니다. $PersonName 이 $hisOrHer의 손을 펼쳐서 Laicaille Habitat를 나타냅니다.","postGAFC_newArchonAsk3:""정말 안됐겠네요. 서비스에 감사드립니다.""
-cutCommLink:""흥미롭군요. 잘 하고 계세요!"" (떠난다)",
+""나는 세대가 요구하는 대로 시간을 할애한 다음 좀 더 적합한 직책을 맡기로 합의했습니다. 아마도 뭔가의 차관으로서. 아마도 제독직?"" $HeOrShe는 ""물론 그건 시작일 뿐입니다. 많은 사랑하는 사촌들과 달리 저는 더 큰 야망을 가지고 있고, 그 야망을 이루기 위해서는 희생해야 합니다. 그래서""라고 웃습니다. $PersonName 이 $hisOrHer의 손을 펼쳐서 Laicaille Habitat를 나타냅니다.",,
 postGAFCNewArchon2opts,DialogOptionSelected,$option == postGAFC_newArchonAsk2opts,,,"postGAFC_newArchonAsk3b:""이 직위가 정말 큰 부담이겠군요. 서비스에 감사드립니다."" (빈정거림)
 postGAFC_newArchonAsk3:""이 직위가 정말 큰 부담이겠군요. 서비스에 감사드립니다.""
 cutCommLink:""흥미롭군요. 계속 좋은 활동 하세요."" (자리를 뜬다)",
@@ -19882,16 +19881,16 @@ gaATGIntroHub1option3daud,gaATGIntroHub1Options,"$player.metDaud
 gaATGIntroHub1optionPL,gaATGIntroHub1Options,"!$askedWhyNotMe
 $player.isLeagueMember",,,"gaATG_introAskMePL:""저는 기술적으로 연맹의 데마르콘입니다. 제가 다우드와 이야기할 수 있어요.""",
 gaATGIntroHub1option1,gaATGIntroHub1Options,"!$askedWhoYaribay
-!$player.isLeagueMember",,,"1:gaATG_introAsk1:""Yaribay 세력이 뭐야?""  ",
+!$player.isLeagueMember",,,"gaATG_introAsk1:""Yaribay 세력이 뭐야?""  ",
 gaATGIntroHub1option1PL,gaATGIntroHub1Options,"!$askedWhoYaribay
 $player.isLeagueMember",,,"gaATG_introAsk1:""젠스 야리베이에 대해 어떻게 생각하시나요?""",
 gaATGIntroHub1option2,gaATGIntroHub1Options,"!$askedWhyHelp
-!$player.isLeagueMember",,,"2:gaATG_introAsk2:""Yaribay사람이 왜 날 도와주는거야? 아니면 너야?""",
+!$player.isLeagueMember",,,"gaATG_introAsk2:""Yaribay사람이 왜 날 도와주는거야? 아니면 너야?""",
 gaATGIntroHub1option2PL,gaATGIntroHub1Options,"!$askedWhyHelp
 $player.isLeagueMember",,,"gaATG_introAsk2:""왜 젠스 야리베이가 당신을 도와줄까요?""",
 gaATGIntroHub1option3,gaATGIntroHub1Options,"!$askedNotDirectly
-!$player.metDaud",,,"3:gaATG_introAsk3:""왜 Hegemon과 직접 대화를 하지 못하나요?""",
-gaATGIntroHub1option4,gaATGIntroHub1Options,,,,"4:gaATG_introGotIt:""Yaribay에게 신임장을 받아 Hegemon과 대화해. 알았어.""",
+!$player.metDaud",,,"gaATG_introAsk3:""왜 Hegemon과 직접 대화를 하지 못하나요?""",
+gaATGIntroHub1option4,gaATGIntroHub1Options,,,,"gaATG_introGotIt:""Yaribay에게 신임장을 받아 Hegemon과 대화해. 알았어.""",
 GAATGintroAsk3daud,DialogOptionSelected,$option == gaATG_introAsk3daud,$saidDaud1 = true 0,"""네, 물론이죠. 그 사건은 기억합니다.""
 
 베어드가 안경 너머로 당신을 바라본다.
@@ -19902,16 +19901,16 @@ gaATG_introAsk3daudC:""먼저 시작한 건 그들이고, 끝낸 건 저예요."
 GAATGintroAsk3daudA,DialogOptionSelected,$option == gaATG_introAsk3daudA,FireAll gaATGIntroHub1Options,"""그래요."" 그녀가 작고 만족스러운 미소를 짓는다.
 
 ""다우드도 타협해야 한다는 걸 알게 되겠죠. 그는 야리베이 가문과 연결되길 원하는데, 내가 정한 조건으로만 나와 거래해야 할 겁니다. 당신과 함께요.""",,
-GAATGintroAsk3daudB,DialogOptionSelected,$option == gaATG_introAsk3daudB,FireAll gaATGIntroHub1Options,"“제 생각에는 굳이 말하지 않아도 뻔한 이유 때문에, 그는 당신과 대화하는 것을 반기지 않을 겁니다.”
+GAATGintroAsk3daudB,DialogOptionSelected,$option == gaATG_introAsk3daudB,FireAll gaATGIntroHub1Options,"""제 생각에는 굳이 말하지 않아도 뻔한 이유 때문에, 그는 당신과 대화하는 것을 반기지 않을 겁니다.""
 
 그녀는 작고 만족스러운 미소를 짓는다.
 
-“하지만 다우드에게 타협할 줄 알아야 한다는 것을 가르칠 생각이에요. 그는 젠스 야리베이와 연줄을 원하고, 그것을 얻으려면 제가 정한 조건으로, 당신과 함께 저를 상대해야 할 겁니다.”",,
-GAATGintroAsk3daudC,DialogOptionSelected,$option == gaATG_introAsk3daudC,FireAll gaATGIntroHub1Options,"“그래, 잘했어요.” 베어드가 비꼬듯 말한다. “다만 조금 더 섬세한 작전에서도 역할을 해 주었으면 해요.”
+""하지만 다우드에게 타협할 줄 알아야 한다는 것을 가르칠 생각이에요. 그는 젠스 야리베이와 연줄을 원하고, 그것을 얻으려면 제가 정한 조건으로, 당신과 함께 저를 상대해야 할 겁니다.""",,
+GAATGintroAsk3daudC,DialogOptionSelected,$option == gaATG_introAsk3daudC,FireAll gaATGIntroHub1Options,"""그래, 잘했어요."" 베어드가 비꼬듯 말한다. ""다만 조금 더 섬세한 작전에서도 역할을 해 주었으면 해요.""
 
 그녀는 작은 만족의 미소를 짓는다.
 
-“다우드에게 타협할 줄 알아야 한다는 걸 가르칠 생각이에요. 그는 젠스 야리베이와 연결되고 싶어 하는데, 그걸 얻으려면 제가 정한 조건으로, 당신과 함께, 저를 상대해야 할 거예요.”",,
+""다우드에게 타협할 줄 알아야 한다는 걸 가르칠 생각이에요. 그는 젠스 야리베이와 연결되고 싶어 하는데, 그걸 얻으려면 제가 정한 조건으로, 당신과 함께, 저를 상대해야 할 거예요.""",,
 gaATGintroAskMePL,DialogOptionSelected,$option == gaATG_introAskMePL,"$askedWhyNotMe = true 0
 FireAll gaATGIntroHub1Options","""데마르콘."" 베어드가 그 직함을 경멸적인 재미와 함께 발음한다.
 
@@ -20066,12 +20065,12 @@ RemoveOption gaATG_contactYaribay1PL_didBFFI2
 RemoveOption gaATG_contactYaribay1PL_didBFFI3","""물론이죠."" 그가 눈을 깜빡인다.
 
 호루스는 아주 의도적으로 그 정도에서 그칩니다. 사과도, 감사도 없이.",,
-gaATGcontactYaribay1,DialogOptionSelected,$option == gaATG_contactYaribay1,,"“프로보스트... 아.” 그의 얼굴이 굳는다.
+gaATGcontactYaribay1,DialogOptionSelected,$option == gaATG_contactYaribay1,,"""프로보스트... 아."" 그의 얼굴이 굳는다.
 
-“이건 분명... 그러니까, 대체 무슨 일입니까?”
+""이건 분명... 그러니까, 대체 무슨 일입니까?""
 
-이제 그의 온전한 관심이 당신에게 쏠린다.","gaATG_contactYaribay2a:“고위 외교 신임장이 필요합니다. 하이 헤게모니 다우드와 대화해야 해요.”
-gaATG_contactYaribay2b:“프로보스트가 전할 메시지가 있습니다. 들을 준비가 되셨다면요.”",
+이제 그의 온전한 관심이 당신에게 쏠린다.","gaATG_contactYaribay2a:""고위 외교 신임장이 필요합니다. 하이 헤게모니 다우드와 대화해야 해요.""
+gaATG_contactYaribay2b:""프로보스트가 전할 메시지가 있습니다. 들을 준비가 되셨다면요.""",
 gaATGcontactYaribay2a,DialogOptionSelected,$option == gaATG_contactYaribay2a,,"""무엇?"" 그는 믿을 수 없다고 말합니다. ""대패권자 본인이요? 제가 왜- 아, 그... 상황이군요. 알겠습니다."" 아, 이제 학장님에게 협박을 당하는 사람들에게서 기대할 수 있는 체념의 표정이 보입니다. 
  
 ""그렇습니다. 물론입니다. 베어드 학장님""이라고 그는 말합니다. ""그 사람이 나한테 메시지를 보낸 것 같은데?""",gaATG_contactYaribay3:Baird의 녹음된 메시지 전송,
@@ -20118,11 +20117,11 @@ gaATGcontactYaribayA2,DialogOptionSelected,$option == gaATG_contactYaribayA2,"Ad
 FireAll GAATGcontactYaribayHub","호루스는 ""훌륭해요. 감사합니다.""라고 미소를 지었습니다.",,
 gaATGcontactYaribayA2daud,DialogOptionSelected,"$option == gaATG_contactYaribayA2
 $player.discussedHegemonyDefeat","AdjustRepPerson horus_yaribay COOPERATIVE 1
-FireAll GAATGcontactYaribayHub","“제안은 고맙습니다, 선장. 정말로 고맙습니다.”
+FireAll GAATGcontactYaribayHub","""제안은 고맙습니다, 선장. 정말로 고맙습니다.""
 
 호루스가 다소 불편한 듯 미소 짓는다.
 
-“하지만 헤게모니와의 과거를 생각하면... 다우드가 선장의 좋은 뜻을 우리가 바라는 만큼의 취지로 받아들일지는 확신이 서지 않습니다.”",,
+""하지만 헤게모니와의 과거를 생각하면... 다우드가 선장의 좋은 뜻을 우리가 바라는 만큼의 취지로 받아들일지는 확신이 서지 않습니다.""",,
 gaATGcontactYaribayA3,DialogOptionSelected,$option == gaATG_contactYaribayA3,FireAll GAATGcontactYaribayHub,"호루스가 시선을 비키며 생각에 잠긴다.
 
 ""그렇겠죠. 하지만 대중은 얼마든지 흔들릴 수 있습니다. 그들은 변덕스럽고, 결국 해야 할 일을 하게 될 겁니다.""",,
@@ -20371,12 +20370,12 @@ $player.discussedHegemonyDefeat",,"그의 목소리에는 전에 들었던 것�
 
 다우드가 데이터패드를 두드리자, 조선소 환기 장치의 웅성거림을 무디게 만드는 프라이버시 장이 펼쳐진다.
 
-“기본 원칙을 정하지. 네 개인 식민 사업에 대해서는 논의할 것이 없다. 우리는 그 얘기를 하러 온 게 아니다.”
+""기본 원칙을 정하지. 네 개인 식민 사업에 대해서는 논의할 것이 없다. 우리는 그 얘기를 하러 온 게 아니다.""
 
-“베어드 감독관 이야기를 하지.” 그는 어조를 겨우 알아챌 수 있을 만큼만 누그러뜨린다. “게이트는 벌써 몇 개나 연결했나?”","gaATG_daudMeeting9a:“바로 그 얘기를 하려고 했습니다.”
-gaATG_daudMeeting9b:“작업 중입니다.”
-gaATG_daudMeeting9:“아니요, 아직입니다.”
-gaATG_daudMeeting9c:“여기 온 김에 우리 조건을 다시 협의할 수 있을까요...”",
+""베어드 감독관 이야기를 하지."" 그는 어조를 겨우 알아챌 수 있을 만큼만 누그러뜨린다. ""게이트는 벌써 몇 개나 연결했나?""","gaATG_daudMeeting9a:""바로 그 얘기를 하려고 했습니다.""
+gaATG_daudMeeting9b:""작업 중입니다.""
+gaATG_daudMeeting9:""아니요, 아직입니다.""
+gaATG_daudMeeting9c:""여기 온 김에 우리 조건을 다시 협의할 수 있을까요...""",
 gaATGdaudMeeting9a,DialogOptionSelected,$option == gaATG_daudMeeting9a,"$option = gaATG_daudMeeting9 0
 FireBest DialogOptionSelected",,,
 gaATGdaudMeeting9b,DialogOptionSelected,$option == gaATG_daudMeeting9b,"$option = gaATG_daudMeeting9 0
@@ -21424,7 +21423,7 @@ gaATGkantaServicesForZal1,DialogOptionSelected,$option == gaATG_kantaServicesFor
 
 칸타가 앉은 왕좌로 종종걸음 올라가 그녀의 귀에 속삭이고 귀를 기울인다. 잠시 의논을 마친 박사는 만족한 듯 앞으로 나서서 당신에게 말을 건넨다.
 
-“위대한 군주께서는 그녀의 왕국에 대한 당신의 지식에 흥미를 느끼셨습니다.” 시도니아가 극적인 효과를 즐기며 낭랑하게 읊는다. “외곽 일가와 섹터 곳곳에서 위대한 칸타를 감시하는 종복들이 선장 $playerName의 영리함을 속삭였을 때, 그 말들은 단순한 중성미자 유령이 아니었습니다.”",gaATG_kantaServicesForZal2:계속,
+""위대한 군주께서는 그녀의 왕국에 대한 당신의 지식에 흥미를 느끼셨습니다."" 시도니아가 극적인 효과를 즐기며 낭랑하게 읊는다. ""외곽 일가와 섹터 곳곳에서 위대한 칸타를 감시하는 종복들이 선장 $playerName의 영리함을 속삭였을 때, 그 말들은 단순한 중성미자 유령이 아니었습니다.""",gaATG_kantaServicesForZal2:계속,
 gaATGkantaServicesForZal2,DialogOptionSelected,$option == gaATG_kantaServicesForZal2,"$option = gaATG_kantaWield 0
 FireBest DialogOptionSelected","그의 목소리는 어두워졌다. ""하지만 여기서 당신의 여행은 끝이 납니다, 함장님. 정말 무례하군요!"" 그는 무기를 들고 있는 경비병들에게 손짓합니다. ""군벌님이-""",,
 gaATGkantaWield,DialogOptionSelected,$option == gaATG_kantaWield,,"딸깍거리는 소리와 함께 칸타 자신이 일어섰고, 그녀의 증폭된 목소리는 사이도니아 박사를 압도했습니다. ""우리는 포식자, 사냥꾼, 사기꾼, 전사를 봅니다. 우리는 무기를 봅니다. 우리는 당신을 휘두를 것입니다.""
@@ -22436,11 +22435,11 @@ asebScholarshipCauseCsel,DialogOptionSelected,$option == aseb_scholarshipCauseC,
 $player.ethosKnowledge++
 $player.scholarshipThemeUseAI = true
 $option = aseb_scholarshipOutro 0
-FireBest DialogOptionSelected","“아, 음, 흥미롭군요.” 그가 말한다. “저희가 좀, 음, 해야 할 것 같습니다. 헤게모니에는 특정한 규정이...”
+FireBest DialogOptionSelected","""아, 음, 흥미롭군요."" 그가 말한다. ""저희가 좀, 음, 해야 할 것 같습니다. 헤게모니에는 특정한 규정이...""
 
 그는 기침을 하며 문장을 끝맺지 않으려는 뻔한 핑계를 댄다.
 
-“다 표현의 문제예요, 걱정 마세요.” 그는 잠시 단말기를 두드린다. “됐어요. 이러면 모두가 만족할 겁니다.” 그가 미소 짓는다.",,
+""다 표현의 문제예요, 걱정 마세요."" 그는 잠시 단말기를 두드린다. ""됐어요. 이러면 모두가 만족할 겁니다."" 그가 미소 짓는다.",,
 asebScholarshipCauseDsel,DialogOptionSelected,$option == aseb_scholarshipCauseD,"$player.ethosHumanitarian++
 $player.ethosProAI++
 $player.scholarshipThemeProAI = true
@@ -23991,9 +23990,9 @@ FleetDesc
 HailPlayer",,,
 pwiOpenComm,OpenCommLink,"$entity.pwi_wantsItem score:1000
 !$entity.ignorePlayerCommRequests","$entity.ignorePlayerCommRequests = true
-SetStoryOption pwi_bluff general ""Bluffed pirate to keep $entity.pwi_item""","통신 링크가 지직거리며 살아나고, 해적 선장이 당신 앞에서 거들먹거린다. “안녕하신가, 스타파러. 어떤 자들이 자기들이 우리보다 똑똑하다고 착각하는 곳에서 아주 값진 물건을 갖고 있다고 들었지.”
+SetStoryOption pwi_bluff general ""Bluffed pirate to keep $entity.pwi_item""","통신 링크가 지직거리며 살아나고, 해적 선장이 당신 앞에서 거들먹거린다. ""안녕하신가, 스타파러. 어떤 자들이 자기들이 우리보다 똑똑하다고 착각하는 곳에서 아주 값진 물건을 갖고 있다고 들었지.""
 
-$HeOrShe는 깊이 고민하는 척한다. “내가 보기엔 말이야, 그 번쩍이는 장난감을 우리한테 넘기는 현명한 선택을 할 건가, 아니면 내가 $shipOrFleet를 우주에서 날려 버리고 진공을 들이마시게 만들 건가? 잘 생각해 봐.”","cutCommLink:통신 끊기: 거절하고 연결 종료
+$HeOrShe는 깊이 고민하는 척한다. ""내가 보기엔 말이야, 그 번쩍이는 장난감을 우리한테 넘기는 현명한 선택을 할 건가, 아니면 내가 $shipOrFleet를 우주에서 날려 버리고 진공을 들이마시게 만들 건가? 잘 생각해 봐.""","cutCommLink:통신 끊기, 거절하고 연결 종료
 pwi_bluff:속임수로 해적 떨쳐내기
 pwi_accept:수락하고 기술 패키지 배출하기",
 pwiBluff,DialogOptionSelected,$option == pwi_bluff,"$player.kantaBluffs++
@@ -25405,13 +25404,13 @@ OR
 ""밝은 별 그리고 쿨한 제트, 함장님"" $heOrShe가 말합니다.",,
 contactGreetingAristo,PickGreeting,"MissionHubCMD hasHub
 $voice == aristo","ShowPersonVisual
-FireAll PopulateOptions","“아, 우주 선장이시군요, 반갑습니다.” $personName이 말한다. “말씨가 아주 화려하시네요.”
+FireAll PopulateOptions","""아, 우주 선장이시군요, 반갑습니다."" $personName이 말한다. ""말씨가 아주 화려하시네요.""
 OR
-“선장 $playerName, 물론이죠.” $personName이 말한다. “무언가 야망을 위한 후원이 필요하신 모양이군요?”
+""선장 $playerName, 물론이죠."" $personName이 말한다. ""무언가 야망을 위한 후원이 필요하신 모양이군요?""
 OR
-“어서 오세요, 어서요.” $heOrShe 말하며, $hisOrHer 목소리에 관대한 기색이 어린다.
+""어서 오세요, 어서요."" $heOrShe 말하며, $hisOrHer 목소리에 관대한 기색이 어린다.
 
-“제가 해 드린 일을 알아봐 주시는 분과 일하는 건 참으로 보람이 있지요.”",,
+""제가 해 드린 일을 알아봐 주시는 분과 일하는 건 참으로 보람이 있지요.""",,
 contactGreetingOfficial,PickGreeting,"MissionHubCMD hasHub
 $voice == official","ShowPersonVisual
 FireAll PopulateOptions","$heOrShe가 데이터패드를 꺼내자 $personName 이 ""한 번 더 인사드립니다. 의제를 불러오면 계속 진행할 수 있습니다.""라고 말합니다.",,
@@ -25473,19 +25472,19 @@ OR
 “아? 물론입니다.” $heOrShe가 말한다. “오늘 우리에게 어떤 일이 주어질지 살펴보도록 하죠. 축복받은 날이기를.”
 OR
 “물론입니다.” $heOrShe가 말한다. 이어 작은 미소와 함께 덧붙인다. “근면은 나태의 녹을 닦아낸다고 하지요.”",,
-contactMHOpenTextAR,MHOpenText,$voice == aristo,FireBest ContactPreMissionListText,"“일자리요.” $HeOrShe 가 턱을 우아하게 문지른다. “그거 괜찮은 생각이군요.”
+contactMHOpenTextAR,MHOpenText,$voice == aristo,FireBest ContactPreMissionListText,"""일자리요."" $HeOrShe 가 턱을 우아하게 문지른다. ""그거 괜찮은 생각이군요.""
 OR
-“급료를 준다고요?” $HeOrShe 가 놀란 척하다가 잠시 멈추고는 킥킥 웃는다. “농담이에요, 물론. 여기엔 당신이 즐길 만한 ‘일’이 분명 있을 겁니다...”
+""급료를 준다고요?"" $HeOrShe 가 놀란 척하다가 잠시 멈추고는 킥킥 웃는다. ""농담이에요, 물론. 여기엔 당신이 즐길 만한 ‘일’이 분명 있을 겁니다...""
 OR
-“누군가가...” $heOrShe 가 고개를 돌린다. “거기, 목록이 있었지! 그래요, 지체 없이 화면에 띄워 주세요. 빨리, 빨리!”
+""누군가가..."" $heOrShe 가 고개를 돌린다. ""거기, 목록이 있었지! 그래요, 지체 없이 화면에 띄워 주세요. 빨리, 빨리!""
 
 $HeOrShe 가 ‘이걸 믿을 수 있겠느냐’는 듯한 표정을 짓는다. 그사이 부하가 요청된 자료를 불러오는 모양이다.
 OR
-“물론이죠! 기꺼이 제공하겠습니다.”
+""물론이죠! 기꺼이 제공하겠습니다.""
 
 $PersonName 이 데이터패드를 조작하느라 몸을 돌리자, $heOrShe 가 내용을 넘기는 동안 빛이 얼굴 위에서 어른거리는 것이 보인다.
 OR
-$HeOrShe 가 너그러운 표정을 짓는다. “오, 여기서 할 일이 분명 있을 거요. 쓸모 있는 사람이 있다는 건 좋은 일이지... 잠깐만...”
+$HeOrShe 가 너그러운 표정을 짓는다. ""오, 여기서 할 일이 분명 있을 거요. 쓸모 있는 사람이 있다는 건 좋은 일이지... 잠깐만...""
 
 $PersonName 의 시선은 홀로 디스플레이로 흩어진다. 내용은 통신 프라이버시 알고리즘에 가려져 있다.",,
 contactMHOpenTextOF,MHOpenText,$voice == official,FireBest ContactPreMissionListText,"""확인했습니다. 사건 목록 요약을 띄우겠습니다."" $HeOrShe $hisOrHer 지휘 콘솔을 두드리며 결과를 잠시 훑어본다.
@@ -26479,9 +26478,9 @@ mcbBlurbBar,mcb_blurbBar,,,군 장교가 더 좋은 테이블 중 하나에서 �
 mcbOfferOptionBar,mcb_optionBar,,,,mcb_startBar:군부의 현상금을 제안하는 군대의 $mcb_manOrWoman과 이야기하세요.,
 mcbOfferTextContact,DialogOptionSelected,$option == mcb_start,"$missionId = mcb
 $option = mcb_showOptions 0
-FireBest DialogOptionSelected","“여기 선택지가 몇 개 있습니다.” $personLastName이 말하며 정보 보고서 표가 담긴 공유 디스플레이를 띄운다.
+FireBest DialogOptionSelected","""여기 선택지가 몇 개 있습니다."" $personLastName이 말하며 정보 보고서 표가 담긴 공유 디스플레이를 띄운다.
 
-“HK 편대가 맡을 작전 시간대가 곧 잡혀 있어요. 당신이 맡지 않는 건 무엇이든 그들이 처리할 테니, 사실상 고르기 나름입니다. 어떤 일을 감당할 수 있을 것 같습니까?”",,
+""HK 편대가 맡을 작전 시간대가 곧 잡혀 있어요. 당신이 맡지 않는 건 무엇이든 그들이 처리할 테니, 사실상 고르기 나름입니다. 어떤 일을 감당할 수 있을 것 같습니까?""",,
 mcbOfferTextContactHighImport,DialogOptionSelected,"$option == mcb_start
 $importanceAtLeastHigh","$missionId = mcb
 $option = mcb_showOptions 0
@@ -27161,7 +27160,7 @@ $voice == pather",,"""당신은 절박한 죄인 한 무리를 나에게 데려�
  
 $HeOrShe는 통신이 보안 담당자에게 전달될 때까지 기다리게 합니다.",locrp_imprisonPirates2:계속,
 LOCRPimprisonPiratesAristo,DialogOptionSelected,"$option == locrp_imprisonPirates
-$voice == aristo",,"“아, 반갑군요. 훔치지 않는 것마저 전부 때 묻히러 온 또 한 무리의 역겨운 우주 쓰레기로군요.” $Post $personLastName의 얼굴이 극적으로 찌푸려진다. “뭐, 이곳에서 범죄자들을 어떻게 다뤄야 하는지는 우리가 잘 알고 있습니다. 그 점은 믿으셔도 좋아요. 뒤처리는 부하에게 맡기겠습니다.”
+$voice == aristo",,"""아, 반갑군요. 훔치지 않는 것마저 전부 때 묻히러 온 또 한 무리의 역겨운 우주 쓰레기로군요."" $Post $personLastName의 얼굴이 극적으로 찌푸려진다. ""뭐, 이곳에서 범죄자들을 어떻게 다뤄야 하는지는 우리가 잘 알고 있습니다. 그 점은 믿으셔도 좋아요. 뒤처리는 부하에게 맡기겠습니다.""
 
 $HeOrShe가 당신을 기다리게 한 뒤, 통신을 보안 장교에게 넘긴다.",locrp_imprisonPirates2:계속,
 LOCRPimprisonPiratesBusiness,DialogOptionSelected,"$option == locrp_imprisonPirates
@@ -27767,9 +27766,9 @@ lptOfferTextBarPoor,DialogOptionSelected,$option == lpt_startBarPoor,"$missionId
 SetTextHighlights $lpt_entityName
 Call $lpt_ref showMap ""Destination: $lpt_entityName""","당신은 순례자에게 다가간다. 마침내 대화하고 싶어 하는 사람을 만난 $lpt_heOrShe는 비뚤어진 미소를 짓고 $lpt_hisOrHer 굳은살 박인 두 손을 맞잡는다.
 
-“러드의 축복이 당신과 함께하기를, $playerSirOrMadam.” $lpt_heOrShe가 고개 숙여 인사하며 말한다. “$lpt_entityName의 성소로 가는 길을 내어 주시길 간청합니다. 우리는 가난한 순례자라 대가를 치를 수 없으니, 이를 자선으로 받아 주십시오.”
+""러드의 축복이 당신과 함께하기를, $playerSirOrMadam."" $lpt_heOrShe가 고개 숙여 인사하며 말한다. ""$lpt_entityName의 성소로 가는 길을 내어 주시길 간청합니다. 우리는 가난한 순례자라 대가를 치를 수 없으니, 이를 자선으로 받아 주십시오.""
 
-“혹시 이미 $lpt_systemName 방향으로 가시는 길인가요? $lpt_visitTargetName까지는 잠깐 돌아가는 길이면 됩니다.” $lpt_HeOrShe가 희망 어린 눈으로 당신을 올려다본다. “말썽은 일으키지 않겠습니다. 섭리가 당신에게 번영과 건강을 내려 주시길 기도하겠습니다.”","contact_acceptBar:수락
+""혹시 이미 $lpt_systemName 방향으로 가시는 길인가요? $lpt_visitTargetName까지는 잠깐 돌아가는 길이면 됩니다."" $lpt_HeOrShe가 희망 어린 눈으로 당신을 올려다본다. ""말썽은 일으키지 않겠습니다. 섭리가 당신에게 번영과 건강을 내려 주시길 기도하겠습니다.""","contact_acceptBar:수락
 contact_declineBarNoContinue:거절",
 lptPostAccept,ContactPostAccept,$missionId == lpt,"#AddTextSmall ""Luddic pilgrims boarded $shipOrFleet"" highlight",당신은 순례자들이 $shipOrFleet 작업을 방해하지 못하도록 지시하면서 사무장에게 준비를 하게 합니다.,,
 ,,,,,,
@@ -28647,11 +28646,11 @@ $entity.fwt_wantsThing score:1000
 $entity.fwt_aggressive
 $entity.fwt_payment <= 0
 !$entity.ignorePlayerCommRequests","$entity.ignorePlayerCommRequests = true
-$entity.fwt_encounteredAlready = true","통신망이 지직거리며 살아난다. “환영합니다, 스타파러!” $Rank $personName의 표정이 유감스럽게 일그러진다. “안타까운 소식입니다. 당신은 제 상관들이 원하는 것을 가지고 있군요. 이제 그것을 저에게 넘겨야 합니다.”
+$entity.fwt_encounteredAlready = true","통신망이 지직거리며 살아난다. ""환영합니다, 스타파러!"" $Rank $personName의 표정이 유감스럽게 일그러진다. ""안타까운 소식입니다. 당신은 제 상관들이 원하는 것을 가지고 있군요. 이제 그것을 저에게 넘겨야 합니다.""
 
 당신은 $heOrShe가 말하는 것이 $entity.fwt_thingDesc임을 깨닫는다.
 
-“자, 쉬운 길을 택하시겠습니까, 아니면 어려운 길을 택하시겠습니까? 잘 생각해 보세요.” $heOrShe가 짐짓 자비로운 척 말한다. “하지만 너무 오래 고민하지는 마세요.”
+""자, 쉬운 길을 택하시겠습니까, 아니면 어려운 길을 택하시겠습니까? 잘 생각해 보세요."" $heOrShe가 짐짓 자비로운 척 말한다. ""하지만 너무 오래 고민하지는 마세요.""
 
 이 요구는 명백한 강도 행위이며, 당신이 스스로를 방어하기로 한다면 어떤 법을 따르는 세력도 이를 비난하기 민망해할 것이다.","cutCommLink:거절하고 통신을 끊은 뒤 무기를 활성화한다
 fwt_accept:$entity.fwt_theThing 넘기기",
@@ -29099,9 +29098,9 @@ FireAll SDRstandfastIntroOpts","통신이 연결되기까지 시간이 걸리고
 
 그럼에도 큐레이트 사크라리아 스탠드패스트가 나타난다.
 
-“축복받은 날이군요.” 그녀가 말한다. 그러고는 눈을 가늘게 뜬다.
+""축복받은 날이군요."" 그녀가 말한다. 그러고는 눈을 가늘게 뜬다.
 
-“누구시죠? 이 채널로는 모교회의 긴급 용무가 올 줄 알았는데, 이건 설마... 어떤 우주 떠돌이인가요?”",,
+""누구시죠? 이 채널로는 모교회의 긴급 용무가 올 줄 알았는데, 이건 설마... 어떤 우주 떠돌이인가요?""",,
 SDRstandfastIntroOptA,SDRstandfastIntroOpts,,,,"sdr_standfastIntroOptAsel:""모이라 스탠드패스트? 볼투른의 루딕 반군을 이끌고 계시죠?""",
 SDRstandfastIntroOptB,SDRstandfastIntroOpts,$global.sdr_proReynard,,,"sdr_standfastIntroOptBsel:""레이너드 해넌이 보냈소. 선물도... 좀 가져왔소.""",
 SDRstandfastIntroOptBrao,SDRstandfastIntroOpts,$global.sdse_agreedToHelpRao,,,"sdr_standfastIntroOptBsel:""오커스 라오가 보냈소. 선물도... 좀 가져왔소.""",
@@ -29252,24 +29251,24 @@ FireAll StandfastOfferCheck","""그 도움을 받아들이겠습니다. 감사�
 standfastVSDCofferHelpFirstShrine,DialogOptionSelected,"$option == standfastVSDC_offerHelp
 !$didSupportPitch
 $player.lpp_standfastFromShrine","$didSupportPitch = true
-FireAll StandfastOfferCheck","“그럼 감사와 기도를 담아 도움을 받아들이겠습니다.” 그녀는 잠시 고개를 숙인다.
+FireAll StandfastOfferCheck","""그럼 감사와 기도를 담아 도움을 받아들이겠습니다."" 그녀는 잠시 고개를 숙인다.
 
-“볼터른 자기 방어 협약에는 필요한 것이 많습니다.” 그녀의 눈빛이 점점 날카롭고 계산적으로 변한다. “우리의 대의는 정당하고 신도들도 헌신적이지만, 빈손과 궁핍은 성인들의 무기일 뿐이죠. 나머지 우리는,” 그녀가 지친 듯 말한다. “더 세속적인 필요가 있습니다.”
+""볼터른 자기 방어 협약에는 필요한 것이 많습니다."" 그녀의 눈빛이 점점 날카롭고 계산적으로 변한다. ""우리의 대의는 정당하고 신도들도 헌신적이지만, 빈손과 궁핍은 성인들의 무기일 뿐이죠. 나머지 우리는,"" 그녀가 지친 듯 말한다. ""더 세속적인 필요가 있습니다.""
 
 그녀가 낡은 데이터패드를 두드리자, 우선순위별로 정렬된 조달 목록이 나타난다.
 
-“중화기. 보급품. 크레딧.” 그녀가 미소 짓는다. “프네우마가 그런 자선을 베풀 마음이 든다면 말이죠.”",,
+""중화기. 보급품. 크레딧."" 그녀가 미소 짓는다. ""프네우마가 그런 자선을 베풀 마음이 든다면 말이죠.""",,
 standfastVSDCofferHelp,DialogOptionSelected,$option == standfastVSDC_offerHelp,"FireAll StandfastOfferCheck
-FireAll StandfastOfferAcknowledge","그녀가 고개를 숙인다. “기꺼이, 감사와 기도를 담아 당신의 도움을 받겠습니다.”",,
+FireAll StandfastOfferAcknowledge","그녀가 고개를 숙인다. ""기꺼이, 감사와 기도를 담아 당신의 도움을 받겠습니다.""",,
 standfastVSDCacknowledgeWeapons,StandfastOfferAcknowledge,"$global.sdse_playerGaveWeaponsVSDC
 !$didWeaponsAcknowledgement",$didWeaponsAcknowledgement = true,"""당신이 싸우는 신도들에게 제공한 중화기 덕분에, 독재 정권의 요새와 전쟁 기계들은 예전만큼 뚫을 수 없는 것이 아니게 되었습니다.""",,
 standfastVSDCacknowledgeCredits,StandfastOfferAcknowledge,"$global.sdse_playerGaveCreditsVSDC
 !$didCreditsAcknowledgement",$didCreditsAcknowledgement = true,"""이미 제공해 주신 크레딧 덕분에 우리 작전에 큰 여유가 생겼습니다. 모든 물자는 구입해야 하고, 밀수해야 합니다. 안드라다의 신의 없는 신하들을 매수하는 비용은 말할 것도 없고요.",,
 standfastVSDCacknowledgeSupplies,StandfastOfferAcknowledge,"$global.sdse_playerGaveSuppliesVSDC
-$didSuppliesAcknowledgement",$didSuppliesAcknowledgement = true,"“자기방어 서약에 전해 주신 보급품은 굶주린 이들을 먹이고, 상처 입은 이들을 치유하며... 우리에게 시간을 줍니다.” 그녀가 두 손을 맞잡는다. “때가 되면 우리의 정의로운 봉기가 해가 떠오르듯 어둠을 가를 것입니다.”",,
+$didSuppliesAcknowledgement",$didSuppliesAcknowledgement = true,"""자기방어 서약에 전해 주신 보급품은 굶주린 이들을 먹이고, 상처 입은 이들을 치유하며... 우리에게 시간을 줍니다."" 그녀가 두 손을 맞잡는다. ""때가 되면 우리의 정의로운 봉기가 해가 떠오르듯 어둠을 가를 것입니다.""",,
 standfastVSDCackSuppliesDuring,StandfastOfferAcknowledge,"$global.sdse_playerGaveSuppliesVSDC
 $didSuppliesAcknowledgement
-$global.askoniaStandoff",$didSuppliesAcknowledgement = true,"“당신이 자위 서약단에 보내 준 물자는 굶주린 이들을 먹이고, 부상자를 치료하며, 우리에게 시간을 벌어 줄 것입니다.” 그녀가 두 손을 맞잡는다. “우리의 정의로운 봉기는 지금 이 순간에도 태양이 떠오르듯 어둠을 가르고 있습니다.”",,
+$global.askoniaStandoff",$didSuppliesAcknowledgement = true,"""당신이 자위 서약단에 보내 준 물자는 굶주린 이들을 먹이고, 부상자를 치료하며, 우리에게 시간을 벌어 줄 것입니다."" 그녀가 두 손을 맞잡는다. ""우리의 정의로운 봉기는 지금 이 순간에도 태양이 떠오르듯 어둠을 가르고 있습니다.""",,
 standfastVSDCofferWeapons,StandfastOfferCheck,,"SetEnabled standfastVSDC_offerHelpWeapons false
 SetTooltip standfastVSDC_offerHelpWeapons ""Requires 50 units of heavy armaments.""
 SetTooltipHighlights standfastVSDC_offerHelpWeapons 50",,standfastVSDC_offerHelpWeapons:중화기 50 단위 제공,
@@ -29376,11 +29375,11 @@ $global.askoniaStandoff","SDR_CMD updateVSDCeffects
 $didSupportDenial = true 0
 FireAll PopulateOptions",,,
 standfastVSDCOfferDone2,DialogOptionSelected,$option == standfastVSDC_offerHelpDone2,"$global.sdse_playerHelpedVSDCfinished = true
-FireAll PopulateOptions","“당신은 우리가 요청한 모든 것을 주었습니다. 연합 전선은 기회가 오면 전면 봉기를 일으키기로 맹세했습니다. 신드리아에서는 어두운 소문이 들려옵니다. 짐승 자신의 소굴에서 나온 소문이...”
+FireAll PopulateOptions","""당신은 우리가 요청한 모든 것을 주었습니다. 연합 전선은 기회가 오면 전면 봉기를 일으키기로 맹세했습니다. 신드리아에서는 어두운 소문이 들려옵니다. 짐승 자신의 소굴에서 나온 소문이...""
 
 그녀의 표정에는 오래 짊어져 온 짐을 쉽게 내려놓지 못한 피로가 서려 있다.
 
-“이제 우리는 기다리고, 기도해야 합니다. 그리고 다시 한번, 당신에게 감사합니다.”",,
+""이제 우리는 기다리고, 기도해야 합니다. 그리고 다시 한번, 당신에게 감사합니다.""",,
 standfastVSDCOfferDone2during,DialogOptionSelected,"$option == standfastVSDC_offerHelpDone2
 $global.askoniaStandoff","$global.sdse_playerHelpedVSDCfinished = true
 SDR_CMD updateVSDCeffects
@@ -29573,10 +29572,10 @@ rao_confrontAboutKilling2c:""그럼 안드라다의 클론들을 암살하라고
 rao_confrontAboutKilling2d:""혐의를 부인할 기회를 드리겠습니다.""",
 RaoConfrontAboutKilling2aHeg,DialogOptionSelected,"$option == rao_confrontAboutKilling2a
 $player.fcm_faction == hegemony","$option = rao_confrontAboutKillingOut 0
-FireBest DialogOptionSelected","“그건 우리가 오랫동안 누릴 수 없었던 사치죠, $titleHeg.” 그가 거의 으르렁거리듯 말한다.",,
+FireBest DialogOptionSelected","""그건 우리가 오랫동안 누릴 수 없었던 사치죠, $titleHeg."" 그가 거의 으르렁거리듯 말한다.",,
 RaoConfrontAboutKilling2aPL,DialogOptionSelected,"$option == rao_confrontAboutKilling2a
 $player.fcm_faction == persean","$option = rao_confrontAboutKillingOut 0
-FireBest DialogOptionSelected","“그렇다면 한동안 찾아 헤매게 될 겁니다, $titlePL.” 그가 거의 으르렁거리듯 말한다.",,
+FireBest DialogOptionSelected","""그렇다면 한동안 찾아 헤매게 될 겁니다, $titlePL."" 그가 거의 으르렁거리듯 말한다.",,
 RaoConfrontAboutKilling2a,DialogOptionSelected,$option == rao_confrontAboutKilling2a,"$option = rao_confrontAboutKillingOut 0
 FireBest DialogOptionSelected","""계속 찾아보게, 우주인,"" 그가 거의 으르렁거리듯 말한다.",,
 RaoConfrontAboutKilling2b,DialogOptionSelected,$option == rao_confrontAboutKilling2b,"$option = rao_confrontAboutKillingOut 0
@@ -29976,10 +29975,10 @@ $askedAboutDiktatMerc = true","""그렇군."" 그가 무심하게 말한다.
 ""그들이 왜 그런 말을 했는지 궁금하군.""","rao_askDiktatMerc3:""그들은 당신을 위해 일하고 있었고, 그 사실을 말하지 말라는 명령을 받았던 것 같습니다.""","# btw to get this the player has, or had, a Heg commission"
 raoAskDiktatMerc3,DialogOptionSelected,$option == rao_askDiktatMerc3,"SetTooltip rao_askDiktatMerc4c ""It's all about the money.""","그가 한쪽 눈썹을 치켜올린다. 태도는 무심하다.
 
-“내가 이 용병을 고용했다면, 그들이 고용주의 정체를 그렇게 쉽게 불어 버린 것에 꽤 화가 났을 겁니다. 헤게모니에 용병 고용을 금지하는 공식 방침이 있는 건 다행이죠.”","rao_askDiktatMerc4a:“뭐라고요? 헤게모니는 용병을 정기적으로 고용하잖아요.”
-rao_askDiktatMerc4b:“독재 정권과 싸우는 일이라면, 저도 끼고 싶습니다.”
-rao_askDiktatMerc4c:“누군가 보너스를 날리게 생겼군요. 어쨌든 저도 끼워 주세요.”
-rao_askDiktatMerc4d:“당신은 이 일을 그리 진지하게 여기지 않는 것 같군요.”",
+""내가 이 용병을 고용했다면, 그들이 고용주의 정체를 그렇게 쉽게 불어 버린 것에 꽤 화가 났을 겁니다. 헤게모니에 용병 고용을 금지하는 공식 방침이 있는 건 다행이죠.""","rao_askDiktatMerc4a:""뭐라고요? 헤게모니는 용병을 정기적으로 고용하잖아요.""
+rao_askDiktatMerc4b:""독재 정권과 싸우는 일이라면, 저도 끼고 싶습니다.""
+rao_askDiktatMerc4c:""누군가 보너스를 날리게 생겼군요. 어쨌든 저도 끼워 주세요.""
+rao_askDiktatMerc4d:""당신은 이 일을 그리 진지하게 여기지 않는 것 같군요.""",
 raoAskDiktatMerc4a,DialogOptionSelected,$option == rao_askDiktatMerc4a,RemoveOption rao_askDiktatMerc4a,"""정말요?"" 앞으로 몸을 기울인 라오 제독이 걱정스러운 표정을 짓습니다.
 
 그가 격식 있게 말합니다. ""애국적인 시민으로서, 공식적인 조치가 취해질 수 있도록 그런 정책 위반 사항들을 모두 신고하셨으리라 확신합니다.""
@@ -30323,10 +30322,7 @@ RaoPitchLeagueYaribayMum2a,DialogOptionSelected,$option == rao_pitchYaribayMum2a
 FireBest DialogOptionSelected",,,
 RaoPitchLeagueYaribayMum2b,DialogOptionSelected,$option == rao_pitchYaribayMum2b,"$player.toldRaoTalkToHorusBeforeWork = true
 $option = rao_pitchNopeGentle 0
-FireBest DialogOptionSelected","""메네스 야리베이의 지지는... 잘 알겠습니다,"" 그가 말한다. ""그렇다면 당신과 함께 일할 수 있을 것 같군요.""
-
-그가 숙련된 눈으로 당신을 위아래로 훑는다, ""비록 당신이 선택한 동료들이 아쉽긴 하지만요.""","rao_pitchOffer:""어떤 것을 생각하고 계신 겁니까?""
-rao_pitchNopeGentle:""제안에 감사드리지만, 지금 당장은 아닐 것 같습니다.""",
+FireBest DialogOptionSelected",Rao가 눈썹을 치켜올리며 즐거운 표정을 짓는다.,,
 RaoPitchLeagueYaribay2,DialogOptionSelected,$option == rao_pitchYaribay2,,"그가 능글맞게 미소 지으며 당신의 말을 의도적으로 답하지 않고 넘긴다.
 
 ""우리의 협력이 특정 공동 목표에 도움이 될 수 있습니다.""","rao_pitchOffer:""어떤 것을 생각하고 계신 겁니까?""
@@ -30720,8 +30716,7 @@ FireBest KDSKShuttleCheck","send 명령을 누르면 토큰이 전송됩니다. 
 ""아. 가족이요? 얼굴을 못 알아보셨어요, 모자. 가족의 모습은 아닌데 하하, 칸타족은 어디에나 있군요. 어? 러드 맙소사, 내가 널 폭로하기 전에 뭔가 말했어야 했는데.""
  
 ""훈련 방법은 알지? 군벌은 통신을 좋아하지 않으니까 법원과 약속을 잡아야 할 것 같아. 부츠를 신어라. -역에서 누군가를 만나도록 하겠습니다.""",,
-kdSKnowStartShuttle,KDSKShuttleCheck,!$market.alreadyOnShuttle,,,"kantasDen_visit1:Kanta의 소굴로 가는 셔틀을 타세요
-cutCommLink:통신 링크 종료",
+kdSKnowStartShuttle,KDSKShuttleCheck,!$market.alreadyOnShuttle,,,kantasDen_visit1:Kanta의 소굴로 가는 셔틀을 타세요,
 kdSKkeepTakingShuttle,KDSKShuttleCheck,$market.alreadyOnShuttle,,,kd_landing1:Kanta의 소굴에 정박하다,
 kdStationKingIntroRevisit,DialogOptionSelected,$option == kd_stationKingIntro1,FireAll KDStationKingOptions,"""그래, 당신은 누구요?"" $personName 은 으르렁거리다가 지저분한 데이터패드를 보려고 합니다. 
  
@@ -30852,9 +30847,9 @@ $doingNashyanTokenIntro = true 0","키도니아가 뻣뻣한 목을 끄덕인다
 kdKantaAudienceIn,KDaudienceIntro,"!$player.kantaProtection
 !$player.everHadKantaProtection",FireAll kdKantaAudienceHubOpts,"시도니아가 뻣뻣하게 고개를 끄덕이며, 아주 살짝 허리를 숙인다. 그러고는 궁정 전체 앞에서 당신에게 말을 건다.
 
-“당신은 그분의 존엄 앞에 기어 들어오셨군요.” 그가 몸을 돌리며 사방으로 날카로운 목소리를 울린다. “막강한 군벌 칸타님, 페르세우스 구역의 포식자이며, 우리가 영광에 대한 갈증을 달래는 폭력의 원천이시지요.” 그러고는 놀라울 만큼 민첩하게 다시 당신을 향해 돌아선다.
+""당신은 그분의 존엄 앞에 기어 들어오셨군요."" 그가 몸을 돌리며 사방으로 날카로운 목소리를 울린다. ""막강한 군벌 칸타님, 페르세우스 구역의 포식자이며, 우리가 영광에 대한 갈증을 달래는 폭력의 원천이시지요."" 그러고는 놀라울 만큼 민첩하게 다시 당신을 향해 돌아선다.
 
-“그런데 당신은 왜 여기 있는 겁니까? 자신의 $shipOrFleet도 지키지 못할 만큼 허약한가? 아니면,” 그의 목소리가 거의 속삭임으로 가라앉는다. “다른 이유라도 있는 건가?”",,
+""그런데 당신은 왜 여기 있는 겁니까? 자신의 $shipOrFleet도 지키지 못할 만큼 허약한가? 아니면,"" 그의 목소리가 거의 속삭임으로 가라앉는다. ""다른 이유라도 있는 건가?""",,
 kdKantaAudienceInColNoProt,KDaudienceIntro,"!$player.kantaProtection
 !$player.everHadKantaProtection
 $player.numColonies > 0",FireAll kdKantaAudienceHubOpts,"시도니아는 뻣뻣한 목을 끄덕이며 아주 살짝 고개를 숙인 뒤, 궁정 전체 앞에서 당신에게 말을 건넨다.
@@ -30920,7 +30915,7 @@ ShowDefaultVisual
 FireAll PopulateOptions",해적 무리가 몸을 부딪치며 웅성거린다. 대놓고 드러낸 무기와 전투 장갑에서 금속이 부딪치고 긁히는 소리가 난다.,,
 kdKantaAudienceHubNashA,kdKantaAudienceHubOpts,"$market.gaATG_talkToKanta
 $doingNashyanTokenIntro
-!$doingNashyanTokenIntro2",,,"gaATG_kantaMeetingThief:“나는 도둑이 아니다. 이 전리품을 당신네 친족에게서 가져온 만큼, 떳떳하게 찾아왔다.”",
+!$doingNashyanTokenIntro2",,,"gaATG_kantaMeetingThief:""나는 도둑이 아니다. 이 전리품을 당신네 친족에게서 가져온 만큼, 떳떳하게 찾아왔다.""",
 kdKantaAudienceHubNashB,kdKantaAudienceHubOpts,"$market.gaATG_talkToKanta
 $doingNashyanTokenIntro2",,,"gaATG_kantaServicesForZal:""제 봉사를 바치겠습니다. 엘리사 잘과 맞바꾸겠습니다."" ",
 kdKantaAudienceHubNashC,kdKantaAudienceHubOpts,"$market.gaATG_talkToKanta
@@ -30968,7 +30963,7 @@ PersonCMD isContact horus_yaribay
 !$global.sdr_proReynard",,"""이게 누구십니까, 캡틴 $PlayerName,"" 포르투나가 목소리가 들리는 순간 나타나며 말한다.
 
 ""호루스 야리베이는 잘 지내고 있겠죠?""",,
-FortunaKatoDefaultGreetingNeutral,FortunaKatoGreeting,$player.sd7s_toldFortunaKatoNeutral ,,"“선장 $PlayerName 아닌가요.” 당신이 목소리를 듣는 순간 포르투나가 나타나며 말한다. “당신은 당신의 일을, 저는 저의 일을 잘 챙기고 있다고 믿겠습니다.”",,
+FortunaKatoDefaultGreetingNeutral,FortunaKatoGreeting,$player.sd7s_toldFortunaKatoNeutral ,,"""선장 $PlayerName 아닌가요."" 당신이 목소리를 듣는 순간 포르투나가 나타나며 말한다. ""당신은 당신의 일을, 저는 저의 일을 잘 챙기고 있다고 믿겠습니다.""",,
 FortunaKatoDefaultGreetingReynard,FortunaKatoGreeting,$global.sdr_proReynard,,"""이게 누구십니까, $PlayerName 함장이군요."" 포르투나가 목소리가 들리는 바로 그 순간 나타나며 말한다.
 
 ""레이너드 해넌은 잘 지내고 있겠지요?""
@@ -31061,11 +31056,11 @@ FireAll PopulateOptions","""그래요, 내가 당신을 아나요?"" 호루스 �
 HorusGreetingDefaultAgain,PickGreeting,"$id == horus_yaribay score:1000
 $contact_printedFirstReturnGreeting
 FireBest SetPLtitle","ShowPersonVisual
-FireAll PopulateOptions","“그래요, 좋은 하루 보내시오.”
+FireAll PopulateOptions","""그래요, 좋은 하루 보내시오.""
 
 호루스 야리바이가 당신을 훑어본다.
 
-“방금 얘기를 나눈 것 같은데, 그렇지 않소? 더 용건이 있소?”",,
+""방금 얘기를 나눈 것 같은데, 그렇지 않소? 더 용건이 있소?""",,
 HorusGreetingKnown,PickGreeting,"$id == horus_yaribay score:1000
 RepGTE FAVORABLE
 FireBest SetPLtitle","$contact_printedFirstReturnGreeting = true 0
@@ -31081,11 +31076,11 @@ HorusGreetingContact,PickGreeting,"$id == horus_yaribay score:1000
 $isContact
 FireBest SetPLtitle","$contact_printedFirstReturnGreeting = true 0
 ShowPersonVisual
-FireAll PopulateOptions","“$TitlePL, 물론이죠. 카제론에 돌아온 것을 환영합니다.”
+FireAll PopulateOptions","""$TitlePL, 물론이죠. 카제론에 돌아온 것을 환영합니다.""
 
 호루스 야리베이가 통신을 통해 당신을 훑어본다.
 OR
-“카제론에서 인사드립니다, $titlePL.” 호루스 야리베이가 말한다. “논의할 중요한 사안이 있습니까?”",,
+""카제론에서 인사드립니다, $titlePL."" 호루스 야리베이가 말한다. ""논의할 중요한 사안이 있습니까?""",,
 HorusGreetingContactAgain,PickGreeting,"$id == horus_yaribay score:1000
 $isContact
 $contact_printedFirstReturnGreeting
@@ -31164,9 +31159,9 @@ SD7SyaribayDiscussSiySelA,DialogOptionSelected,$option == sd7s_yaribayDiscussSiy
 $player.sd7s_affirmedYaribayInfluence = true
 FireAll PopulateOptions","그가 고개를 끄덕인다.
 
-“당신은 매우 애국적인 분이라 확신합니다, $titlePL. 당신의 복무가 페르세우스 연맹을 더 정의롭게 만들고, 몇몇 난처한 일로부터 연맹을 벗어나게 해 주기를 바랍니다.”
+""당신은 매우 애국적인 분이라 확신합니다, $titlePL. 당신의 복무가 페르세우스 연맹을 더 정의롭게 만들고, 몇몇 난처한 일로부터 연맹을 벗어나게 해 주기를 바랍니다.""
 
-“이제 그만 업무로 돌아가셔야겠군요. 완료되면 나눌 이야기가 많을 겁니다, 틀림없이요.”",,
+""이제 그만 업무로 돌아가셔야겠군요. 완료되면 나눌 이야기가 많을 겁니다, 틀림없이요.""",,
 SD7SyaribayDiscussSiySelB,DialogOptionSelected,$option == sd7s_yaribayDiscussSiySelB,"$option = sd7s_yaribayDiscussSiySelA 0
 FireBest DialogOptionSelected",,,
 SD7SyaribayDiscussSiySelC,DialogOptionSelected,$option == sd7s_yaribayDiscussSiySelC,"AdjustRepActivePerson 1
@@ -31190,11 +31185,11 @@ FireAll PopulateOptions","그가 고개를 끄덕인다.
 SD7SyaribayDiscussSiySelDno,DialogOptionSelected,$option == sd7s_yaribayDiscussSiySelDno,"$player.sd7s_deniedYaribayInfluence = true
 FireAll PopulateOptions","그가 고개를 끄덕인다.
 
-“그렇다면 이 문제로는 더 이상 폐를 끼치지 않겠습니다, $titlePL.”
+""그렇다면 이 문제로는 더 이상 폐를 끼치지 않겠습니다, $titlePL.""
 
 잠시 침묵.
 
-“이것으로 된 것 같습니까?”",,
+""이것으로 된 것 같습니까?""",,
 ,,,,,,
 YaribayDaudFollowup,PopulateOptions,"$id == horus_yaribay
 !$global.gaATG_returnWithDeal
@@ -31277,15 +31272,15 @@ FireAll HorusAskFortunaHub","""아, 다르단 카토를 만나셨군요,"" 그�
 그가 불편한 듯 말을 멈춘다.
 
 ""그건 제가 할 이야기가 아니니 말하지 않겠습니다. 그럼에도, 젠스 일부가 오래된 증오가 새로 불타도록 내버려 두는 것은 약점이라고 생각합니다. 그것은 개인의 천박한 태도를 넘어, 연맹 내에 마찰을 낳습니다. 연맹은 모든 민족을, 우리의 공통된 정치적 권리와 인격을 존중하기만 한다면 받아들여야 합니다.""",,
-SDRhorusAskFortunaBackAchilles,DialogOptionSelected,$option == horusAskFortuna_backAchilles,$sdr_askedBackFortuna = true,"“겐스 야리바이에게 프라임 데마르콘에 맞서는 겐스 가토 투표 블록에 합류해 달라고 요청하겠다는 뜻이군요. 물론이죠.” 그가 말한다.
+SDRhorusAskFortunaBackAchilles,DialogOptionSelected,$option == horusAskFortuna_backAchilles,$sdr_askedBackFortuna = true,"""겐스 야리바이에게 프라임 데마르콘에 맞서는 겐스 가토 투표 블록에 합류해 달라고 요청하겠다는 뜻이군요. 물론이죠."" 그가 말한다.
 
-“포르투나는 진행 중인 비공식 협상에서 자신의 입장과 제안을 분명히 밝혔습니다.”
+""포르투나는 진행 중인 비공식 협상에서 자신의 입장과 제안을 분명히 밝혔습니다.""
 
 그는 말을 멈추고 시선을 돌린다. 아주 먼 곳을 바라보듯이.
 
-“그녀가 이 암시된 최종 제안을 전할 전달자로 당신을 택했다는 점이 흥미롭고, 분명 의도적이라고 생각합니다.”
+""그녀가 이 암시된 최종 제안을 전할 전달자로 당신을 택했다는 점이 흥미롭고, 분명 의도적이라고 생각합니다.""
 
-호루스는 체념한 듯하면서도 재미있어하는 기색이다.",horusAskFortuna_backAchilles2:“답은 있소?”,
+호루스는 체념한 듯하면서도 재미있어하는 기색이다.",horusAskFortuna_backAchilles2:""답은 있소?"",
 SDRhorusAskFortunaBackAchillesA,DialogOptionSelected,$option == horusAskFortuna_backAchilles2,FireAll HorusAskFortunaHub,"""$titlePL 의 입장은 존중합니다,"" 그는 고개를 아주 살짝 숙이며 말한다. ""포르투나에게는 제가 직접 답하는 쪽으로 만족하겠습니다.""
 
 ""앞으로 같은 질문을 다시 하실 필요는 없습니다,"" 잠시 생각한 뒤 그가 덧붙인다.
@@ -31334,7 +31329,7 @@ SDSEhorusSelectSideMehB,DialogOptionSelected,"$option == sdse_horusAskReySelectS
 $player.fcm_faction == persean
 !$isContact","FireBest SDSEhorusSelectSideComment
 $global.sdse_horusPickedSide = true
-FireAll YaribayAskReynardHubOpts","“확신과 명료함이 느껴지는 말씀이군요.” 그가 말한다. “당신의 조언을 고려해 보겠습니다, $titlePL.”",,
+FireAll YaribayAskReynardHubOpts","""확신과 명료함이 느껴지는 말씀이군요."" 그가 말한다. ""당신의 조언을 고려해 보겠습니다, $titlePL.""",,
 SDSEyarAskReySupportSide,DialogOptionSelected,"$option == sdse_horusAskReySelectSide
 $isContact","$global.sdr_horusBacksReynard = true 
 $fromGenericReynardAsk = true 0
@@ -31350,7 +31345,7 @@ AdjustRepActivePerson 1
 SDR_CMD updateGensKatoEffects
 FireBest SDSEhorusSelectSideComment
 $option = sdse_horusTalkSelect2 0
-FireBest DialogOptionSelected","“당신은 확신과 명료함을 가지고 말하는군요. 당신이 제안한 대로 하겠다고... 정말로 그렇게 하겠습니다, $titlePL.”
+FireBest DialogOptionSelected","""당신은 확신과 명료함을 가지고 말하는군요. 당신이 제안한 대로 하겠다고... 정말로 그렇게 하겠습니다, $titlePL.""
 
 여전히 불안해 보이지만, 어려운 결정을 내렸다는 확신이 그의 표정에 서서히 자리 잡는다.",,
 ,,,,,,
@@ -31408,13 +31403,13 @@ $menuState == main","SetOptionColor dev_kazeronOptsB gray
 SetTooltip dev_kazeronOptsB ""Additional dev options for testing Gens interactions throughout SDR""",,200:dev_kazeronOptsB:>> (dev) 페르세우스 연맹 젠스 vs SDR 옵션,
 DEVkazeronOptsSel,DialogOptionSelected,$option == dev_kazeronOpts,FireAll DevKazeronOptsHub,,,
 DEVkazeronOptsMet,DevKazeronOptsHub,,,,dev_kazeronMetEveryone:플레이어가 모든 PL 겐스 리더를 만난 것으로 설정하고 숨김을 해제,
-DEVkazeronOptsA,DevKazeronOptsHub,,,,dev_kazeronOptsYaribayTrust:DEV: global.earnedYaribayTrust를 true로 설정,
+DEVkazeronOptsA,DevKazeronOptsHub,,,,dev_kazeronOptsYaribayTrust:DEV global.earnedYaribayTrust를 true로 설정,
 DEVkazeronOptsC,DevKazeronOptsHub,,,,"dev_kazeronSetMetSiyavong:개발용 - 핀레이 시야봉 만남 여부 전환
 dev_kazeronPlaceSiyavong:개발용 - 핀레이 시야봉을 카제론에 배치하고 표시
 dev_kazeronAtrocity:개발용 - player.atrocities 값을 2로 설정",
-DEVkazeronOptsD,DevKazeronOptsHub,,,,dev_kazeronSetMetReynard:DEV: player.metReynardHannan을 3일 동안 true로 설정,
-DEVkazeronOptsE,DevKazeronOptsHub,,,,dev_kazeronSetPayingHannan:개발용: 3일 동안 player.payingHouseHannan을 true로 설정,
-DEVkazeronOptsF,DevKazeronOptsHub,,,,gaFC_archonDEV_PL:DEV용: 레이너드/페르세우스 연맹 관련 특수 플래그를 모두 true로 설정,
+DEVkazeronOptsD,DevKazeronOptsHub,,,,dev_kazeronSetMetReynard:DEV player.metReynardHannan을 3일 동안 true로 설정,
+DEVkazeronOptsE,DevKazeronOptsHub,,,,dev_kazeronSetPayingHannan:개발용 3일 동안 player.payingHouseHannan을 true로 설정,
+DEVkazeronOptsF,DevKazeronOptsHub,,,,gaFC_archonDEV_PL:DEV용 레이너드/페르세우스 연맹 관련 특수 플래그를 모두 true로 설정,
 DEVkazeronOptsG,DevKazeronOptsHub,,,,dev_kazeronReynardPromise:마카리오를 붙잡으라는 레이나드 약속 플래그 설정,
 #DEVkazeronOptsG,DevKazeronOptsHub,,,,"dev_kazeronOptsGspecialSel:SD7S, 복호화 담당 PL로 점프",
 DEVkazeronOptsHorus,DevKazeronOptsHub,,,,dev_yaribayOptions:호루스 야리바이 테스트 옵션,"
@@ -31768,9 +31763,9 @@ $player.metFaroInesis
 !$askedAboutFaroInesis",,,"arroyo_askAboutInesis1:""파로 이네시스에 대해 여쭤보고 싶습니다.""",
 ArroyoAskAboutInesis1,DialogOptionSelected,$option == arroyo_askAboutInesis1,$askedAboutFaroInesis = true,"그가 한숨을 쉰다.
 
-“참 좋군요. 제가 그에 대해 어떻게 느끼는지 전부 털어놓기 전까지는 당신이 가만두지 않을 것 같네요, 맞죠?”","arroyo_askAboutInesis2a:“그를 믿을 수 있는지만 알고 싶습니다.”
-arroyo_askAboutInesis2b:“맞아요. 그럼 그를 어떻게 생각하세요?”
-arroyo_askAboutInesis2c:“불편하시다면 묻지 않겠습니다. 사과드립니다.”",
+""참 좋군요. 제가 그에 대해 어떻게 느끼는지 전부 털어놓기 전까지는 당신이 가만두지 않을 것 같네요, 맞죠?""","arroyo_askAboutInesis2a:""그를 믿을 수 있는지만 알고 싶습니다.""
+arroyo_askAboutInesis2b:""맞아요. 그럼 그를 어떻게 생각하세요?""
+arroyo_askAboutInesis2c:""불편하시다면 묻지 않겠습니다. 사과드립니다.""",
 ArroyoAskAboutInesis2a,DialogOptionSelected,$option == arroyo_askAboutInesis2a,,"그가 잠시 생각에 잠긴다.
 
 ""그렇기도 하고 아니기도 해. 그는 계약과 합의를 지키고, 진실도 말해 줄 거야. 적어도 글자 그대로는 말이지. 조심스럽게 묻지 않으면 전체 그림은 안 보일지도 몰라.""
@@ -31885,13 +31880,13 @@ arroyo_askAboutZGR5c:""그녀는 제가 '위협'이라 불리는 무언가를 �
 "
 ArroyoAskAboutZGR4noOMKI,DialogOptionSelected,"$option == arroyo_askAboutZGR4
 $global.gaDHO_zgrHintedButDidNotNameThreat
-!$global.foundOneslaught",$player.askedArroyoAboutZGR = true,"“내 조언은 이거요. 개입하게 된다면? 뒤를 조심하시오. 몸 간수 잘하고. 그녀를 믿지 마시오.”
+!$global.foundOneslaught",$player.askedArroyoAboutZGR = true,"""내 조언은 이거요. 개입하게 된다면? 뒤를 조심하시오. 몸 간수 잘하고. 그녀를 믿지 마시오.""
 
 그는 생각에 잠겨 시선을 돌린다. 두 손을 입 앞에 모은 채, 루딕 기도 자세와는 조금 다르다.
 
-“함대 운영자 몇몇이 지도에서 그대로 사라지는 걸 봤소. 그녀는 무언가를 찾고 있소. 큰 위험이지. 그게 무엇인지 안다면, 그럴 가치가 없다고 말했을 거요.”","arroyo_askAboutZGR5a:“그럼 알아내야겠군요.”
-arroyo_askAboutZGR5b:“경고해 주셔서 감사합니다.”
-arroyo_askAboutZGR5c:“그녀는 ‘위협’이라는 것을 찾으라고 했습니다.”",
+""함대 운영자 몇몇이 지도에서 그대로 사라지는 걸 봤소. 그녀는 무언가를 찾고 있소. 큰 위험이지. 그게 무엇인지 안다면, 그럴 가치가 없다고 말했을 거요.""","arroyo_askAboutZGR5a:""그럼 알아내야겠군요.""
+arroyo_askAboutZGR5b:""경고해 주셔서 감사합니다.""
+arroyo_askAboutZGR5c:""그녀는 ‘위협’이라는 것을 찾으라고 했습니다.""",
 ArroyoAskAboutZGR4b,DialogOptionSelected,"$option == arroyo_askAboutZGR4
 $global.foundZGRabyssMercs
 !$player.metZGR",$player.askedArroyoAboutZGR = true,"""제 조언은 엮이지 말라는 거예요. 그리고 당신은 듣지 않겠죠, 그렇죠.""
@@ -31999,9 +31994,9 @@ InesisAskWhatDoSel,DialogOptionSelected,$option == inesis_askWhatDo,$whatDoYouDo
 
 ""저는 운영상의 비효율을 예측하고, 부정적인 우발 사태가 트라이-타키온 기업의 재무 목표를 해치기 전에 이를 미연에 방지합니다. 제 직책은 창의성, 주도성, 파트너십 구축을 신중하게 적용해야 합니다.""","inesis_askWhatDo2a:""그래도 당신이 무슨 일을 하는지 여전히 모르겠습니다.""
 inesis_askWhatDo2b:""혹시... 첩자 같은 걸 하시는 겁니까?""",
-InesisAskWhatDo2a,DialogOptionSelected,$option == inesis_askWhatDo2a,FireAll PopulateOptions,"“그럼에도 저는 글라머-로타네프 국장님의 부서에 꾸준히 부가 가치를 보여 드리고 있습니다. 그분이 만족하시는 한, 저도 제 일을 계속하는 데 만족합니다.”
+InesisAskWhatDo2a,DialogOptionSelected,$option == inesis_askWhatDo2a,FireAll PopulateOptions,"""그럼에도 저는 글라머-로타네프 국장님의 부서에 꾸준히 부가 가치를 보여 드리고 있습니다. 그분이 만족하시는 한, 저도 제 일을 계속하는 데 만족합니다.""
 
-“그리고 저는 이 일을 아주 잘합니다.” 그가 말한다. 영업사원의 가면 아래로 사람다운 면모가 살짝 비친다.",,
+""그리고 저는 이 일을 아주 잘합니다."" 그가 말한다. 영업사원의 가면 아래로 사람다운 면모가 살짝 비친다.",,
 InesisAskWhatDo2b,DialogOptionSelected,$option == inesis_askWhatDo2b,FireAll PopulateOptions,"그는 턱을 문지르며 이 문제를 생각하는 척한다.
 
 ""이것만 말해 두지요."" 그는 자신감 있게 손가락을 치켜든다. ""저는 꾸준히 글래머-로타네프 국장 부서에 가치를 더해 왔습니다. 국장이 만족하는 한, 저도 이 일을 계속하는 데 만족합니다.""
@@ -32050,7 +32045,7 @@ InesisTechTurnInResponseThreat,ZGRItemsTurnedIn,"$id == faro_inesis
 $player.itemValueSoldToZGRJustNowThreat > $player.itemValueSoldToZGRJustNowMonster
 !$didFirstSale","$didFirstSaleThreat = true
 $didFirstSale = true
-FireAll PopulateOptions","“훌륭한 발견이군요, 선장.” 그가 말한다. “이건 국장이 줄곧 찾던 바로 그겁니다! 분명 아주 기뻐할 거예요.”
+FireAll PopulateOptions","""훌륭한 발견이군요, 선장."" 그가 말한다. ""이건 국장이 줄곧 찾던 바로 그겁니다! 분명 아주 기뻐할 거예요.""
 
 그의 눈이 부자연스러울 만큼 따뜻하게 빛난다.",,
 InesisTechTurnInResponseMonster,ZGRItemsTurnedIn,"$id == faro_inesis
@@ -32721,11 +32716,11 @@ $didUps++","""마카리오 씨가 - 실례합니다,"" 그녀가 풍경 소리�
 ZGRacknowledgeDiktatBalt,ZGRbigUps,"!$didDiktat
 $player.fcm_faction == sindrian_diktat
 $global.sdsw_missionCompleted","$didDiktat = true 0
-$didUps++","“오래된 보고서에는 당신이 마카리오 씨를 섬긴 기록이 있었죠. 아, 실례했습니다. ‘최고 고위 감찰관’이요. 그래서 우리는 당신을 그의 졸개 중 하나로 여겼습니다. 하지만 당신은 그를 권좌에서 끌어내리고 제거까지 마무리하는 데 성공했군요. 잘하셨습니다.”
+$didUps++","""오래된 보고서에는 당신이 마카리오 씨를 섬긴 기록이 있었죠. 아, 실례했습니다. ‘최고 고위 감찰관’이요. 그래서 우리는 당신을 그의 졸개 중 하나로 여겼습니다. 하지만 당신은 그를 권좌에서 끌어내리고 제거까지 마무리하는 데 성공했군요. 잘하셨습니다.""
 
-“그럼에도 당신과 나는 알고 있죠. 당신은 그 편협한 싸구려 독재 정권에 복무하는 것 이상의 사람이고, 더 나은 사람이라는 것을. 당신의 잠재력은 그들이 나눠 주는 작은 뇌물과 훈장보다 더 큰 가치가 있다고 봅니다.”
+""그럼에도 당신과 나는 알고 있죠. 당신은 그 편협한 싸구려 독재 정권에 복무하는 것 이상의 사람이고, 더 나은 사람이라는 것을. 당신의 잠재력은 그들이 나눠 주는 작은 뇌물과 훈장보다 더 큰 가치가 있다고 봅니다.""
 
-그녀의 눈썹이 정확하게 치켜 올라간다. “당신도 그렇게 생각하지 않습니까?”",ZGR_acknowledgeContinue:계속,
+그녀의 눈썹이 정확하게 치켜 올라간다. ""당신도 그렇게 생각하지 않습니까?""",ZGR_acknowledgeContinue:계속,
 ZGRacknowledgeDiktatC,ZGRbigUps,"!$didDiktat
 $player.fcm_faction == sindrian_diktat
 $player.sdr_pledgedSupportAchilles
@@ -33147,7 +33142,7 @@ $global.foundZGRabyssMercs",,"그녀가 눈을 깜빡이고 눈이 처음으로 
 ""물론 그렇겠죠,"" 그녀가 말한다. ""하지만 그렇게 되면, 섹터의 다른 누구도 이... 위협체를 진지하게 다루려 하지 않는 이유를 금방 깨달으실 거라 확신합니다. 저와 협력하는 것이 당신에게 이익입니다.""","zgr_makePitch11:""'되면'이라고 하셨는데. 저 이전에 성공한 다른 탐사대가 있었습니까?""",
 ZGRstartPitch10,DialogOptionSelected,$option == zgr_makePitch10,,"""탐사 준비에 아끼지 말 것을 강조합니다. 필요할 것으로 예상하는 것보다 더 많은 연료와 보급품을 가져오세요. 그래야 저... 음, 그들은 신경 쓰지 말죠. 당신은 승자이고, 우리는 승자에게 내기를 겁니다.""","zgr_makePitch11:""누구처럼요? 저 이전에 다른 탐사대가 있었습니까?""",
 ZGRstartPitch10another,DialogOptionSelected,"$option == zgr_makePitch10
-$global.foundOneslaught",,"“다음 탐사대를 꾸리는 데 비용을 아끼지 마시오. 필요하다고 예상하는 것보다 많은 연료와 보급품을 챙기시오. 그러지 않으면 저들처럼 망신을 당할 테니... 아, 저들 얘기는 그만둡시다. 당신은 승자고, 우리는 승자에게 걸지요.”",zgr_makePitch11:“저들이 누구요? 저보다 먼저 다녀간 탐사대가 있었습니까?”,
+$global.foundOneslaught",,"""다음 탐사대를 꾸리는 데 비용을 아끼지 마시오. 필요하다고 예상하는 것보다 많은 연료와 보급품을 챙기시오. 그러지 않으면 저들처럼 망신을 당할 테니... 아, 저들 얘기는 그만둡시다. 당신은 승자고, 우리는 승자에게 걸지요.""",zgr_makePitch11:""저들이 누구요? 저보다 먼저 다녀간 탐사대가 있었습니까?"",
 ZGRstartPitch10mercsAnother,DialogOptionSelected,"$option == zgr_makePitch10
 $global.foundZGRabyssMercs
 $global.foundOneslaught",,"""다음 원정을 꾸리는 데 비용을 아끼지 마시오. 필요할 것 같은 양보다 더 많은 연료와 보급품을 챙겨서, 저 ... 아니, 그들 얘기는 그만둡시다. 망신을 당하지 않도록 하시오. 당신은 승자고, 우리는 승자에게 베팅하오.""","zgr_makePitch11:""그 사람들이라니요? 저 전에 성공한 원정대가 또 있었나요?""",
@@ -33485,13 +33480,13 @@ FireAll AndradaOfficeReplies","""Sindrian Diktat의 이익을 위해 봉사하�
 ,,,,,,
 # Oxana Hyder,,,,,,
 HyderGreetingStart,OpenCommLink,$id == hyder score:1000,FireBest HyderGreeting,하이더 부보안국장이 무표정한 얼굴로 모습을 드러낸다. ,,
-HyderGreetDefault,HyderGreeting,,FireAll PopulateOptions,"“연락 식별 완료, 침로 유지.” 그녀가 다른 함교 장교에게 말한 뒤 통신 쪽으로 돌아선다.
+HyderGreetDefault,HyderGreeting,,FireAll PopulateOptions,"""연락 식별 완료, 침로 유지."" 그녀가 다른 함교 장교에게 말한 뒤 통신 쪽으로 돌아선다.
 
-“독립 함대, 들으십시오. 우리 작전 구역에서 벗어나 있으면 사격을 받지 않을 것입니다.”
+""독립 함대, 들으십시오. 우리 작전 구역에서 벗어나 있으면 사격을 받지 않을 것입니다.""
 
 그녀가 부하에게 통신을 끊으라고 손짓한다.
 
-“하이더, 통신 종료.”",,
+""하이더, 통신 종료.""",,
 HyderGreetDefaultHostile,HyderGreeting,$faction.isHostile,,"""적대 세력 식별됨, 전투 배치 준비,"" 그녀가 다른 함교 장교에게 말한 뒤 통신 쪽으로 몸을 돌린다.
 
 ""독립 함대 여러분, 명예로운 항복의 기회는 지났습니다. 전투에서 파괴될 준비를 하십시오.""
@@ -33570,9 +33565,9 @@ $player.fcm_faction == sindrian_diktat
 !$global.sdtu_enragedCaden
 !$faction.isHostile",FireAll PopulateOptions,"근위 최고 부집행관 카덴이 당신 앞에 나타난다.
 
-“신드리아 독재 정권에 영광을, 선장님!” 그가 열정적으로 우렁차게 외친다. “최고 집행관의 비전을 따르며 위대한 대의를 지키는 또 한 명의 자랑스러운 추종자를 보니 가슴이 벅차오르는군요.”
+""신드리아 독재 정권에 영광을, 선장님!"" 그가 열정적으로 우렁차게 외친다. ""최고 집행관의 비전을 따르며 위대한 대의를 지키는 또 한 명의 자랑스러운 추종자를 보니 가슴이 벅차오르는군요.""
 
-그가 눈을 깜박인다. 당신에게 실제로 할 말이 없다는 것을 깨달은 것 같다. “최고 집행관 안드라다가 가르쳐 주신 대로 강인하고 경계를 늦추지 마십시오. 신드리아 독재 정권에 영광을!”",,
+그가 눈을 깜박인다. 당신에게 실제로 할 말이 없다는 것을 깨달은 것 같다. ""최고 집행관 안드라다가 가르쳐 주신 대로 강인하고 경계를 늦추지 마십시오. 신드리아 독재 정권에 영광을!""",,
 defaultCadenGreetPostSDTUbacker,OpenCommLink,"$id == caden score:1000
 $global.sdtu_missionCompleted
 $global.sdtu_toldCadenPlayerBacksHim score:2
@@ -33706,8 +33701,8 @@ SD7SmacarioFoundSonsOptsFsel,DialogOptionSelected,$option == sd7s_macFoundSonsSe
 FireBest DialogOptionSelected",,,
 SD7SmacarioTellFoundSons3,DialogOptionSelected,$option == sd7s_macTellFoundSons3,"FireBest SD7SmacarioTellFoundSons3check
 $option = sd7s_macTellFoundSons4 0
-FireBest DialogOptionSelected","“쉿, 쉿.” 그는 아기를 달래듯 당신을 조용히 시킨다. “당신이 무슨 말을 하든 상관없어. 썩은 공기만 잔뜩이로군.”",,
-SD7SmacarioTellFoundSons3check,SD7SmacarioTellFoundSons3check,$hate > 1,,"“날 속였군, $playerName. 물론 나는 알 수 있었지. 매번.” 그의 목소리는 가늘지만 증오로 떨린다. “이 바보. 벌레 같은 놈. 불쌍하고 신의 없는 우주 떠돌이 같으니.”",,
+FireBest DialogOptionSelected","""쉿, 쉿."" 그는 아기를 달래듯 당신을 조용히 시킨다. ""당신이 무슨 말을 하든 상관없어. 썩은 공기만 잔뜩이로군.""",,
+SD7SmacarioTellFoundSons3check,SD7SmacarioTellFoundSons3check,$hate > 1,,"""날 속였군, $playerName. 물론 나는 알 수 있었지. 매번."" 그의 목소리는 가늘지만 증오로 떨린다. ""이 바보. 벌레 같은 놈. 불쌍하고 신의 없는 우주 떠돌이 같으니.""",,
 SD7SmacarioTellFoundSons4,DialogOptionSelected,$option == sd7s_macTellFoundSons4,,"""받아 마땅한 것을 받게 될 것이다...""
 
 그는 말끝을 흐리며 입을 벌린 채 멍하니 있다. 무심코 제복 소매로 입가에 맺힌 침을 닦는다.
@@ -34599,11 +34594,11 @@ SDTUHyderTalkRound1Option4,SDTUHyderTalkRound1Options,$global.sdtu_promisedToHel
 SDTUHyderTalkRound1Option5,SDTUHyderTalkRound1Options,$global.sdtu_gotPatrolCrewToMutiny,,,"sdtu_hyderOfficerMutiny:""선원들은 반란을 일으켰고 싸우지 않고 장교를 넘겼습니다.""",# special SP option 2
 sdtuHyderOfficerSmuggling,DialogOptionSelected,$option == sdtu_hyderOfficerSmuggling,"$option = sdtu_hyderTalk1Responses 0
 FireBest DialogOptionSelected
-$global.sdtu_HyderSaidMacarioOpsTreason = true","“명령에 따랐을 뿐입니다.” 하이더가 이를 악문다. “군사 자산의 효율적 운용을 보장하기 위해 해군 최고 권한자가 내린 비밀 명령이라도, 그것은 반역이 아닙니다.”
+$global.sdtu_HyderSaidMacarioOpsTreason = true","""명령에 따랐을 뿐입니다."" 하이더가 이를 악문다. ""군사 자산의 효율적 운용을 보장하기 위해 해군 최고 권한자가 내린 비밀 명령이라도, 그것은 반역이 아닙니다.""
 
-이제 그녀의 목소리에 혐오감이 짙게 배어난다. “마카리오가 진실을 아무리 비틀어도 소용없어요.”
+이제 그녀의 목소리에 혐오감이 짙게 배어난다. ""마카리오가 진실을 아무리 비틀어도 소용없어요.""
 
-“그의 권한 아래 수행된 이른바 ‘정보 작전’의 절반은 반역이라 불러도 무방할 겁니다. 하지만 저는 그처럼 간섭하는 것을 제 일로 삼지 않아요.”",,
+""그의 권한 아래 수행된 이른바 ‘정보 작전’의 절반은 반역이라 불러도 무방할 겁니다. 하지만 저는 그처럼 간섭하는 것을 제 일로 삼지 않아요.""",,
 sdtuHyderOfficerScheme,DialogOptionSelected,$option == sdtu_hyderOfficerScheme,"$player.ethosTruth++
 AdjustRepPerson hyder FRIENDLY 2
 $option = sdtu_hyderTalk1Responses 0
@@ -34639,7 +34634,7 @@ sdtuHyderTalk1WordsAsTreason,DialogOptionSelected,$option == sdtu_hyderTalk1Word
 FireBest DialogOptionSelected","""만약 그것이 그의 다음 타락한 계획에 도움이 된다면 그는 즉시 그렇게 할 것입니다.""라고 그녀는 침을 뱉었습니다.",,
 sdtuHyderTalk1GoalsNotMethods,DialogOptionSelected,$option == sdtu_hyderTalk1GoalsNotMethods,"$option = sdtu_hyderTalk1Results 0
 FireBest DialogOptionSelected","""그렇다면 그의 목표에 대한 당신의 인식을 재평가해 보시기 바랍니다.""라고 Hyder는 거만하게 말했습니다.",,
-sdtuHyderTalk1Results,DialogOptionSelected,$option == sdtu_hyderTalk1Results,,"“마카리오는 자신에게 유리한 말만 합니다. 그의 행동이 낳은 결과를 보세요. 편집증, 비효율, 그리고 무법 상태입니다.” ",sdtu_hyderTalkRound2startLaw:계속,
+sdtuHyderTalk1Results,DialogOptionSelected,$option == sdtu_hyderTalk1Results,,"""마카리오는 자신에게 유리한 말만 합니다. 그의 행동이 낳은 결과를 보세요. 편집증, 비효율, 그리고 무법 상태입니다."" ",sdtu_hyderTalkRound2startLaw:계속,
 sdtuHyderOfficerForAPrice,DialogOptionSelected,$option == sdtu_hyderOfficerForAPrice,FireAll SDTUHyderTalk1OfficerResponses," ""지휘관은 자신의 명령을 결코 포기해서는 안 된다""고 Hyder는 냉담한 사실처럼 말합니다. ""절대로.""
  
 ""의무를 유기하는 것은 충분한 반역입니다. 그의 거짓말과 속임수가 우리의 신성한 의무를 타락시키는 것보다 마카리오의 계략에 맞서 명예로운 죽음을 맞이하는 것이 더 낫습니다.""",,
@@ -35190,9 +35185,9 @@ $saidHyderBackMacario = true 0
 $global.sdtu_toldMacarioHyderBacksMacario = true
 $player.ethosLiar++
 $toldBigLie = true 0
-FireAll SDTUPostHyderLies","“정말입니까?” 그가 몸을 뒤로 젖히며 턱을 쓰다듬는다.
+FireAll SDTUPostHyderLies","""정말입니까?"" 그가 몸을 뒤로 젖히며 턱을 쓰다듬는다.
 
-“예상 밖의 전개로군요. 훈련받은 군 지휘관으로서, 하이더가 개인적 감정과는 별개로 강력한 지도자 곁에 서는 것이 최선의 결과로 이어진다는 것을 알아볼지도 모르겠습니다...”",,
+""예상 밖의 전개로군요. 훈련받은 군 지휘관으로서, 하이더가 개인적 감정과는 별개로 강력한 지도자 곁에 서는 것이 최선의 결과로 이어진다는 것을 알아볼지도 모르겠습니다...""",,
 sdtuPostHyderLieWantsToLead,DialogOptionSelected,$option == sdtu_postHyderLieWantsToLead,"$saidStuff++
 $global.sdtu_toldMacarioHyderBacksHyder = true
 $player.ethosLiar++
@@ -35222,13 +35217,13 @@ FireAll SDTUPostHyderLies","""아니오!"" 그가 외친다. ""그럼 헤게모�
 
 다시 손이 움직이기 시작하고, 시선이 떠돈다. ""할 일이... 생각할 것이... 많군요...""",,
 sdtuPostHyderMission1,DialogOptionSelected,$option == sdtu_postHyderMission1,FireBest SDTUPostHyderUsefulnessCheck,,sdtu_postHyderMission2:계속,
-sdtuPostHyderUsefulnessCheckA,SDTUPostHyderUsefulnessCheck,$saidStuff <= 1,AdjustRepPerson macario VENGEFUL -1,"“솔직히 말해 캡틴께서는 저를 크게 실망시키셨습니다.”
+sdtuPostHyderUsefulnessCheckA,SDTUPostHyderUsefulnessCheck,$saidStuff <= 1,AdjustRepPerson macario VENGEFUL -1,"""솔직히 말해 캡틴께서는 저를 크게 실망시키셨습니다.""
 
-마카리오가 등받이에 몸을 기대고 두 손을 맞잡은 채 당신을 바라본다. “하늘이 제 무례를 용서하시길 바라지만, 혹시 당신이 모든 것을 솔직하게 털어놓지는 않으신 건 아닌지요?”
+마카리오가 등받이에 몸을 기대고 두 손을 맞잡은 채 당신을 바라본다. ""하늘이 제 무례를 용서하시길 바라지만, 혹시 당신이 모든 것을 솔직하게 털어놓지는 않으신 건 아닌지요?""
 
-“우리 작은 협력의 가능성이 말하자면... 루딕 표현이 있죠, ‘die on the vine’이라던가? 그 이미지가 참 선명하군요.” 그는 매력이라곤 없는 미소를 짓는다.
+""우리 작은 협력의 가능성이 말하자면... 루딕 표현이 있죠, ‘die on the vine’이라던가? 그 이미지가 참 선명하군요."" 그는 매력이라곤 없는 미소를 짓는다.
 
-“그렇다면 당신의 가치를 증명할 또 한 번의 기회를 드리죠.” 그는 잠시 멈추고는 위협이라 하기 애매한 어조로 덧붙인다. “끝날 즈음에는 제가 얼마나 관대한 사람인지 인정하게 되실 겁니다.”",,
+""그렇다면 당신의 가치를 증명할 또 한 번의 기회를 드리죠."" 그는 잠시 멈추고는 위협이라 하기 애매한 어조로 덧붙인다. ""끝날 즈음에는 제가 얼마나 관대한 사람인지 인정하게 되실 겁니다.""",,
 sdtuPostHyderUsefulnessCheckB,SDTUPostHyderUsefulnessCheck,"$saidStuff > 1
 $saidStuff < 3",,"그는 잠시 멈춰서더니 자신의 손이 서로를 목을 조르려는 것처럼 서로 붙잡고 있는 것을 알아차린 것 같습니다. 그는 의도적인 동작으로 그것들을 책상 위로 떨어뜨렸습니다. 
  
@@ -35399,9 +35394,9 @@ AdjustRepActivePerson VENGEFUL -10
 FireAll SDTUUmbraMakeFleetsHostile
 FireAll PopulateOptions","$HeOrShe 당황하며 보조 디스플레이를 한 번 더 확인한다.
 
-“잠깐, 신디(Sindies) 쪽에서 일하는 거 아니에요? 제트기 몇 대가 와서 직접 나한테 말을 걸고 시인까지 하네요.” $HeOrShe 고개를 돌리며 말한다. “교통 관제랑 얘기 좀 제대로 해야겠군요...”
+""잠깐, 신디(Sindies) 쪽에서 일하는 거 아니에요? 제트기 몇 대가 와서 직접 나한테 말을 걸고 시인까지 하네요."" $HeOrShe 고개를 돌리며 말한다. ""교통 관제랑 얘기 좀 제대로 해야겠군요...""
 
-그러고는 $heOrShe 통신 인터페이스에 뭔가를 격렬하게 입력한다. 우쭐한 얼굴로 $heOrShe 말한다. “경보를 띄웠어요. 아무래도 안드라다 아빠 뒤로 도망쳐 숨는 편이 좋겠네요.”",,
+그러고는 $heOrShe 통신 인터페이스에 뭔가를 격렬하게 입력한다. 우쭐한 얼굴로 $heOrShe 말한다. ""경보를 띄웠어요. 아무래도 안드라다 아빠 뒤로 도망쳐 숨는 편이 좋겠네요.""",,
 sdtuUmbraMakeFleetsHostile,SDTUUmbraMakeFleetsHostile,,MakeNearbyFleetsHostile pirates 100000 30 true ,,,"# if you talk to a VIP, they'll warn nearby fleets"
 sdtuUmbraTrickVIPimoinu,DialogOptionSelected,"$option == sdtu_umbraTrickVIP
 $id == imoinu_kato","$player.ethosLiar++
@@ -35493,18 +35488,16 @@ AdjustRepActivePerson FRIENDLY 10","""흠. 내가 들어본 세포 출신이 아
 ""음, 동지를 만나게 되어 기쁩니다. 함께 혁명을 진전시켜 나갑시다!""","sdtu_umbraTrickVIPending1:""그래서, 이 반동 세력에 봉사하는 삼중 요원에 대해서...""",
 sdtuUmbraTrickVIPOptionE2,DialogOptionSelected,$option == sdtu_umbraTrickVIPE,"$player.ethosLiar++
 $option = sdtu_umbraTrickVIPF 0
-FireBest DialogOptionSelected","""아, 물론이죠! 모든 문제에 대해 의견이 일치하지 않을 수도 있지만 공동의 적과 싸우는 데 도움을 주시면 감사하겠습니다.""
- 
-""음, 축복이 내려지나요?"" $HeOrShe가 어색하게 말해요.","sdtu_umbraTrickVIPending1:""And upon you. Now about this agent...""",
+FireBest DialogOptionSelected",,,
 sdtuUmbraTrickVIPOptionF2,DialogOptionSelected,$option == sdtu_umbraTrickVIPF,"$global.toldARCplayerIsLuddic = true
 AdjustRepActivePerson FRIENDLY 5","""아, 물론이죠! 모든 문제에 대해 의견이 일치하지 않을 수도 있지만 공동의 적과 싸우는 데 도움을 주시면 감사하겠습니다.""
  
 ""음, 축복이 내려지나요?"" $HeOrShe가 어색하게 말해요.","sdtu_umbraTrickVIPending1:""그리고 당신에게. 이 요원에 관해서는...""",
 sdtuUmbraTrickVIPOptionG2,DialogOptionSelected,$option == sdtu_umbraTrickVIPG,"$global.toldARCplayerIsSiyavong = true
 $player.ethosLiar++
-AdjustRepActivePerson FRIENDLY 1","“아, 연맹이군요.” $HeOrShe가 $hisOrHer 턱을 살짝 치켜든다. “착취를 일삼는 군국주의 연방이지요.”
+AdjustRepActivePerson FRIENDLY 1","""아, 연맹이군요."" $HeOrShe가 $hisOrHer 턱을 살짝 치켜든다. ""착취를 일삼는 군국주의 연방이지요.""
 
-“하지만 독재 정권보다는 훨씬 덜 역겹군요. 시민 시야봉, 당신의 도움을 받아들이겠습니다.” $heOrShe가 너그럽게 말한다. ",sdtu_umbraTrickVIPending1:“당신의 관대함은 미덕이군요. 이제 그 요원에 대해 말씀드리죠...”,
+""하지만 독재 정권보다는 훨씬 덜 역겹군요. 시민 시야봉, 당신의 도움을 받아들이겠습니다."" $heOrShe가 너그럽게 말한다. ",sdtu_umbraTrickVIPending1:""당신의 관대함은 미덕이군요. 이제 그 요원에 대해 말씀드리죠..."",
 sdtuUmbraTrickVIPOpt2imoinu,DialogOptionSelected,"$option == sdtu_umbraTrickVIPG
 $id == imoinu_kato","$player.ethosLiar++
 $judged = true
@@ -35801,7 +35794,7 @@ $player.fcm_faction == sindrian_diktat",FireAll SDTUCadenExecReplies,"""돌로�
 
 ""내 말을 명심하라, 우주인. 내가 권좌에 오르면 고삐는 더 바싹 조여질 것이다. 최고 집행관의 가르침을 계속 공부하는 편이 좋을 것이다. 그 가르침이 페르세우스 섹터의, 나아가 은하의 미래를 그려 놓고 있으니.""",,
 sdtuCadenExecRepliesA,SDTUCadenExecReplies,,,,"sdtu_cadenExecRepliesA:""당신은 당신이 차기 최고 경영자가 될 것이라고 꽤 확신하고 있는 것 같군요...""",
-sdtuCadenExecRepliesB,SDTUCadenExecReplies,$player.gotAndradaBook,,,"sdtu_cadenExecRepliesBb:“네, 알겠습니다! 이미 ‘최고 집행관 어록’을 가지고 있습니다.”",
+sdtuCadenExecRepliesB,SDTUCadenExecReplies,$player.gotAndradaBook,,,"sdtu_cadenExecRepliesBb:""네, 알겠습니다! 이미 ‘최고 집행관 어록’을 가지고 있습니다.""",
 sdtuCadenExecRepliesC,SDTUCadenExecReplies,$player.gotAndradaBook,,,"sdtu_cadenExecRepliesBa:""네! 저는 이미 '최고 집행자의 인용문' 사본을 가지고 있습니다."" (비꼰다)",
 sdtuCadenExecRepliesB2a,DialogOptionSelected,$option == sdtu_cadenExecRepliesBa,"$option = sdtu_cadenExecRepliesB
 FireBest DialogOptionSelected
@@ -35876,11 +35869,11 @@ $player.ethosLiar++
 $option = sdtu_cadenPledgeVsMacarioText 0
 FireBest DialogOptionSelected",,,
 sdtuCadenPledgeVsMacarioText,DialogOptionSelected,$option == sdtu_cadenPledgeVsMacarioText,"$saidPledge = true 0
-FireAll SDTUCadenExecReplies2","“물론 당신 같은 외부인의 도움은 필요하지 않습니다. 다만.”
+FireAll SDTUCadenExecReplies2","""물론 당신 같은 외부인의 도움은 필요하지 않습니다. 다만.""
 
 그는 살짝 위와 옆을 올려다본다. 뒤로 물러난 턱선을 강조하려는, 연습된 자세다.
 
-“위대한 운동에 몸을 맡기고, 세부 사항은 잘 몰라도 필립 안드라다의 천재성이 빛나는 대의에 헌신하는 것은 건전한 직관의 증거입니다. 그의 저작을 충실히 연구하면 기다리고 있는 영광스러운 미래를 이해하기 시작할 수 있을 겁니다.” ",,
+""위대한 운동에 몸을 맡기고, 세부 사항은 잘 몰라도 필립 안드라다의 천재성이 빛나는 대의에 헌신하는 것은 건전한 직관의 증거입니다. 그의 저작을 충실히 연구하면 기다리고 있는 영광스러운 미래를 이해하기 시작할 수 있을 겁니다."" ",,
 sdtuCadenEndGloryA1,DialogOptionSelected,$option == sdtu_cadenEndGloryA,"$option = sdtu_cadenTalkEnd 0
 FireBest DialogOptionSelected",,,
 sdtuCadenEndGloryB1,DialogOptionSelected,$option == sdtu_cadenEndGloryB,"$option = sdtu_cadenTalkEnd 0
@@ -36030,11 +36023,11 @@ $player.macarioMentionedOrcusRao = true","""이야기의 조각들을 맞춰 나
 sdtuPostCadenInterruption,DialogOptionSelected,$option == sdtu_postCaden2,"$option = sdtu_postCaden2opts 0
 FireBest DialogOptionSelected","마카리오 쪽에서 무언가 경고음이 짧게 울린다. 그는 기다리라는 뜻으로 손가락을 들고, 살기 어린 얼굴로 몸을 돌린다.
 
-그가 보조 통신을 연다. “이게 아주 중요한 일이었으면 좋겠군,” 그가 거의 노래하듯 말한다.
+그가 보조 통신을 연다. ""이게 아주 중요한 일이었으면 좋겠군,"" 그가 거의 노래하듯 말한다.
 
-그의 표정이 굳는다. 전해 들은 내용을 곱씹는 듯하다. 이윽고 미간이 찌푸려진다. “알겠다,” 그가 말하고는 당신을 돌아보며 연약한 미소를 짓는다.
+그의 표정이 굳는다. 전해 들은 내용을 곱씹는 듯하다. 이윽고 미간이 찌푸려진다. ""알겠다,"" 그가 말하고는 당신을 돌아보며 연약한 미소를 짓는다.
 
-“선장님, 급하게 부탁을 하나 드려야겠습니다.”",,
+""선장님, 급하게 부탁을 하나 드려야겠습니다.""",,
 sdtuPostCadenInterruptionOptsA,DialogOptionSelected,$option == sdtu_postCaden2opts,,,"sdtu_postCadenInt2:그가 말하게 둔다.
 sdtu_postCadenIntNotCheap:""제 호의는 값이 싸지 않습니다.""
 sdtu_postCadenIntBegPlease:""구걸이라고요? 아, 어서 계속하세요.""",
@@ -36303,9 +36296,9 @@ sdtuNewsEndLoyal,DialogOptionSelected,$option == sdtu_returnNewsEndLoyal,,"""물
 ""부인하지 마세요.""",sdtu_returnNewsEnd:계속,
 sdtuNewsEndGlory,DialogOptionSelected,$option == sdtu_returnNewsEndGlory,"$player.ethosOrder++
 $player.sd_trueBeliever++
-#$hate++","“그래, 그 모든 영광이라. 물론이죠.” 그가 재빨리 말한다.
+#$hate++","""그래, 그 모든 영광이라. 물론이죠."" 그가 재빨리 말한다.
 
-“당신은 그저... 최고 집행관을 섬기기에 완벽한 표본입니다.”
+""당신은 그저... 최고 집행관을 섬기기에 완벽한 표본입니다.""
 
 그는 계속 당신을 살펴보며 여러 감정이 얼굴을 스쳐 지나간다. 기대하지 않았던 무언가를 발견한 듯하다. 그러다 위상 전이라도 한 것처럼 갑자기 차분해진다.",sdtu_returnNewsEnd:계속,
 sdtuReturnNewsEnd,DialogOptionSelected,$option == sdtu_returnNewsEnd,"$player.delaySD7S = true 1
@@ -36646,11 +36639,11 @@ FireAll PopulateOptions","""오, 당신도 그 중 하나인가요? 진정해요
 ""질문 있으신가요?""",,
 umbraWarbossHelpFight1b,DialogOptionSelected,"$option == umbra_warbossHelp1
 $market.imoinuDidWarn","$askedHelpFight = true 0
-FireAll PopulateOptions","“아, 당신이 묻는 거예요? 이모이누가 당신에 대해 경고해 줬어요.”
+FireAll PopulateOptions","""아, 당신이 묻는 거예요? 이모이누가 당신에 대해 경고해 줬어요.""
 
-“공짜 조언 하나 해도 손해는 없겠죠. 간단해요. 그냥 신디 몇 놈 죽이러 가세요.” $heOrShe 권총을 쏘는 시늉을 한다.
+""공짜 조언 하나 해도 손해는 없겠죠. 간단해요. 그냥 신디 몇 놈 죽이러 가세요."" $heOrShe 권총을 쏘는 시늉을 한다.
 
-“어떤 스파이 놀음을 하는지는 모르겠지만, 등 뒤 조심하세요.” $HeOrShe 씩 웃는다. “나도 당신 뒤를 잘 살피고 있으니까요, 진짜로.”",,
+""어떤 스파이 놀음을 하는지는 모르겠지만, 등 뒤 조심하세요."" $HeOrShe 씩 웃는다. ""나도 당신 뒤를 잘 살피고 있으니까요, 진짜로.""",,
 ,,,,,,
 # Umbra - Imoinu Kato,,,,,,
 ImoinuUmbraGreeting,PickGreeting,"$id == imoinu_kato score:1000
@@ -37076,11 +37069,11 @@ $gaveSupportRecently
 $global.askoniaStandoff
 $expressedSupport","Highlight ""two days""
 $explainedSupportDelay = true 0
-FireAll PopulateOptions","“제안에 감사드립니다, 캡틴. 하지만 지난번 지원물자의 분배를 아직 준비하는 중입니다. 모든 것을 필요한 곳으로 보내는 데 이틀쯤 걸릴 겁니다.”
+FireAll PopulateOptions","""제안에 감사드립니다, 캡틴. 하지만 지난번 지원물자의 분배를 아직 준비하는 중입니다. 모든 것을 필요한 곳으로 보내는 데 이틀쯤 걸릴 겁니다.""
 
 그녀는 망설이다가 좌절감이 역력한 표정으로 설명을 잇는다.
 
-“문제는 물자를 너무 많이 쌓아 두면 ‘사라진다’는 겁니다. 우리는 ARC와 봉기에 제가 바라는 만큼 이념적으로 헌신하지 않는 많은 사람들과 함께 일하거든요.”",,
+""문제는 물자를 너무 많이 쌓아 두면 ‘사라진다’는 겁니다. 우리는 ARC와 봉기에 제가 바라는 만큼 이념적으로 헌신하지 않는 많은 사람들과 함께 일하거든요.""",,
 imoinuUmbraOfferHelpFirstTime,DialogOptionSelected,"$option == imoinuUmbra_offerHelp
 !$player.offeredHelpUmbraARC
 $expressedSupport","$player.offeredHelpUmbraARC = true
@@ -37095,11 +37088,11 @@ imoinuUmbOfferHelpFirstTimeDuring,DialogOptionSelected,"$option == imoinuUmbra_o
 !$player.offeredHelpUmbraARC
 $global.askoniaStandoff
 $expressedSupport","$player.offeredHelpUmbraARC = true
-FireAll ImoinuKatoOfferCheck","“네!” 그녀가 기운을 차린다. “가능한 모든 도움이 필요해요! 연료, 보급품, 그리고 크레딧은... 정확히는 아니고요...”
+FireAll ImoinuKatoOfferCheck","""네!"" 그녀가 기운을 차린다. ""가능한 모든 도움이 필요해요! 연료, 보급품, 그리고 크레딧은... 정확히는 아니고요...""
 
 이모이누가 눈에 힘을 주고 당신을 바라본다.
 
-“우리는 그 폭군들이 군홧발로 짓밟은 모든 정치체에서 맞서 싸우고 있어요. 우리에겐 무기가, 중화기가 필요해요. 그리고 연료와 보급품도요.”",,
+""우리는 그 폭군들이 군홧발로 짓밟은 모든 정치체에서 맞서 싸우고 있어요. 우리에겐 무기가, 중화기가 필요해요. 그리고 연료와 보급품도요.""",,
 imoinuUmbraOfferHelp,DialogOptionSelected,"$option == imoinuUmbra_offerHelp
 $expressedSupport","FireAll ImoinuOfferAcknowledge
 FireAll ImoinuKatoOfferCheck","그녀의 표정이 밝아진다. ""그래요. 물론이죠.""
@@ -37111,7 +37104,7 @@ imoinuUmbraOfferHelpB,DialogOptionSelected,"$option == imoinuUmbra_offerHelp
 “왜요? 입맛에 맞는 제국주의자를 위해 피에 젖은 손으로 일하는 용병 중 하나가 아닌가요?”",,# if player annoyed her before
 imoinuUmbraOfferHelpBoptsA,imoinuUmbraOfferHelpBopts,$global.sdse_reynardDoneFirstTalk,,,"imoinu_umbraOfferHelpBoptsAsel:""사실 레이너드 하난이 당신의 할머니를 약 올리고 싶어 하거든요. 그래서 이렇게 왔습니다.""",
 imoinuUmbraOfferHelpBoptsB,imoinuUmbraOfferHelpBopts,$player.sdse_itsIdealistic,,,"imoinu_umbraOfferHelpBoptsBsel:""그럴지도 모르죠. 하지만 나는 신드리아 독재 정권도 무너뜨리고 싶어요""",
-imoinuUmbraOfferHelpBoptsC,imoinuUmbraOfferHelpBopts,$player.sdse_itsPersonal,,,"imoinu_umbraOfferHelpBoptsCsel:“그럴 수도 있지만, 나는 돌로스 마카리오를 내 손으로 직접 파괴하고 싶어요. 복수를 위해서.”",
+imoinuUmbraOfferHelpBoptsC,imoinuUmbraOfferHelpBopts,$player.sdse_itsPersonal,,,"imoinu_umbraOfferHelpBoptsCsel:""그럴 수도 있지만, 나는 돌로스 마카리오를 내 손으로 직접 파괴하고 싶어요. 복수를 위해서.""",
 imoinuUmbraOfferHelpBoptsD,imoinuUmbraOfferHelpBopts,$global.sdse_agreedToHelpRao,,,"imoinu_umbraOfferHelpBoptsDsel:""그래요. 그리고 오커스 라오가 이 피로 얼룩진 용병에게 당신을 도우라고 명령했소.""",
 imoinuUmbraOfferHelpBoptsNope,imoinuUmbraOfferHelpBopts,,,,"defaultBackConv:""알겠소. 없던 얘기로 합시다."" (뒤로)",
 imoinuUmbraOfferHelpBoptsAsel,DialogOptionSelected,$option == imoinu_umbraOfferHelpBoptsAsel,,"그녀는 질겁한 표정을 짓지만, 동시에 재미있어하는 기색도 있습니다.
@@ -37212,11 +37205,11 @@ FireBest DialogOptionSelected","""고마워요, $playerName,"" 그녀가 말한�
 imoinuUmbraOfferHelpFuel2b,DialogOptionSelected,"$option == imoinuUmbra_offerHelpFuel2
 $global.askoniaStandoff","$gaveSupportRecently = true 1
 $option = imoinuUmbra_offerHelpDoneCheck 0
-FireBest DialogOptionSelected","“고맙습니다, $playerName.” 그녀가 말한다.
+FireBest DialogOptionSelected","""고맙습니다, $playerName."" 그녀가 말한다.
 
-“연료가 있으면 ARC는 코어 월드 나머지 지역에서 동지들을 불러들이고, 무기와 보급품을 밀수할 수 있습니다.” 
+""연료가 있으면 ARC는 코어 월드 나머지 지역에서 동지들을 불러들이고, 무기와 보급품을 밀수할 수 있습니다."" 
 
-야성적인 미소가 짙어진다. “그리고 안드라다 폭군들의 함대를 습격하겠죠!”",,
+야성적인 미소가 짙어진다. ""그리고 안드라다 폭군들의 함대를 습격하겠죠!""",,
 imoinuUmbraOfferHelpSupplies,DialogOptionSelected,$option == imoinuUmbra_offerHelpSupplies,"FireBest ARCduringStandoffUnrest
 AddCommodity supplies -200
 $player.helpedUmbraARC = true
@@ -37244,9 +37237,9 @@ $global.sdse_playerGaveWeaponsARC = true
 AddTextSmall ""Provided heavy weapons to the ARC"" highlight
 AdjustRepActivePerson FRIENDLY 3
 $option = imoinuUmbra_offerHelpWeapons2 0
-FireBest DialogOptionSelected","“고맙습니다, $playerName. 처음부터 중화기가 간절했어요. 이걸로 우리도 반격할 수 있겠어요.”
+FireBest DialogOptionSelected","""고맙습니다, $playerName. 처음부터 중화기가 간절했어요. 이걸로 우리도 반격할 수 있겠어요.""
 
-잔인한 미소가 번진다. “그것도 세게요.”",,
+잔인한 미소가 번진다. ""그것도 세게요.""",,
 imoinuUmbraOfferHelpWeapons2,DialogOptionSelected,$option == imoinuUmbra_offerHelpWeapons2,"$gaveSupportRecently = true 25
 $option = imoinuUmbra_offerHelpDoneCheck 0
 FireBest DialogOptionSelected",,,
@@ -39087,7 +39080,7 @@ $player.openToTurningOnAndrada++",역사를 자신의 뜻대로 구부렸던 필
 SDMakeDealOptDev,PopulateOptions,"$isPerson
 $personFaction.id == sindrian_diktat
 Commission personCanGiveCommission
-$global.isDevMode",SetOptionColor sdMakeDealDev gray,,"sdMakeDealDev:""Sindrian Diktat는 계속해서 공격 함대를 보내고 있습니다. 거래를 성사시킬 수 있을까요?"" DEV",
+$global.isDevMode",SetOptionColor sdMakeDealDev gray,,"100:sdMakeDealDev:""Sindrian Diktat는 계속해서 공격 함대를 보내고 있습니다. 거래를 성사시킬 수 있을까요?"" DEV",
 SDMakeDealOptDev2,DialogOptionSelected,$option == sdMakeDealDev,"$option = sdMakeDeal 0
 FireBest DialogOptionSelected",,,
 SDMakeDealOpt,PopulateOptions,"$isPerson
@@ -40163,7 +40156,7 @@ $receivedAPlanetkillerFromPlayerMercenary","Hegemony 기술 팀은 행성 파괴
 PKGiveToArroyo,PopulateOptions,"$isPerson
 $id == arroyo
 !$player.turnedInPlanetkiller
-PlayerHasCargo planetkiller",,,"50:pk_turnInArroyo1:“쉿, 플래닛킬러 필요해?”",
+PlayerHasCargo planetkiller",,,"50:pk_turnInArroyo1:""쉿, 플래닛킬러 필요해?""",
 pk_turnInArroyoSel1again,DialogOptionSelected,"$option == pk_turnInArroyo1
 $madePKofferOnce
 !$cameToYouSecondWithPK",,"""이거 또."" ""당신이 수십억 명의 목숨을 앗아간 이 금지된 도메인 시대의 대량 살상 무기를 다른 사람에게 팔고 나에게 돌아오지 않았으면 좋겠군요.""
@@ -40312,11 +40305,11 @@ $player.turnedInPlanetkiller = true
 AddPotentialContact
 $global.gavePKtoDiktat = true","당신은 $rank 의 요구에 응해, 기술팀이 $shipOrFleet 에 탑승해 행성 파괴자를 점검하고 제거하도록 허락한다.
 
-독재 정권 $rank 이 활짝 웃는다. “사자께서는 그분의 위대한 운동에 봉사하는 자들에게 관대하시지. 당신도 그분의 최종 승리에 작은 기여를 한 자로서 분명 인정받을 거요. 이런 무기라면... 신드리아 독재 정권이 천 주기 동안 군림하도록 보장해 주겠지!”
+독재 정권 $rank 이 활짝 웃는다. ""사자께서는 그분의 위대한 운동에 봉사하는 자들에게 관대하시지. 당신도 그분의 최종 승리에 작은 기여를 한 자로서 분명 인정받을 거요. 이런 무기라면... 신드리아 독재 정권이 천 주기 동안 군림하도록 보장해 주겠지!""
 
-만족스러운 미소를 마지막으로 짓고, $heOrShe 가 통신을 끄려다 멈추고 이마를 짚는다. “아, 잊을 뻔했군요. 보수 말이오.”
+만족스러운 미소를 마지막으로 짓고, $heOrShe 가 통신을 끄려다 멈추고 이마를 짚는다. ""아, 잊을 뻔했군요. 보수 말이오.""
 
-데이터패드를 두드린다. “보셨죠? 우리 둘 다 최고 집행관께 봉사한 대가로 보상받을 수 있어요.”",cutCommLink:통신 연결 끊기,
+데이터패드를 두드린다. ""보셨죠? 우리 둘 다 최고 집행관께 봉사한 대가로 보상받을 수 있어요.""",cutCommLink:통신 연결 끊기,
 pk_diktatComplyHappySel,DialogOptionSelected,$option == pk_diktatComplyHappy,"AddCommodity credits 120000
 AdjustRep sindrian_diktat 10
 AdjustRepActivePerson 10
@@ -41355,11 +41348,11 @@ HistorianBackstoryBlurb05,HistorianBackstoryBlurb,!WasHistorianBlurbShown histor
 HistorianBackstoryBlurb06,HistorianBackstoryBlurb,!WasHistorianBlurbShown historyBlurb06,SetHistorianBlurbShownAfterDelay historyBlurb06,"""우리 모두는 외계의 위협에 맞서는 최후의 무기인 온슬로트(Onslaught) 전함에 대한 이야기를 들어왔습니다."" $HeOrShe는 비웃으며 무시하는 손을 흔들며 ""마치 우리가 용감한 영웅과 사악한 외계인에 대한 밀피적 홀로 살고 있는 것처럼""이라고 비웃습니다. 그것은 더 혼란스럽고 혼란스럽고 혼란스럽습니다. 사회의 전체 인지적-이데올로기적 기반을 약화시키고 인식론적 기반의 큰 상처를 중심으로 개혁을 강요당합니다. 그리고 언제나 너무나 많은 사람들이 이러한 교훈을 배우기 위해 죽어야 합니다.""
  
 $HeOrShe는 잠시 시선을 돌리더니 냉소적인 미소를 지었습니다. ""Collapse와 다르지 않나요? 외계인이겠죠."" $HeOrShe가 윙크합니다. ""물론이지.""",,
-HistorianBackstoryBlurb07,HistorianBackstoryBlurb,!WasHistorianBlurbShown historyBlurb07,SetHistorianBlurbShownAfterDelay historyBlurb07,"“옛 지구, 어머니 테라. 우리가 떠나온 곳이지, 오래전에. 루딕들의 이야기가 완전히 틀린 건 아니야. 다만, 흠, 그들은 자신들의 도덕 틀에 맞게 세부를 ‘개선’하는 데 거리낌이 없지.”
+HistorianBackstoryBlurb07,HistorianBackstoryBlurb,!WasHistorianBlurbShown historyBlurb07,SetHistorianBlurbShownAfterDelay historyBlurb07,"""옛 지구, 어머니 테라. 우리가 떠나온 곳이지, 오래전에. 루딕들의 이야기가 완전히 틀린 건 아니야. 다만, 흠, 그들은 자신들의 도덕 틀에 맞게 세부를 ‘개선’하는 데 거리낌이 없지.""
 
-“역사 기록은 그보다 훨씬 복잡하고 어렵지. 결국엔 훨씬 공감할 수 있는 이야기이기도 하고. 우리는 저마다 제대로 이해하지도 못하는 강력한 기술에 기대어 살아가고, 그 기술은 정말로 종말에 가까운 파괴를 불러올 수 있지. 실수가 생기고 비극이 따르는 건 그저 규모의 문제일 뿐이야.”
+""역사 기록은 그보다 훨씬 복잡하고 어렵지. 결국엔 훨씬 공감할 수 있는 이야기이기도 하고. 우리는 저마다 제대로 이해하지도 못하는 강력한 기술에 기대어 살아가고, 그 기술은 정말로 종말에 가까운 파괴를 불러올 수 있지. 실수가 생기고 비극이 따르는 건 그저 규모의 문제일 뿐이야.""
 
-$HeOrShe는 잠시 이를 곱씹다가, $hisOrHer 생각에 대고 중얼거리듯 반박하기 시작한다. “하지만 규모는 현상의 성질 자체를 근본적으로 바꿀 수 있고, 따라서 도덕적 차원의 맥락도 완전히 달라지지. 음, 아주 완전히! 흠...”",,
+$HeOrShe는 잠시 이를 곱씹다가, $hisOrHer 생각에 대고 중얼거리듯 반박하기 시작한다. ""하지만 규모는 현상의 성질 자체를 근본적으로 바꿀 수 있고, 따라서 도덕적 차원의 맥락도 완전히 달라지지. 음, 아주 완전히! 흠...""",,
 HistorianBackstoryBlurb08,HistorianBackstoryBlurb,!WasHistorianBlurbShown historyBlurb08,SetHistorianBlurbShownAfterDelay historyBlurb08,"""물론 헤게모니의 피비린내 나는 최선의 노력을 무시하지 않고 페르세안 섹터의 대부분이 도메인의 기술 제한에서 효과적으로 해방되었지만,"" $heOrShe는 그들의 효율성에 대해 반쯤 어깨를 으쓱합니다. ""-이 시대에는 특별히 어떤 것도 본 적이 없습니다. 기술 발전의 큰 도약. 왜 안되겠습니까? 페르시안 리그나 트라이-타키온 등의 경우 금지가 해제되었습니다!""
  
 ""아마도 고도로 복잡하고 진보된 기술을 개발하려면 안정적인 기반, 즉 대규모 인구 기반이 필요하기 때문일 것입니다. 과도한 이론 및 공학적 역량, 단순한 생존 이상의 것을 추구하는 데 자원을 헌신하려는 의지 또는 전쟁. 그리고 그렇습니다. 전쟁은 일종의 혁신을 주도합니다. 하지만 그 수십억 크레딧이 수많은 어리석은 젊은이들과 함께 증발하지 않았다면 가능성을 상상해 보십시오. ... 내가 한때 알았던 사람들처럼요.""
@@ -41786,7 +41779,7 @@ LCDEVgiveHumanitarian,DEVLCTestMenuOptions2,,,,LCDEV_giveHumanitarianSel:에토�
 LCDEVshowOak,DEVLCTestMenuOptions2,,,,LCDEV_showOakSel:Gideon Oak 보이기로 설정,
 LCDEVsedgeShotJeff,DEVLCTestMenuOptions2,,,,LCDEV_sedgeShotJeffSel:Sedge가 Bornanew를 쐈음으로 설정,
 LCDEVbornanew,DEVLCTestMenuOptions2,,,,bfin_devMenu:Bornanew BFIN 테스트 메뉴 열기,
-lcDevMenuOptionClose2,DEVLCTestMenuOptions2,,,,,
+lcDevMenuOptionClose2,DEVLCTestMenuOptions2,,,,200:lcDev_optionsMenuClose:Return,
 LCDEVsetBFFIdoneSel,DialogOptionSelected,$option == LCDEV_setBFFIdone,"$global.bffi_missionCompleted = true
 FireAll DEVLCTestMenuOptions2","완료: ""Bornanew Files False Idols""를 완료 상태로 설정함.",,
 LCDEVgivePKSel,DialogOptionSelected,$option == LCDEV_givePKSel,"AddRemoveAnyItem SPECIAL planetkiller 1
@@ -43336,11 +43329,11 @@ gaDHOjustFoundArray2,DialogOptionSelected,$option == gaDHO_justFoundArray2,,"""$
 작전 장교가 이제 본격적인 작업을 시작하라고 지시한다. 선임 인양 기술자가 작은 저가 인터페이서를 부팅해 간단한 접이식 막대 끝에 달고, 모드 하드웨어의 제어 시스템을 탐침한다. 텔레메트리가 기술 장교 팀이 마련한 격리된 연산 환경으로 쏟아지고, 그들은 결과를 해석하기 시작한다.
 
 ""음, 갈라티아 아카데미 것으로 보입니다."" 기술 담당관이 말한다. 시선은 확장되는 연산 환경의 시각 모델에 고정되어 있다.","gaDHO_justFoundArray3:""어떻게 알 수 있죠?""",
-gaDHOjustFoundArray3,DialogOptionSelected,$option == gaDHO_justFoundArray3,,"“음. 장비 케이스에 적혀 있어요. 여기 보세요.” 그들이 트라이패드에 확대 패널을 띄운다. “‘갈라티아 아카데미 행성학과 소유, 학술원 회원 코르넬리우스 엘렉의 권한에 따름...” 기술팀의 발견들이 알아볼 수 있는 패턴으로 모여들기 시작하면서 그들의 말은 점점 흐려진다.
+gaDHOjustFoundArray3,DialogOptionSelected,$option == gaDHO_justFoundArray3,,"""음. 장비 케이스에 적혀 있어요. 여기 보세요."" 그들이 트라이패드에 확대 패널을 띄운다. ""‘갈라티아 아카데미 행성학과 소유, 학술원 회원 코르넬리우스 엘렉의 권한에 따름..."" 기술팀의 발견들이 알아볼 수 있는 패턴으로 모여들기 시작하면서 그들의 말은 점점 흐려진다.
  
 이야기가 맞아떨어진다. 이 낡은 센서 배열은 200주기 이상 전에 심연의 넓은 영역을 아주 특정한 신호에 대해 스캔했다. 누군가 최근에 이 새 장비를 설치해 센서 배열의 버퍼에서 그 데이터를 꺼냈고, 아마도 갈라티아 아카데미의 똑똑한 학생이 졸업 논문으로 짠 정교한 알고리즘 묶음으로 처리했을 것이다.
 
-그리고 그 뒤로 아무도 데이터를 회수하러 돌아오지 않았다.","gaDHO_justFoundArray4:“그들은 무엇을 찾고 있었고, 무엇을 발견했습니까?”",
+그리고 그 뒤로 아무도 데이터를 회수하러 돌아오지 않았다.","gaDHO_justFoundArray4:""그들은 무엇을 찾고 있었고, 무엇을 발견했습니까?""",
 gaDHOjustFoundArray3e1,DialogOptionSelected,"$option == gaDHO_justFoundArray3
 $global.gaIntro2_missionCompleted",,"""음. 장비 케이스에 적혀 있어요. 보세요, 여기. '아카데미시안 코르넬리우스 엘렉의 권한에 의한 갈라티아 아카데미 행성학과 소유물...'"" 결과가 들어오기 시작하면서 그들의 말이 흐려집니다.
 
@@ -43581,7 +43574,7 @@ gaDHOvisitElekIntroRejected,DialogOptionSelected,"$option == gaDHO_visitElekIntr
 $player.metElek
 $global.gaDHO_rejectedOfferChangedMind score:3
 Call $global.gaDHO_ref updateData
-$gaDHO_stage == ARRAY_THEN_ELEK",$gaDHO_askedForPay = false,,"gaDHO_visitElekIntro2y:“저는 $playerName입니다, 기억하시죠? 변방에서 당신의 센서 배열을 찾았어요.”",
+$gaDHO_stage == ARRAY_THEN_ELEK",$gaDHO_askedForPay = false,,"gaDHO_visitElekIntro2y:""저는 $playerName입니다, 기억하시죠? 변방에서 당신의 센서 배열을 찾았어요.""",
 gaDHOvisitElekIntroArrayFirst,DialogOptionSelected,"$option == gaDHO_visitElekIntro
 !$player.metElek
 !$global.gaDHO_rejectedOffer
@@ -43878,7 +43871,7 @@ $contact_printedFirstReturnGreeting
 $gaDHO_answerInvite","ShowPersonVisual true elek
 FireAll PopulateOptions","잠시 후 통신이 연결된다.
 
-“뭐죠?” 엘렉의 머리 옆으로 홀로그램 소행성이 휙 지나간다. “방금 얘기하지 않았나요? 모델 보정 중이니 이만. 트라이오스, 종료-”
+""뭐죠?"" 엘렉의 머리 옆으로 홀로그램 소행성이 휙 지나간다. ""방금 얘기하지 않았나요? 모델 보정 중이니 이만. 트라이오스, 종료-""
 
 통신이 끊어진다.
 
@@ -44138,11 +44131,11 @@ FireAll BlancCryosanctumHubOpts","그가 두 손을 모은다.
 BlancTalkCryosanctumHub,DialogOptionSelected,"$option == blanc_talkCryosanctum
 $player.convincedBlanc",FireAll BlancCryosanctumHubOpts,"갈루 블랑의 미소도 얼음상 수소를 녹이지는 못한다.
 
-“저는 보통 고객을 직접 상대하지 않습니다만, 특별한 분들께 서비스를 제공하는 일에는 기꺼이 즐거움을 느낍니다.”
+""저는 보통 고객을 직접 상대하지 않습니다만, 특별한 분들께 서비스를 제공하는 일에는 기꺼이 즐거움을 느낍니다.""
 
 그가 아주 미세하게 고개를 끄덕인다. 얼음처럼 차가운 관대함이 느껴진다.
 
-“음바이-고골 극저온 안식처가 시간을 가로지르는 당신의 여정을 어떻게 도와드릴까요?”",,
+""음바이-고골 극저온 안식처가 시간을 가로지르는 당신의 여정을 어떻게 도와드릴까요?""",,
 BlancTalkCryoPackageHub,BlancCryosanctumHubOpts,,,,"1:blanc_talkCryoPackage:""냉동 보관소 패키지에 대해 이야기해 봅시다.""",
 BlancTalkCryoLeonidas,BlancCryosanctumHubOpts,"$player.sd7s_tookLeonidas
 !$player.sd7s_tookLeonidasAndResolved",,,"3:blanc_cryoStoreLeo:""특별한 사례를 위해 장기 보관을 준비하고 싶습니다."" (크리오성소에 레오니다스 보관)",
@@ -44186,9 +44179,9 @@ blanc_talkCryoPackageB:""중간급 패키지도 있으신 것 같은데요...""
 blanc_talkCryoPackageC:""디럭스 패키지에 관심이 있습니다.""
 blanc_talkCryoPackageD:""이것들은 제한적으로 느껴집니다. 정말 특별한 것을 제공할 수 있습니까?""
 100:blanc_defaultBack:""다음 기회에 하겠습니다."" (뒤로)",
-BlancTalkCryoPackageBudget,DialogOptionSelected,$option == blanc_talkCryoPackageA,,"“이게 선장님께 맞는 선택인지는 잘 모르겠습니다. 하지만,” 그는 불찬성의 기색 위에 인내심 있는 표정을 덧씌운다. “기준선을... 정해 볼 수는 있겠지요.”
+BlancTalkCryoPackageBudget,DialogOptionSelected,$option == blanc_talkCryoPackageA,,"""이게 선장님께 맞는 선택인지는 잘 모르겠습니다. 하지만,"" 그는 불찬성의 기색 위에 인내심 있는 표정을 덧씌운다. ""기준선을... 정해 볼 수는 있겠지요.""
 
-“저렴한 옵션은 불필요한 부속물 대부분과, 사실상 몸통 대부분을 버립니다. 이런 구성 요소들이 그토록... 합리적인 옵션을 제공하는 비용을 상쇄하는 데 도움을 주는 거죠.”",blanc_talkCryoPackageA2:“그럼 내 머리를 잘라낸다는 말입니까?”,
+""저렴한 옵션은 불필요한 부속물 대부분과, 사실상 몸통 대부분을 버립니다. 이런 구성 요소들이 그토록... 합리적인 옵션을 제공하는 비용을 상쇄하는 데 도움을 주는 거죠.""",blanc_talkCryoPackageA2:""그럼 내 머리를 잘라낸다는 말입니까?"",
 BlancTalkCryoPackageBudget2,DialogOptionSelected,$option == blanc_talkCryoPackageA2,"SetTooltip blanc_talkCryoPackageAsel ""You consider it a point of pride to have always kept your head about you.""
 AddTextSmall ""Budget Package - 25,000 credits"" highlight
 DoCanAffordCheck 25000 blanc_talkCryoPackageBsel false","""정확히는 아닙니다."" 그가 담담하게 바로잡는다. ""시술은 잘 통제되어 있고, 재건을 쉽게 하도록 척수의 상당 부분을 남겨 둡니다.""
@@ -44232,10 +44225,10 @@ DoCanAffordCheck 5000000 blanc_talkCryoPackageDsel false","""함장, 당신은 �
 
 ""저희 이사들 중에도 스스로 비슷한... 결정을 내린 분들이 많습니다.""","blanc_talkCryoPackageDsel:이 선택을 확정한다
 blanc_talkCryoPackage:""다른 제공 옵션도 살펴보죠..."" (뒤로)",
-BlancTalkCryoPackageBudgetSel,DialogOptionSelected,$option == blanc_talkCryoPackageAsel,"AddTextSmall ""Purchased the budget Cryosanctum package"" highlight","“알겠습니다, $playerName 선장. 준비하도록 하지요...”",blanc_talkCryoPackageDone:계속,
-BlancTalkCryoPackageMidSel,DialogOptionSelected,$option == blanc_talkCryoPackageBsel,"AddTextSmall ""Purchased the midline Cryosanctum package"" highlight","“좋습니다, 선장 $playerName. 준비하도록 하죠...”",blanc_talkCryoPackageDone:계속,
-BlancTalkCryoPackageDeluxeSel,DialogOptionSelected,$option == blanc_talkCryoPackageCsel,"AddTextSmall ""Purchased the deluxe Cryosanctum package"" highlight","“알겠습니다, $playerName 선장. 준비하도록 하지요...”",blanc_talkCryoPackageDone:계속,
-BlancTalkCryoPackageBestSel,DialogOptionSelected,$option == blanc_talkCryoPackageDsel,"AddTextSmall ""Purchased the VIP Cryosanctum package"" highlight","“좋습니다, 선장 $playerName. 준비하도록 하죠...”",blanc_talkCryoPackageDone:계속,
+BlancTalkCryoPackageBudgetSel,DialogOptionSelected,$option == blanc_talkCryoPackageAsel,"AddTextSmall ""Purchased the budget Cryosanctum package"" highlight","""알겠습니다, $playerName 선장. 준비하도록 하지요...""",blanc_talkCryoPackageDone:계속,
+BlancTalkCryoPackageMidSel,DialogOptionSelected,$option == blanc_talkCryoPackageBsel,"AddTextSmall ""Purchased the midline Cryosanctum package"" highlight","""좋습니다, 선장 $playerName. 준비하도록 하죠...""",blanc_talkCryoPackageDone:계속,
+BlancTalkCryoPackageDeluxeSel,DialogOptionSelected,$option == blanc_talkCryoPackageCsel,"AddTextSmall ""Purchased the deluxe Cryosanctum package"" highlight","""알겠습니다, $playerName 선장. 준비하도록 하지요...""",blanc_talkCryoPackageDone:계속,
+BlancTalkCryoPackageBestSel,DialogOptionSelected,$option == blanc_talkCryoPackageDsel,"AddTextSmall ""Purchased the VIP Cryosanctum package"" highlight","""좋습니다, 선장 $playerName. 준비하도록 하죠...""",blanc_talkCryoPackageDone:계속,
 BlancTalkCryoPackageConfirm,DialogOptionSelected,$option == blanc_talkCryoPackageDone,MiscCMD cryosanctumGameEnd,,,
 # return gaKA and gaFC at the same time,,,,,,# TODO: this is not finished OK?
 #gaKAFCreturnToAcademy,OpenInteractionDialog,"$market.gaKA_returnHere score:2000
@@ -44281,11 +44274,11 @@ gaKAFCreturnToAcademy6,DialogOptionSelected,$option == gaKAFC_return6,"HideSecon
 HideThirdPerson
 #HideFourthPerson","베어드가 한숨을 쉬며 그들에게서 몸을 돌려 당신을 본다.
 
-“선장. 그녀를 집으로 데려와 줘서 고맙소.” 감독관이 세 사람이 접견실을 나서는 것을 지켜본다. 가고일은 세바스티엔의 더듬거리는 호소에 협조하기로 한 듯하다. 해커는 학술원 회원을 당황하게 만들 방법을 알아내는 데 온 정신이 팔려 있다. 쿠뢰즈는 이 소동을 보며 드디어 미소 짓기 시작한다.
+""선장. 그녀를 집으로 데려와 줘서 고맙소."" 감독관이 세 사람이 접견실을 나서는 것을 지켜본다. 가고일은 세바스티엔의 더듬거리는 호소에 협조하기로 한 듯하다. 해커는 학술원 회원을 당황하게 만들 방법을 알아내는 데 온 정신이 팔려 있다. 쿠뢰즈는 이 소동을 보며 드디어 미소 짓기 시작한다.
 
-“스킬라가 있으니, 우리는 모든 것을 다시 시작할 수 있소.”
+""스킬라가 있으니, 우리는 모든 것을 다시 시작할 수 있소.""
 
-베어드가 손을 들어 옆에 붙은 이송 포드를 가리킨다. “논의를 이어 가기에 더 적합한 장소로 옮기도록 하지.”",gaKAFC_return7:계속,
+베어드가 손을 들어 옆에 붙은 이송 포드를 가리킨다. ""논의를 이어 가기에 더 적합한 장소로 옮기도록 하지.""",gaKAFC_return7:계속,
 gaKAFCreturnToAcademy7,DialogOptionSelected,$option == gaKAFC_return7,FireAll gaGCKABairdHub,"베어드는 포드의 창문 너머로 지나가는 도관과 풍경을 살피듯 생각에 잠긴 듯하다. 침묵이 길어지자, 그녀의 강의를 방해하지 않고 프로보스트에게 무언가를 물어볼 기회일지도 모른다는 생각이 든다.",,
 GAKAFCBairdHubA,gaGCKABairdHub,!$gaKA_returnWhatWillHegDo,,,"gaKAFC_bairdHubA:""헤게모니가 당신이 해킹 뒤에 있다고 의심하면 어떻게 하실 겁니까?""",
 GAKAFCBairdHubB,gaGCKABairdHub,!$gaFC_saidScylla,,,"gaKAFC_bairdHubB:""그녀는 당신을 좋아하지 않는군요, 그렇죠?""",
@@ -44306,7 +44299,7 @@ FireAll gaGCKABairdHub","베어드가 한참 동안 당신을 바라본다. 처�
 GAKAFCBairdHubCsel,DialogOptionSelected,$option == gaKAFC_bairdHubC,"$gaKA_returnThinkOfGargoyle = true 0
 FireAll gaGCKABairdHub","베어드가 당신을 바라보다 눈썹을 치켜올리고는, 아무것도 없는 허공으로 다시 시선을 돌린다.
 
-“참으로 매력적이군요.” 그녀가 무표정하게 말한다. “선장, 저는 20주기 동안 가르쳤어요. 더한 것도 겪어 봤죠.”",,
+""참으로 매력적이군요."" 그녀가 무표정하게 말한다. ""선장, 저는 20주기 동안 가르쳤어요. 더한 것도 겪어 봤죠.""",,
 gaKAFCreturnToAcademy8,DialogOptionSelected,$option == gaKAFC_return8,,"침묵 속에서 베어드가 생각하고 있는 것이 거의 들리는 듯하다.
 
 이송 포드가 쉭 소리를 내며 멈추고, 반중력장이 미묘하게 바뀌는 것이 느껴진다. 내려서 보니 뒷문인 듯하다. 기다리는 데 익숙하지 않은 중요한 인사들로 가득한 대기실을 피해 베어드가 드나드는 통로인 모양이다.",gaKAFC_return9:계속한다,
@@ -44339,9 +44332,9 @@ FireAll PopulateOptions","""안녕하십니까, $playerSirOrMadam."" $Rank $pers
 personnelOfficerGreetingTooSoon,PickGreeting,"$postId == personnelOfficer
 $personFaction.id == player
 $personnelOfficerTimeout","ShowPersonVisual
-FireAll PopulateOptions","“인사드립니다, $playerSirOrMadam. 유망한 장교 후보자 몇 명을 찾아 그들의 통신 ID를 전달해 드렸습니다. 현지 통신 목록에서 찾아보실 수 있을 겁니다.”
+FireAll PopulateOptions","""인사드립니다, $playerSirOrMadam. 유망한 장교 후보자 몇 명을 찾아 그들의 통신 ID를 전달해 드렸습니다. 현지 통신 목록에서 찾아보실 수 있을 겁니다.""
 
-잠시 멈춘 뒤 $heOrShe가 친절하게 덧붙인다. “그들은 편하실 때 면접을 볼 준비가 되어 있습니다.”",,
+잠시 멈춘 뒤 $heOrShe가 친절하게 덧붙인다. ""그들은 편하실 때 면접을 볼 준비가 되어 있습니다.""",,
 personnelOfficerLookForOfficersOpt,PopulateOptions,"$postId == personnelOfficer
 $personFaction.id == player
 !$personnelOfficerTimeout",,,"perOff_looking:""특정한 자질을 갖춘 장교를 찾고 있습니다.""",
@@ -44367,9 +44360,9 @@ PersonnelOfficerPersonalityPicked,PersonnelOfficerPersonalityPicked,,,"""알겠�
 ""특정 기술을 염두에 두셨다면 후보 풀을 더 걸러 낼 수 있습니다...""","perOff_looking2:기술 선택하기
 cutCommLink:통신 연결 끊기",
 PersonnelOfficerLookForOfficersSel,DialogOptionSelected,$option == perOff_looking2,CallEvent $ome_eventRef showSkillPicker,,,
-PersonnelOfficerPicksMade,PersonnelOfficerPicksMade,,"AddTextSmall ""Comm directory updated"" highlight","“좋습니다. 요구 조건을 충족할 만한 후보가 몇 명 있을 것 같아요. 통신 ID를 TriPad로 보내 드릴 테니, 지역 통신 목록에서 찾아 여유 있을 때 면접을 진행하세요.”
+PersonnelOfficerPicksMade,PersonnelOfficerPicksMade,,"AddTextSmall ""Comm directory updated"" highlight","""좋습니다. 요구 조건을 충족할 만한 후보가 몇 명 있을 것 같아요. 통신 ID를 TriPad로 보내 드릴 테니, 지역 통신 목록에서 찾아 여유 있을 때 면접을 진행하세요.""
 
-“좋은 인재를 소개하는 일은 언제나 즐겁습니다, $playerSirOrMadam.”",cutCommLink:통신을 끊는다,
+""좋은 인재를 소개하는 일은 언제나 즐겁습니다, $playerSirOrMadam.""",cutCommLink:통신을 끊는다,
 ,,,,,,
 "# Calling a support fleet, either from a comm relay or from talking to a guy at your colony",,,,,,
 CSFdefaultGreeting,PickGreeting,"$postId == baseCommander
@@ -44383,9 +44376,9 @@ CSFdefaultGreetingAgain,PickGreeting,"$postId == baseCommander
 $faction.id == player score:2
 $contact_printedFirstReturnGreeting
 MiscCMD playerHasMilitaryBases","ShowPersonVisual
-FireAll PopulateOptions","“다시 뵙게 되어 반갑습니다, $playerSirOrMadam.” 다시 한 번 경례하는 $personName.
+FireAll PopulateOptions","""다시 뵙게 되어 반갑습니다, $playerSirOrMadam."" 다시 한 번 경례하는 $personName.
 
-“보급 임무나 전투 기동부대의 출동을 명령하시겠습니까?”",,
+""보급 임무나 전투 기동부대의 출동을 명령하시겠습니까?""",,
 CallSupportFleetBeginFromBaseCom,PopulateOptions,"$isPerson
 $personFaction.id == player
 $postId == baseCommander
@@ -44448,9 +44441,9 @@ CallSupportFleetPickTargetCombat,CallSupportFleetPickTarget,$fleetType == TASK_F
 함대를 출격시키는 데는 기본 비용이 들고, 목적지가 군사 기지에서 멀어질수록 추가 비용도 당연히 늘어난다.","csf_pickDestination:목적지 선택
 csf_neverMind:명령 철회",
 CallSupportFleetTargetSupportBase,CallSupportFleetPickTarget,"$fleetType == RESUPPLY
-$isPerson",,"“알겠습니다, $playerSirOrMadam.” 
+$isPerson",,"""알겠습니다, $playerSirOrMadam."" 
 
-“보급 함대가 어디서 합류하기를 원하십니까, 선장님?” $HeOrShe가 공유 통신 디스플레이 작업 공간에 항성도를 띄운다.
+""보급 함대가 어디서 합류하기를 원하십니까, 선장님?"" $HeOrShe가 공유 통신 디스플레이 작업 공간에 항성도를 띄운다.
 
 함대를 출동시키는 데는 기본 비용이 들며, 당연히 목적지가 가까운 군사 기지에서 멀어질수록 추가 비용이 붙는다.","csf_pickDestination:목적지 선택
 csf_neverMind:명령 취소",
@@ -44478,9 +44471,9 @@ Same rule when talking to base commander and at comm relay."
 # comms with resupply fleet,,,,,,
 resupplyOpenComms,OpenCommLink,"$entity.supportFleet score:1000
 $entity.supportFleetType ==  RESUPPLY
-!$entity.resuppliedPlayer",,"“잘 오셨습니다, $playerSirOrMadam.” $PersonLastName 씨가 웃으며 말한다.
+!$entity.resuppliedPlayer",,"""잘 오셨습니다, $playerSirOrMadam."" $PersonLastName 씨가 웃으며 말한다.
 
-“$shipOrFleet의 수요에 맞는 모든 것을 화물칸에 채워 두었습니다. 명령만 내리시면 화물 이송을 시작하겠습니다.”","csf_giveResources:“전송을 시작하세요, $rank.”
+""$shipOrFleet의 수요에 맞는 모든 것을 화물칸에 채워 두었습니다. 명령만 내리시면 화물 이송을 시작하겠습니다.""","csf_giveResources:""전송을 시작하세요, $rank.""
 cutCommLink:통신 끊기",
 resupplyOpenCommsAlreadyGave,OpenCommLink,"$entity.supportFleet score:1000
 $entity.supportFleetType ==  RESUPPLY
@@ -44489,10 +44482,10 @@ $entity.resuppliedPlayer",,"""밝은 별들의 가호를, $playerSirOrMadam,"" $
 ""저희는 가진 것을 모두 드렸습니다, 선장님. 눈 깜짝할 사이에 기지로 돌아가는 우리 모습을 보게 되실 겁니다.""","sellStuffToFleet:""여분으로 크레딧 좀 벌어 볼 생각 있으신가요? (판매)
 cutCommLink:""밝게 타오르소서, $rank.""",
 csf_giveResourcesSel,DialogOptionSelected,$option == csf_giveResources,"MiscCMD giveResupply
-$entity.resuppliedPlayer = true","“알겠습니다, 선장님. 기꺼이 하겠습니다.” $heOrShe 가 말한다.
+$entity.resuppliedPlayer = true","""알겠습니다, 선장님. 기꺼이 하겠습니다."" $heOrShe 가 말한다.
 
-얼마 지나지 않아 주 브리지 화면이 화물 드론 무리와 무중력 훈련을 받은 취급 팀으로 가득 찬다. 운영 책임자가 이 통제된 소동을 차분하고 효율적으로 지휘하며, 교대 시간이 한 번도 지나지 않아 이전이 끝났다고 보고한다. ","sellStuffToFleet:“짭짤한 부수입을 원하십니까? (판매)”
-cutCommLink:“감사합니다. 밝게 타오르시오, $rank.”",
+얼마 지나지 않아 주 브리지 화면이 화물 드론 무리와 무중력 훈련을 받은 취급 팀으로 가득 찬다. 운영 책임자가 이 통제된 소동을 차분하고 효율적으로 지휘하며, 교대 시간이 한 번도 지나지 않아 이전이 끝났다고 보고한다. ","sellStuffToFleet:""짭짤한 부수입을 원하십니까? (판매)""
+cutCommLink:""감사합니다. 밝게 타오르시오, $rank.""",
 "# Generic sell stuff option, and interactions",,,,,,
 csf_sellStuffOptResupplyFleet,PopulateOptions,"$entity.supportFleet score:1000
 $entity.supportFleetType ==  RESUPPLY
@@ -44526,9 +44519,9 @@ OR
 ,,,,,,
 # comms with task force,,,,,,
 taskForceOpenComms,OpenCommLink,"$entity.supportFleet score:1000
-$entity.supportFleetType ==  TASK_FORCE",FireAll TaskForcePopulateOptions,"“통신 연결되었습니다, $playerSirOrMadam.” $Rank $PersonLastName이 경례하며 말한다.
+$entity.supportFleetType ==  TASK_FORCE",FireAll TaskForcePopulateOptions,"""통신 연결되었습니다, $playerSirOrMadam."" $Rank $PersonLastName이 경례하며 말한다.
 
-“제 함대는 당신의 명령에 따릅니다.”","
+""제 함대는 당신의 명령에 따릅니다.""","
 
 ",
 taskForceOpenCommsReturn,OpenCommLink,"$entity.supportFleet score:1000
