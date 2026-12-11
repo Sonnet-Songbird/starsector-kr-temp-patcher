@@ -1,0 +1,6 @@
+name,id,tier,rarity,tech/manufacturer,tags,uiTags,base value,unlocked,hidden,hiddenEverywhere,cost_frigate,cost_dest,cost_cruiser,cost_capital,script,desc,short,sprite
+XP 추적기,progsmod_xptracker,,,,,,0,,TRUE,,0,0,0,0,progsmod.data.hullmods.XPTracker,"함선은 전투에서 적 함선에 선체 피해를 입혀 XP를 얻습니다. XP를 소비해 식민지나 정거장에서 헐모드를 내장하면 해당 OP 비용이 면제됩니다.
+
+스토리 포인트를 통한 헐모드 내장은 비활성화되어 있습니다.
+
+%s의 보유 XP: %s",이 함선이 획득한 XP를 추적합니다.,graphics/hullmods/progsmod_xp_tracker.png

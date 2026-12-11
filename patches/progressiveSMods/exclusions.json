@@ -1,0 +1,20 @@
+{
+  "_comment": [
+    "Progressive S-Mods 모드 전용 패치 제외 목록.",
+    "전역 patches/exclusions.json + 이 파일의 합집합이 Progressive S-Mods.jar 패치에 적용됨.",
+    "",
+    "=== blocked_jar_strings 이유 ===",
+    "BuildInSelector.java의 updateButton()이 HullModEffect.getUnapplicableReason() /",
+    "getCanNotBeInstalledNowReason()이 반환하는 코어 게임 문자열을 .replace()/.startsWith()로",
+    "직접 비교·치환한다. 코어 번역사전(common.json/api_jar.json/obf_jar.json)에 이 문구가",
+    "아직 번역되어 있지 않으나, 이 모드 jar 상수 풀에 이 문구들을 번역해서 넣으면",
+    "reason.replace(\"Can only be removed at\", ...)의 비교가 항상 불일치해 치환이 무효화된다.",
+    "reason.startsWith(\"Maximum of 2 non-built-in \\\"Logistics\\\"\")도 동일한 이유로 보호."
+  ],
+
+  "blocked_jar_strings": [
+    "Can only be removed at",
+    "Can only be built in at",
+    "Maximum of 2 non-built-in \"Logistics\""
+  ]
+}

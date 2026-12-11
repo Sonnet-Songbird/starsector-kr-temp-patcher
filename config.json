@@ -46,7 +46,11 @@
     {
       "id":      "progressiveSMods",
       "dir":     "Progressive S-Mods",
-      "enabled": true
+      "enabled": true,
+      "mod_jar": "jars/Progressive S-Mods.jar",
+      "post_build": [
+        "scripts/patch_mod_jar.py"
+      ]
     },
     {
       "id":      "toaster_deciv",
